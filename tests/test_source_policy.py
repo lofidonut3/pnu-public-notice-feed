@@ -14,12 +14,30 @@ def test_registry_explicit_critical_policy_covers_real_recruitment_ids():
 
 
 def test_disabled_sources_preserve_history_without_network_calls(monkeypatch):
-    source = next(s for s in load_sources(Path(__file__).parents[1]/'sources.json') if not s.enabled)
+    source = replace(load_sources(Path(__file__).parents[1]/'sources.json')[0],
+                     enabled=False, disabled_reason="Official board requires login")
     monkeypatch.setattr(generator, 'fetch_source', lambda *a, **k: (_ for _ in ()).throw(AssertionError('disabled source fetched')))
     result = fetch_source_result(source,10,'2026-11-09T16:00:00+09:00')
     assert result.status == 'disabled'
     assert result.error == source.disabled_reason
     assert not generator.source_is_degraded(result)
+
+
+def test_medicine_public_tab_retains_identity_and_flags_login_for_cached_and_current_items():
+    from pnu_notice_feed.medicine_headlines import medicine_tab_notices
+
+    src = next(s for s in load_sources(Path(__file__).parents[1] / "sources.json")
+               if s.id == "pnu-academic-medicine-grad-14500")
+    item = {"artclSeq": 456, "sj": "공고", "regDt": "2026-12-10 10:00:00",
+            "artclViewUrl": "/bbs/medicine/1951/456/artclView.do?layout=unknown"}
+    groups = [{"tabMoreUrl": "/bbs/medicine/1938/artclList.do", "bbsArtclList": []},
+              {"tabMoreUrl": "/bbs/medicine/1951/artclList.do?layout=unknown", "bbsArtclList": [item]}]
+    notice, = medicine_tab_notices(src.to_adapter_source(), groups, 10, {})
+    assert notice.notice_id == src.id + ":456"
+    assert notice.published_at == "2026-12-10"
+    record = generator.enrich_item_with_source_metadata(notice_to_feed_item(notice, "2026-12-10T10:00:00+09:00"), src)
+    assert record["_pnu"]["content_access"]["requires_login"] is True
+    assert record["_pnu"]["content_access"]["fallback_url"] == src.official_url
 
 
 def test_library_replatform_preserves_canonical_id_and_replaces_broken_url(monkeypatch):

@@ -91,7 +91,7 @@ def preview_item(item: dict) -> dict:
         "source_name": pnu["source_name"],
         "published_at": pnu.get("published_at"),
         "preview": " ".join(snippet.split())[:PREVIEW_LIMIT] if snippet else None,
-        **({"content_access": access} if access.get("availability") == "detail_unverified" else {}),
+        **({"content_access": access} if access.get("availability") == "detail_unverified" or access.get("requires_login") else {}),
     }
 
 

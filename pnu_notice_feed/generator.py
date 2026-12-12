@@ -32,6 +32,7 @@ from .detail_fingerprint import body_fingerprint, is_detail_baseline_only
 from .io_utils import write_utf8_if_changed
 from .legacy_php_board import fetch_legacy_php_board
 from .library_pyxis_board import fetch_library_pyxis_board, repair_library_attachments
+from .medicine_headlines import fetch_medicine_headlines
 from .onestop_js_board import fetch_onestop_js_board
 from .search_views import search_views_exist, write_search_views
 from .simple_html_board import fetch_plato_ubboard, fetch_simple_html_board
@@ -95,6 +96,7 @@ SUPPORTED_ADAPTERS = {
     "library-pyxis-board",
     "simple-html-board",
     "plato-ubboard",
+    "medicine-home-headlines",
 }
 CRITICAL_SOURCE_IDS = {
     "pnu-main-notice",
@@ -981,7 +983,9 @@ def fetch_source(
     if source.adapter == "simple-html-board":
         return fetch_simple_html_board(adapter_source, limit)
     if source.adapter == "plato-ubboard":
-        return fetch_plato_ubboard(adapter_source, limit)
+        return fetch_plato_ubboard(adapter_source, limit, cached_items)
+    if source.adapter == "medicine-home-headlines":
+        return fetch_medicine_headlines(adapter_source, limit, cached_items or {})
     raise ValueError(f"unsupported adapter: {source.adapter}")
 
 
@@ -1108,6 +1112,11 @@ def validate_fetched_notices(
 
 def enrich_item_with_source_metadata(item: dict, source: PublicSource) -> dict:
     pnu = item.get("_pnu", {})
+    if source.adapter == "medicine-home-headlines":
+        pnu = {**pnu, "content_access": {
+            **default_content_access(item.get("url")), **(pnu.get("content_access") or {}),
+            "requires_login": True, "fallback_url": source.official_url,
+        }}
     source_tags = list(source.tags)
     topics = infer_topics(
         str(item.get("title") or ""),

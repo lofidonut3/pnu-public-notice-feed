@@ -115,6 +115,8 @@ For a concrete optional reference CLI/helper that keeps a local cursor, enriches
 - K2Web boards whose first pages contain only site-wide pinned notices use the newest cached publication date as their catch-up boundary. This prevents repeated deep pagination and avoids publishing old board history as new events.
 - `status.skipped_reason: poll_interval` is normal rate limiting, not a source failure. Use `degraded_source_count`, `backoff_source_count`, `error_source_count`, `status_counts`, and `skipped_reason_counts` to distinguish normal skips from freshness risk.
 - Long-term notice metadata is retained in monthly `archive/` files.
+- The PLATO collector follows the public notice menu from the official homepage and resumes through its pagination. Its migration map preserves public feed IDs for the 33 archived articles whose identifiers changed in the 2026 relaunch.
+- The medical school homepage publishes up to nine headlines in each of its premedical and general graduate tabs. These sources relay the public title and publication date. The school may shorten headline text. The official details require login, which is marked in `content_access`. Notices that leave a homepage tab between polls can only be recovered if previously observed.
 - Archive files retain metadata only. Full notice text and attachment contents stay on official source URLs.
 - Schema changes are tracked with `_pnu.schema_version` and `_pnu.feed_version`.
 - Source importance, freshness budgets, and suspension reasons are explicit in `sources.json` and published source status. `status: disabled` means historical metadata is retained while that source is not polled or included in the latest-discovery feed. It must not be interpreted as a fresh successful source.

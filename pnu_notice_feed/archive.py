@@ -383,7 +383,7 @@ def sync_event_metadata_with_item(
     if event_url == access.get("original_detail_url"):
         event_url = access.get("detail_url")
     current_event = compact_event(event)
-    if access.get("availability") == "detail_unverified":
+    if access.get("availability") == "detail_unverified" or access.get("requires_login"):
         current_event["content_access"] = access
     else:
         current_event.pop("content_access", None)

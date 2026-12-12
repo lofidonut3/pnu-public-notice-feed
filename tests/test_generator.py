@@ -1699,11 +1699,14 @@ def test_sources_registry_includes_academic_unit_sources_without_duplicate_urls(
         for source in data["sources"]
         if source["id"].startswith("pnu-academic-")
     ]
-    urls = [source["official_url"] for source in academic_sources]
+    # A homepage may render several boards. A widget source is uniquely
+    # identified by both its official homepage and its tab's board ID.
+    urls = [(source["official_url"], source.get("board_id") if source["adapter"] == "medicine-home-headlines" else None)
+            for source in academic_sources]
 
     assert len(academic_sources) >= 250
     assert all(
-        source["adapter"] in {"k2web-board", "legacy-php-board"}
+        source["adapter"] in {"k2web-board", "legacy-php-board", "medicine-home-headlines"}
         for source in academic_sources
     )
     assert all(

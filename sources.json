@@ -416,18 +416,16 @@
     {
       "critical": false,
       "max_staleness_minutes": 120,
-      "enabled": false,
-      "disabled_reason": "Retired 2026-11-09: registered public board returns HTTP 404. Cached records are historical; no replacement public board has been verified.",
       "id": "pnu-plato-public-notices",
       "name": "부산대 PLATO 공개 공지사항",
-      "official_url": "https://plato.pusan.ac.kr/mod/ubboard/view.php?id=1",
+      "official_url": "https://plato.pusan.ac.kr/",
       "adapter": "plato-ubboard",
       "category": "learning_platform_notice",
       "poll_interval_minutes": 30,
       "public_only": true,
       "access_policy": "public_official_url_only",
       "tags": ["pnu", "official", "plato", "learning_platform"],
-      "notes": "Public PLATO notice board available without PNU login."
+      "notes": "Follows the official anonymous homepage notice-board link and its pagination."
     },
     {
       "critical": false,
@@ -2538,18 +2536,17 @@
     {
       "critical": false,
       "max_staleness_minutes": 540,
-      "enabled": false,
-      "disabled_reason": "Suspended 2026-11-09: official notice page denies anonymous access. Cached records are historical.",
       "id": "pnu-academic-medicine-undergrad-14487",
       "name": "부산대 의과대학 의예과 공지사항",
-      "official_url": "https://medicine.pusan.ac.kr/medicine/14487/subview.do",
-      "adapter": "k2web-board",
+      "official_url": "https://medicine.pusan.ac.kr/medicine/index.do",
+      "adapter": "medicine-home-headlines",
+      "board_id": "1938",
       "category": "academic_unit_undergraduate_notice",
       "poll_interval_minutes": 180,
       "public_only": true,
       "access_policy": "public_official_url_only",
       "tags": ["pnu", "official", "academic_unit", "college_department", "college_notice", "undergrad"],
-      "notes": "Official public 의과대학 academic-unit notice board. Selected from the local college/department notice discovery map."
+      "notes": "Public homepage tab displays up to nine recent headlines, sometimes shortened by the publisher. Full board and article text require authorized login."
     },
     {
       "critical": false,
@@ -2568,18 +2565,17 @@
     {
       "critical": false,
       "max_staleness_minutes": 540,
-      "enabled": false,
-      "disabled_reason": "Suspended 2026-11-09: official notice page denies anonymous access. Cached records are historical.",
       "id": "pnu-academic-medicine-grad-14500",
       "name": "부산대 의과대학 의학과 일반대학원 공지사항",
-      "official_url": "https://medicine.pusan.ac.kr/medicine/14500/subview.do",
-      "adapter": "k2web-board",
+      "official_url": "https://medicine.pusan.ac.kr/medicine/index.do",
+      "adapter": "medicine-home-headlines",
+      "board_id": "1951",
       "category": "academic_unit_graduate_notice",
       "poll_interval_minutes": 180,
       "public_only": true,
       "access_policy": "public_official_url_only",
       "tags": ["pnu", "official", "academic_unit", "college_department", "college_notice", "grad"],
-      "notes": "Official public 의과대학 academic-unit notice board. Selected from the local college/department notice discovery map."
+      "notes": "Public homepage tab displays up to nine recent headlines, sometimes shortened by the publisher. Full board and article text require authorized login."
     },
     {
       "critical": false,
