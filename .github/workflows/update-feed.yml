@@ -14,6 +14,10 @@ on:
         description: "Maximum notices to keep per source"
         required: false
         default: "80"
+      force_sources:
+        description: "Optional space-separated registered source IDs to poll immediately"
+        required: false
+        type: string
   repository_dispatch:
     types: [update-feed]
 
@@ -50,7 +54,14 @@ jobs:
       - name: Generate feed
         env:
           PUBLIC_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
-        run: python3 -m pnu_notice_feed.generator --pretty --public-base-url "$PUBLIC_BASE_URL" --limit "$FEED_SOURCE_LIMIT" --fetch-attempts 2
+          FORCE_SOURCES: ${{ inputs.force_sources }}
+        run: |
+          read -r -a sources <<< "$FORCE_SOURCES"
+          args=()
+          for source in "${sources[@]}"; do
+            args+=("--force-source=$source")
+          done
+          python3 -m pnu_notice_feed.generator --pretty --public-base-url "$PUBLIC_BASE_URL" --limit "$FEED_SOURCE_LIMIT" --fetch-attempts 2 "${args[@]}"
 
       - name: Check feed size budget
         run: python3 -m pnu_notice_feed.generator --check-size-budget
