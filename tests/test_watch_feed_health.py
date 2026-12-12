@@ -86,9 +86,12 @@ def test_watchdog_stops_automatic_wakes_after_three_failed_runs(monkeypatch):
         calls.append(req)
         return Response(json.dumps({'workflow_runs':[{'status':'completed','conclusion':'failure','created_at':'2026-11-09T00:00:00Z'}]*3}).encode())
     monkeypatch.setattr(watchdog,'urlopen',request)
-    result=watchdog.wake_collection('owner/repo','test-credential')
+    result=watchdog.wake_collection('owner/repo','test-credential',now=datetime(2026,11,9,1,59,tzinfo=timezone.utc))
     assert len(calls)==1
     assert 'budget exhausted' in result
+    result=watchdog.wake_collection('owner/repo','test-credential',now=datetime(2026,11,9,2,0,tzinfo=timezone.utc))
+    assert 'Requested one collection run' in result
+    assert sum(req.get_method() == 'POST' for req in calls) == 1
 
 
 def test_controlled_recovery_exercise_does_not_claim_success_when_dispatch_fails(monkeypatch):
