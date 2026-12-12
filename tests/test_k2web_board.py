@@ -8,6 +8,45 @@ from pnu_notice_feed.k2web_board import (
 from pnu_notice_feed.types import Source
 
 
+def _gallery_card(article_id, title):
+    return f"""
+    <div class="albumWrap"><ul class="boxtype4"><li>
+    <a href="/bbs/example/1/{article_id}/artclView.do">
+      <strong class="title">{title}<span class="new">&gt;새글</span></strong>
+      <ul class="detail"><li><strong>작성자</strong>Department</li>
+        <li><strong>작성일</strong>2026.12.07</li></ul>
+    </a></li></ul></div>"""
+
+
+def test_gallery_migration_paginates_baseline_preserving_new_rows(monkeypatch):
+    source = Source("example", "Example", "k2web-board", "https://example.test/example/1/subview.do")
+    html = (
+        '<form action="/bbs/example/1/artclList.do"></form><span class="_totPage">2</span>'
+        + _gallery_card("33", "New") + _gallery_card("32", "Deadline 2030-01-01")
+    )
+    def fetch(url, form=None):
+        if url == source.entry_url:
+            return html
+        assert form == {"page": "2"}
+        return _gallery_card("31", "Older")
+    monkeypatch.setattr("pnu_notice_feed.k2web_board.fetch_text", fetch)
+    records = fetch_k2web_board(source, 1, baseline_notice_ids=("example:32", "example:31"))
+    assert [r.notice_id for r in records] == ["example:33", "example:32", "example:31"]
+    assert records[1].title == "Deadline 2030-01-01"
+    assert records[1].published_at == "2026-12-07"
+
+
+def test_k2web_only_accepts_explicit_empty_board(monkeypatch):
+    source = Source("example", "Example", "k2web-board", "https://example.test/example/1/subview.do")
+    form = '<form action="/bbs/example/1/artclList.do"></form>'
+    html = form + '총 <strong>0</strong> 개의 게시물<li class="no-data">게시물이 없습니다.</li>'
+    monkeypatch.setattr("pnu_notice_feed.k2web_board.fetch_text", lambda url: html)
+    assert fetch_k2web_board(source, 20) == []
+    html = form + '총 <strong>10</strong> 개의 게시물'
+    with pytest.raises(ValueError, match="verified empty board"):
+        fetch_k2web_board(source, 20)
+
+
 def test_parse_k2web_list_extracts_rows_and_deduplicates_fixed_notice():
     html = """
     <table>

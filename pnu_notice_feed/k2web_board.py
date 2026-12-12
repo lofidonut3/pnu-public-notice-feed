@@ -29,9 +29,12 @@ def fetch_k2web_board(
     known_notice_ids: set[str] | None = None,
     known_notice_dates: dict[str, str | None] | None = None,
     max_catchup_pages: int = DEFAULT_MAX_CATCHUP_PAGES,
+    baseline_notice_ids: tuple[str, ...] = (),
 ) -> list[Notice]:
     html_text = fetch_text(source.entry_url)
     items = parse_k2web_list(html_text, source.entry_url)
+    if not items and not _is_empty_board(html_text, source.entry_url):
+        raise ValueError("K2Web page has neither readable notices nor a verified empty board")
     known_ids = {
         notice_id.rsplit(":", 1)[-1]
         for notice_id in (known_notice_ids or set())
@@ -66,8 +69,33 @@ def fetch_k2web_board(
                 known_ids=known_ids,
                 max_pages=max_catchup_pages,
             )
+    if baseline_notice_ids and not known_ids and items:
+        # A repaired gallery may contain more than a normal poll's item limit.
+        # Read its remaining public pages once to archive the observed baseline.
+        target_ids = {notice_id.rsplit(":", 1)[-1] for notice_id in baseline_notice_ids}
+        total_pages = parse_k2web_total_pages(html_text)
+        action_url, layout = parse_k2web_pagination(html_text, source.entry_url)
+        observed_ids = {item.notice_id for item in items}
+        for page in range(2, min(total_pages or 1, max_catchup_pages) + 1):
+            if target_ids <= observed_ids:
+                break
+            if not action_url:
+                raise ValueError("Missing K2Web baseline pagination form")
+            form = {"page": str(page)}
+            if layout:
+                form["layout"] = layout
+            page_items = parse_k2web_list(fetch_text(action_url, form=form), action_url)
+            page_ids = {item.notice_id for item in page_items}
+            if not page_ids - observed_ids:
+                raise ValueError(f"K2Web baseline page {page} returned no new notice IDs")
+            observed_ids.update(page_ids)
+            items.extend(page_items)
+        # Removed articles may disappear legitimately between capture and
+        # collection. A complete traversal of the live board also suffices.
+        if not target_ids <= observed_ids and (not total_pages or total_pages > max_catchup_pages):
+            raise ValueError("K2Web baseline could not reach the final published page")
     items = _deduplicate_items(items)
-    if not known_ids:
+    if not known_ids and not baseline_notice_ids:
         items = items[:limit]
     return [
         Notice(
@@ -240,7 +268,38 @@ def parse_k2web_list(html_text: str, base_url: str) -> list[K2WebListNotice]:
                 is_pinned=_is_pinned_row(row),
             )
         )
-    return notices
+    if notices:
+        return notices
+    if not re.search(r'class=["\'][^"\']*\b(?:albumWrap|thumnailWrap)\b', html_text, re.I):
+        return []
+
+    # Official album and webzine cards put title, author, date and view count
+    # inside the same anchor. Only the labeled title and date belong in the feed.
+    for card in re.finditer(
+        r'<a\b[^>]*\bhref=["\']([^"\']*/bbs/[^"\']*/(\d+)/artclView\.do[^"\']*)["\'][^>]*>(.*?)</a>',
+        html_text, re.I | re.S,
+    ):
+        body = card.group(3)
+        title_tag = re.search(r'<strong\b[^>]*class=["\']title["\'][^>]*>(.*?)</strong>', body, re.I | re.S)
+        if not title_tag:
+            raise ValueError("K2Web gallery card has no readable title")
+        title_html = re.sub(r'<span\b[^>]*class=["\']new["\'][^>]*>.*?</span>', '', title_tag.group(1), flags=re.I | re.S)
+        title = normalize_text(title_html)
+        if not title:
+            raise ValueError("K2Web gallery card has an empty title")
+        date = re.search(r'<li\b[^>]*>\s*<strong>\s*작성일\s*</strong>([^<]*)</li>', body, re.I)
+        published_at = publication_date(f"<td>{date.group(1)}</td>") if date else None
+        notices.append(K2WebListNotice(card.group(2), title, urljoin(base_url, html.unescape(card.group(1))), published_at))
+    return _deduplicate_items(notices)
+
+
+def _is_empty_board(page: str, base_url: str) -> bool:
+    action, _ = parse_k2web_pagination(page, base_url)
+    return bool(
+        action
+        and re.search(r'총\s*<strong>\s*0\s*</strong>\s*개의 게시물', page)
+        and re.search(r'<(?:li|td)\b[^>]*class=["\']no-data["\'][^>]*>', page, re.I)
+    )
 
 
 def normalize_text(value: str) -> str:

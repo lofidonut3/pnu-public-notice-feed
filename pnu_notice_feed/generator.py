@@ -956,6 +956,7 @@ def fetch_source(
         notices = fetch_k2web_board(
             adapter_source,
             limit,
+            baseline_notice_ids=source.baseline_notice_ids,
             known_notice_ids=set((cached_items or {}).keys()),
             known_notice_dates={
                 item_id: (item.get("_pnu") or {}).get("published_at")
