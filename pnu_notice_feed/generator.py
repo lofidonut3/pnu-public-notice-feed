@@ -919,7 +919,8 @@ def fetch_source_with_retries(
             validate_fetched_notices(
                 source,
                 notices,
-                had_cached_items=bool(cached_items),
+                # CMS validates the upstream listing and emits detail changes only.
+                had_cached_items=bool(cached_items) and source.adapter != "pusan-cms-static-board",
             )
             return notices
         except Exception as error:  # noqa: BLE001 - retry source fetch boundaries.

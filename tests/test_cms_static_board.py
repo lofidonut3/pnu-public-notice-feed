@@ -1,9 +1,69 @@
+import pytest
+
 from pnu_notice_feed.cms_static_board import (
     ListItem,
+    fetch_cms_listing,
     parse_cms_detail,
     parse_cms_list,
     should_fetch_cms_detail,
 )
+from pnu_notice_feed.generator import PublicSource, fetch_source_with_retries
+
+
+def _cms_source():
+    return PublicSource(
+        id="board", name="Board", adapter="pusan-cms-static-board",
+        official_url="https://example.test/Board.do?mCode=MN103",
+        category="recruitment_notice", poll_interval_minutes=60,
+        public_only=True, tags=[],
+    )
+
+
+def _row(seq, pinned=False):
+    row_class = 'class="isnotice"' if pinned else ""
+    return (
+        f'<tr {row_class}><td class="subject"><a href="?mode=view&board_seq={seq}">'
+        f'Notice {seq}</a></td><td class="date">2026-06-02</td></tr>'
+    )
+
+
+def test_unchanged_cms_list_validates_without_refetching_fresh_details(monkeypatch):
+    source = _cms_source()
+    cached = {"board:101": _cached_item("board:101", "Notice 101", "2026-06-02")}
+    pages = {source.official_url: _row(101)}
+    monkeypatch.setattr("pnu_notice_feed.cms_static_board.fetch_text", pages.__getitem__)
+    assert fetch_source_with_retries(source, 80, cached, "2026-06-04T07:00:00+09:00", 1) == []
+    pages[source.official_url] = "<html>Maintenance</html>"
+    with pytest.raises(ValueError, match="no notice rows"):
+        fetch_source_with_retries(source, 80, cached, "2026-06-04T08:00:00+09:00", 1)
+
+
+def test_cms_resume_follows_published_next_page_until_known_regular_row(monkeypatch):
+    source = _cms_source().to_adapter_source()
+    next_url = source.entry_url + "&page=2"
+    pages = {
+        source.entry_url: _row(900, pinned=True) + _row(104) + _row(103)
+        + '<a class="afterpage hidden" href="?mCode=MN103&amp;page=2">2</a>',
+        next_url: _row(900, pinned=True) + _row(102) + _row(101) + _row(99),
+    }
+    monkeypatch.setattr("pnu_notice_feed.cms_static_board.fetch_text", pages.__getitem__)
+    rows = fetch_cms_listing(source, 2, {"board:900", "board:101"})
+    assert [row.notice_id for row in rows] == ["900", "104", "103", "102", "101"]
+    pages[next_url] = _row(102)
+    with pytest.raises(ValueError, match="previously observed"):
+        fetch_cms_listing(source, 2, {"board:101"})
+
+
+def test_cms_maintenance_detail_does_not_overwrite_cached_metadata(monkeypatch):
+    source = _cms_source()
+    pages = {
+        source.official_url: _row(101),
+        "https://example.test/Board.do?mode=view&board_seq=101": "<html>Maintenance</html>",
+    }
+    monkeypatch.setattr("pnu_notice_feed.cms_static_board.fetch_text", pages.__getitem__)
+    cached = {"board:101": _cached_item("board:101", "Previous title", "2026-06-02")}
+    with pytest.raises(ValueError, match="detail page contains no notice metadata"):
+        fetch_source_with_retries(source, 80, cached, "2026-06-04T07:00:00+09:00", 1)
 
 
 def test_parse_cms_list_extracts_notice_rows():
