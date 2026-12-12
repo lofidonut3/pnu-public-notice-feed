@@ -1,2142 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-12T19:42:21+09:00",
+  "generated_at": "2026-12-12T22:32:24+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 24482,
+  "total_event_count": 24542,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-12T19:42:21+09:00|added|pnu-onestop-notices:2249|014e6383564e",
-  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-ie-career-5853:1490555|fb6810f0febf",
+  "latest_event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-uni-scholarship-8190:1468693|b717f23333cc",
+  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3588|c5fac278a343",
   "oldest_seen_at": "2026-12-07T04:13:12+09:00",
-  "latest_seen_at": "2026-12-12T19:42:21+09:00",
+  "latest_seen_at": "2026-12-12T22:32:24+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-ie-career-5853:1490555|fb6810f0febf",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ie-career-5853:1490555",
-      "source_id": "pnu-academic-ie-career-5853",
-      "source_name": "부산대 산업공학과 취업정보",
-      "source_category": "academic_unit_career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "career"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-03",
-      "title": "[대한상공회의소] 2026 청년 CAREER FAIR 참가자 인재 추천",
-      "url": "https://ie.pusan.ac.kr/bbs/ie/660/1490555/artclView.do",
-      "topics": [
-        "career"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-ie-career-5853:1490555",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-ie-career-5853"
-      ],
-      "content_hash": "fb6810f0febf645e26208d8130f2e3e1398f418e38131de16f46c66ef0739f01",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-ie-career-5853:1490555"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-ie-event-5851:1475375|9963d2b1f1d9",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ie-event-5851:1475375",
-      "source_id": "pnu-academic-ie-event-5851",
-      "source_name": "부산대 산업공학과 학과세미나",
-      "source_category": "academic_unit_event_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "event"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-27",
-      "title": "2026년 12월 2일(수) 학과 세미나 안내",
-      "url": "https://ie.pusan.ac.kr/bbs/ie/659/1475375/artclView.do",
-      "topics": [
-        "event"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-ie-event-5851:1475375",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-ie-event-5851"
-      ],
-      "content_hash": "9963d2b1f1d9deb3cc3108482d6480b9f6595269ea058e492f25f5f6ff13c263",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-ie-event-5851:1475375"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-ie-general-5850:1475265|90a5c05eabb3",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ie-general-5850:1475265",
-      "source_id": "pnu-academic-ie-general-5850",
-      "source_name": "부산대 산업공학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "[AI융합교육원] 2026 BDIA 페스티벌 개최 및 사전신청 안내",
-      "url": "https://ie.pusan.ac.kr/bbs/ie/182/1475265/artclView.do",
-      "topics": [
-        "event"
-      ],
-      "same_notice_group_id": "same_notice:56db7d1ce135a8ea",
-      "canonical_item_id": "pnu-academic-cse-general-14221:1475264",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-cse-general-14221",
-        "pnu-academic-ie-general-5850"
-      ],
-      "content_hash": "90a5c05eabb309ce7284fba84a4150ed1aac752065331ad373d62e7f08be57ad",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-ie-general-5850:1475265"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-ie-general-5850:1475670|4c465c3ef0ae",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ie-general-5850:1475670",
-      "source_id": "pnu-academic-ie-general-5850",
-      "source_name": "부산대 산업공학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[AI융합교육원] 2026학년도 2학기 「AI 역량평가」 참가자 모집 공고",
-      "url": "https://ie.pusan.ac.kr/bbs/ie/182/1475670/artclView.do",
-      "topics": [],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-ie-general-5850:1475670",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-ie-general-5850"
-      ],
-      "content_hash": "4c465c3ef0ae9a5f50495ffbe5e71bcb002f9bcc7ea7e8cb40033453c88b08c0",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-ie-general-5850:1475670"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-ie-general-5850:1490596|5ca13107382a",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ie-general-5850:1490596",
-      "source_id": "pnu-academic-ie-general-5850",
-      "source_name": "부산대 산업공학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-03",
-      "title": "[모집] [장학] 2026학년도 첨단산업 인재양성 부트캠프 트랙 이수 신청 및 서류 안내",
-      "url": "https://ie.pusan.ac.kr/bbs/ie/182/1490596/artclView.do",
-      "topics": [
-        "scholarship",
-        "event"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-ie-general-5850:1490596",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-ie-general-5850"
-      ],
-      "content_hash": "5ca13107382aa03ee69f933f2bae9410d325555c40b4bf26aa1951554cc655ed",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-ie-general-5850:1490596"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-it-general-4402:1475384|1848a5674726",
-      "event_type": "added",
-      "notice_id": "pnu-academic-it-general-4402:1475384",
-      "source_id": "pnu-academic-it-general-4402",
-      "source_name": "부산대 첨단IT자율전공 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-27",
-      "title": "[공고] 2027학년도 1학기 국가근로장학금 1차 신청 안내",
-      "url": "https://it.pusan.ac.kr/bbs/it/529/1475384/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:988b72519fb2d075",
-      "canonical_item_id": "pnu-academic-am-general-4498:1475386",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-am-general-4498",
-        "pnu-academic-cdfs-general-1556",
-        "pnu-academic-eehome-undergrad-3028",
-        "pnu-academic-fu-general-4474",
-        "pnu-academic-it-general-4402",
-        "pnu-academic-mo-general-4426",
-        "pnu-academic-russia-undergrad-2316"
-      ],
-      "content_hash": "1848a56747260c744343f24973c1cbb26193d4296698fa766b195a53d5e1c022",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-it-general-4402:1475384"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-career-8799:1475711|06e96d8697d8",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-career-8799:1475711",
-      "source_id": "pnu-academic-japan-career-8799",
-      "source_name": "부산대 일어일문학과 취업 공지사항",
-      "source_category": "academic_unit_career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "career"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[부산광역시립시민도서관] 2027년도 고문헌실 운영 전문인력(일본어 전문가) 채용 안내",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/1116/1475711/artclView.do",
-      "topics": [
-        "career",
-        "recruitment",
-        "library"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-japan-career-8799:1475711",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-career-8799"
-      ],
-      "content_hash": "06e96d8697d8f39d5d53ea49a8f618ed793e24b3efd5a3483c94f1a944547c45",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-career-8799:1475711"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-grad-8797:1475682|d872dd0a9663",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-grad-8797:1475682",
-      "source_id": "pnu-academic-japan-grad-8797",
-      "source_name": "부산대 일어일문학과 대학원 공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "연구윤리 표절예방 프로그램 Turnitin 이용교육 안내",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/1114/1475682/artclView.do",
-      "topics": [
-        "graduate",
-        "research"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-japan-grad-8797:1475682",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-grad-8797"
-      ],
-      "content_hash": "d872dd0a966323702e7fc1ba43a0e442ba9bcd2ef7516a0a8c78006d9ec2f2a2",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-grad-8797:1475682"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-grad-8797:1475687|ed8f9fc4de03",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-grad-8797:1475687",
-      "source_id": "pnu-academic-japan-grad-8797",
-      "source_name": "부산대 일어일문학과 대학원 공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[BK21 대학원혁신]「2026학년도 학문후속세대 강의 역량 강화 지원사업」운영 안내",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/1114/1475687/artclView.do",
-      "topics": [
-        "graduate",
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:c814a4a0c067443f",
-      "canonical_item_id": "pnu-academic-japan-grad-8797:1475687",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-grad-8797",
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "ed8f9fc4de0396ece296305caed4c042153068ccf6f053302a4995f78e87facd",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-grad-8797:1475687"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-grad-8797:1475688|81783a813e48",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-grad-8797:1475688",
-      "source_id": "pnu-academic-japan-grad-8797",
-      "source_name": "부산대 일어일문학과 대학원 공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[BK21 대학원혁신] 2026학년도 학문후속세대 맞춤형 실전 스피치 역량강화 프로그램 운",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/1114/1475688/artclView.do",
-      "topics": [
-        "graduate",
-        "career"
-      ],
-      "same_notice_group_id": "same_notice:3fb159ea21afd254",
-      "canonical_item_id": "pnu-academic-japan-grad-8797:1475688",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-grad-8797",
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "81783a813e48e5186a065da9dbab425925019c498aaabccd4e257fad2368349f",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-grad-8797:1475688"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-grad-8797:1475689|99c531910572",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-grad-8797:1475689",
-      "source_id": "pnu-academic-japan-grad-8797",
-      "source_name": "부산대 일어일문학과 대학원 공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[국립대학육성사업] 2026학년도 제5기 ‘Arise PNU 글로벌 사회공헌단’ 참여자 추",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/1114/1475689/artclView.do",
-      "topics": [
-        "graduate"
-      ],
-      "same_notice_group_id": "same_notice:73fdd90c3420488a",
-      "canonical_item_id": "pnu-academic-history-general-6500:1475649",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-history-general-6500",
-        "pnu-academic-history-grad-6510",
-        "pnu-academic-japan-grad-8797",
-        "pnu-academic-japan-undergrad-8796"
-      ],
-      "content_hash": "99c531910572f93fe60cb0a22a3e1a79f1f336f10ac5de596ad3ec0920486f4c",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-grad-8797:1475689"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-grad-8797:1475700|cb2f005e4e87",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-grad-8797:1475700",
-      "source_id": "pnu-academic-japan-grad-8797",
-      "source_name": "부산대 일어일문학과 대학원 공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[BK21 대학원혁신] 2026학년도 대학원 비교과 프로그램(PNU-GCCP) 12월 운영",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/1114/1475700/artclView.do",
-      "topics": [
-        "graduate"
-      ],
-      "same_notice_group_id": "same_notice:e7f7f03e177b4b29",
-      "canonical_item_id": "pnu-academic-convention-grad-2927:1475686",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-convention-grad-2927",
-        "pnu-academic-history-grad-6510",
-        "pnu-academic-japan-grad-8797",
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "cb2f005e4e87fcae675ad09a4c0f3e6f257e3543d92b2fd99637c9661b6705bc",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-grad-8797:1475700"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-grad-8797:1490711|314a8467d7fb",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-grad-8797:1490711",
-      "source_id": "pnu-academic-japan-grad-8797",
-      "source_name": "부산대 일어일문학과 대학원 공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-05",
-      "title": "[BK21 대학원혁신] 2026학년도 학문후속세대 맞춤형 실전 스피치 역량강화 프로그램 운",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/1114/1490711/artclView.do",
-      "topics": [
-        "graduate",
-        "career"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-japan-grad-8797:1490711",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-grad-8797"
-      ],
-      "content_hash": "314a8467d7fb84483aeb9af2c0f91989e7327d1a53077f9e98a34c8eabde85b0",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-japan-grad-8797:1490711"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-scholarship-8798:1475681|ceb95f470656",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-scholarship-8798:1475681",
-      "source_id": "pnu-academic-japan-scholarship-8798",
-      "source_name": "부산대 일어일문학과 장학 공지사항",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/1115/1475681/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:17570c475dba3b78",
-      "canonical_item_id": "pnu-academic-medicine-general-14551:1475661",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-scholarship-8798",
-        "pnu-academic-medicine-general-14551"
-      ],
-      "content_hash": "ceb95f4706562337600ed2ebecfe679f4e1e0eacd374b7b317a723af851ec9fe",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-scholarship-8798:1475681"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-undergrad-8796:1475680|5414cf062ad7",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-undergrad-8796:1475680",
-      "source_id": "pnu-academic-japan-undergrad-8796",
-      "source_name": "부산대 일어일문학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "2026학년도 하반기 모의 시험(토익, 토플, 토익스피킹, 오픽) 경시 대회 실시 안내",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/852/1475680/artclView.do",
-      "topics": [
-        "undergraduate",
-        "contest",
-        "course"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-japan-undergrad-8796:1475680",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-undergrad-8796"
-      ],
-      "content_hash": "5414cf062ad77a1ed8edcbbb90156aa941dda88881af7a03b7567097eeddf7fe",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-undergrad-8796:1475680"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-undergrad-8796:1475685|71b9275b37e6",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-undergrad-8796:1475685",
-      "source_id": "pnu-academic-japan-undergrad-8796",
-      "source_name": "부산대 일어일문학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[국립대육성] 2026학년도「학생성공우수사례공모전」안내",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/852/1475685/artclView.do",
-      "topics": [
-        "undergraduate",
-        "contest"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-japan-undergrad-8796:1475685",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-undergrad-8796"
-      ],
-      "content_hash": "71b9275b37e6d4806172b312ddd60b98e3ed6a3f52fd62b2dd43fdc105a33bbe",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-undergrad-8796:1475685"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-undergrad-8796:1475690|45a6741eeaef",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-undergrad-8796:1475690",
-      "source_id": "pnu-academic-japan-undergrad-8796",
-      "source_name": "부산대 일어일문학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[국립대학육성사업] 2026학년도 제5기 ‘Arise PNU 글로벌 사회공헌단’ 참여자 추",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/852/1475690/artclView.do",
-      "topics": [
-        "undergraduate"
-      ],
-      "same_notice_group_id": "same_notice:73fdd90c3420488a",
-      "canonical_item_id": "pnu-academic-history-general-6500:1475649",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-history-general-6500",
-        "pnu-academic-history-grad-6510",
-        "pnu-academic-japan-grad-8797",
-        "pnu-academic-japan-undergrad-8796"
-      ],
-      "content_hash": "45a6741eeaefb2517e28d23613fa5183f0fa15b8cb2f942378ffc6a67dddf720",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-undergrad-8796:1475690"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-undergrad-8796:1475735|2c5819cd50f3",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-undergrad-8796:1475735",
-      "source_id": "pnu-academic-japan-undergrad-8796",
-      "source_name": "부산대 일어일문학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[국립대육성] 2026학년도 동계 글로벌 현장실무 프로젝트 참여학생 추천 및 모집 안내",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/852/1475735/artclView.do",
-      "topics": [
-        "undergraduate"
-      ],
-      "same_notice_group_id": "same_notice:f61f97ff55aae7bc",
-      "canonical_item_id": "pnu-academic-biology-undergrad-5536:1490187",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-biology-undergrad-5536",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-japan-undergrad-8796"
-      ],
-      "content_hash": "2c5819cd50f3a6cc0070487f17fc2c8c4407e2667bf95cfbde5e553928678aa2",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-japan-undergrad-8796:1475735"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-undergrad-8796:1490287|362d065088e0",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-undergrad-8796:1490287",
-      "source_id": "pnu-academic-japan-undergrad-8796",
-      "source_name": "부산대 일어일문학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-01",
-      "title": "「금융감독원과 함께하는 금융교육(2회차)」 개최 안내",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/852/1490287/artclView.do",
-      "topics": [
-        "undergraduate"
-      ],
-      "same_notice_group_id": "same_notice:ef29892f03a1e284",
-      "canonical_item_id": "pnu-academic-humanities-general-11352:1490237",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-china-general-2652",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-humanities-general-11352",
-        "pnu-academic-japan-undergrad-8796",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-stat-general-4227",
-        "pnu-academic-ste-general-9557"
-      ],
-      "content_hash": "362d065088e0b19505e42982f28fc4b298e334ae1b91e5559edd022b78f25276",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-japan-undergrad-8796:1490287"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-undergrad-8796:1490311|a05a28bcb7f0",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-undergrad-8796:1490311",
-      "source_id": "pnu-academic-japan-undergrad-8796",
-      "source_name": "부산대 일어일문학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-01",
-      "title": "[국립대육성] 2026학년도 동계 한국·일본 대학생 공동 지역혁신 프로젝트 교류 참여학생",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/852/1490311/artclView.do",
-      "topics": [
-        "undergraduate"
-      ],
-      "same_notice_group_id": "same_notice:2902a234f0ed8cb1",
-      "canonical_item_id": "pnu-academic-bkorea-undergrad-3346:1490312",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bkorea-undergrad-3346",
-        "pnu-academic-chem-general-6291",
-        "pnu-academic-china-general-2652",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-japan-undergrad-8796",
-        "pnu-academic-philosophy-undergrad-11291",
-        "pnu-academic-stat-general-4227"
-      ],
-      "content_hash": "a05a28bcb7f0d8a2bf89a802a71b9a48c375f83edd3830cfa01302ff3d94e666",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-japan-undergrad-8796:1490311"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-japan-undergrad-8796:1490539|7592f4256027",
-      "event_type": "added",
-      "notice_id": "pnu-academic-japan-undergrad-8796:1490539",
-      "source_id": "pnu-academic-japan-undergrad-8796",
-      "source_name": "부산대 일어일문학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-03",
-      "title": "[재학생맞춤형고용서비스]'공모전 실전 스쿨' 프로그램 운영 안내",
-      "url": "https://japan.pusan.ac.kr/bbs/japan/852/1490539/artclView.do",
-      "topics": [
-        "undergraduate",
-        "contest",
-        "campus_service"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-japan-undergrad-8796:1490539",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-undergrad-8796"
-      ],
-      "content_hash": "7592f425602719f12d9d4b5963a0e6e3c6eebd7154db63cb359f9ea5eafe9752",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-japan-undergrad-8796:1490539"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-lais-event-9203:1475293|5ac25ba4e898",
-      "event_type": "added",
-      "notice_id": "pnu-academic-lais-event-9203:1475293",
-      "source_id": "pnu-academic-lais-event-9203",
-      "source_name": "부산대 문헌정보학과 행사 안내",
-      "source_category": "academic_unit_event_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "event"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "2026 지역인문실천 부산답게 행사 안내",
-      "url": "https://lais.pusan.ac.kr/bbs/lais/1290/1475293/artclView.do",
-      "topics": [
-        "event"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-lais-event-9203:1475293",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-lais-event-9203"
-      ],
-      "content_hash": "5ac25ba4e8982f4ea8900f9ab57b9ae8e8584ea007a672ae73ce8d6569208f32",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-lais-event-9203:1475293"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-lais-event-9203:1490692|59e6f5145fbb",
-      "event_type": "added",
-      "notice_id": "pnu-academic-lais-event-9203:1490692",
-      "source_id": "pnu-academic-lais-event-9203",
-      "source_name": "부산대 문헌정보학과 행사 안내",
-      "source_category": "academic_unit_event_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "event"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-04",
-      "title": "2026년 문헌정보학과 사서교사 면접 특강",
-      "url": "https://lais.pusan.ac.kr/bbs/lais/1290/1490692/artclView.do",
-      "topics": [
-        "event"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-lais-event-9203:1490692",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-lais-event-9203"
-      ],
-      "content_hash": "59e6f5145fbb9ac48ac9518cd135bd48467f06b34ff7068294b932e582f6ece1",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-lais-event-9203:1490692"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-lais-grad-9202:1475281|1760dab21f03",
-      "event_type": "added",
-      "notice_id": "pnu-academic-lais-grad-9202:1475281",
-      "source_id": "pnu-academic-lais-grad-9202",
-      "source_name": "부산대 문헌정보학과 대학원 공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "[교육대학원] 2027 교원임용 2차 특강 : 「교육현장 실전 수업설계와 적용」",
-      "url": "https://lais.pusan.ac.kr/bbs/lais/1289/1475281/artclView.do",
-      "topics": [
-        "graduate",
-        "event",
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:002b51f072566d16",
-      "canonical_item_id": "pnu-academic-lais-grad-9202:1475281",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-lais-grad-9202",
-        "pnu-academic-lais-undergrad-9201"
-      ],
-      "content_hash": "1760dab21f03f07111c761be492355883ca481fd68487c10a85ad0f0dcb15b2b",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-lais-grad-9202:1475281"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-lais-grad-9202:1475697|b698355a4d74",
-      "event_type": "added",
-      "notice_id": "pnu-academic-lais-grad-9202:1475697",
-      "source_id": "pnu-academic-lais-grad-9202",
-      "source_name": "부산대 문헌정보학과 대학원 공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[공통] 2026년 2학기 대학원 학위청구논문 제안발표회 안내",
-      "url": "https://lais.pusan.ac.kr/bbs/lais/1289/1475697/artclView.do",
-      "topics": [
-        "graduate",
-        "graduation"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-lais-grad-9202:1475697",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-lais-grad-9202"
-      ],
-      "content_hash": "b698355a4d7443b3cf952d5d06ec575ba63f03f978325292c8b60bf12379d990",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-lais-grad-9202:1475697"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-lais-undergrad-9201:1475280|e421ea9fb6cb",
-      "event_type": "added",
-      "notice_id": "pnu-academic-lais-undergrad-9201:1475280",
-      "source_id": "pnu-academic-lais-undergrad-9201",
-      "source_name": "부산대 문헌정보학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "[교직] 2027 교원임용 2차 특강 : 「교육현장 실전 수업설계와 적용」",
-      "url": "https://lais.pusan.ac.kr/bbs/lais/486/1475280/artclView.do",
-      "topics": [
-        "undergraduate",
-        "event",
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:002b51f072566d16",
-      "canonical_item_id": "pnu-academic-lais-grad-9202:1475281",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-lais-grad-9202",
-        "pnu-academic-lais-undergrad-9201"
-      ],
-      "content_hash": "e421ea9fb6cba202352c6daee33e7304f8f6932fbbae44898ee544ecf902532d",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-lais-undergrad-9201:1475280"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-lais-undergrad-9201:1490394|5691697b3637",
-      "event_type": "added",
-      "notice_id": "pnu-academic-lais-undergrad-9201:1490394",
-      "source_id": "pnu-academic-lais-undergrad-9201",
-      "source_name": "부산대 문헌정보학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-02",
-      "title": "[학사] 2026년 겨울학기 쓰쿠바 교류학생 신청 안내(PNU Meets the World Prog",
-      "url": "https://lais.pusan.ac.kr/bbs/lais/486/1490394/artclView.do",
-      "topics": [
-        "undergraduate"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-lais-undergrad-9201:1490394",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-lais-undergrad-9201"
-      ],
-      "content_hash": "5691697b3637b6e13139a3fe36f45a422edffab1a082d34a4fc5c4aed86d90ab",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-lais-undergrad-9201:1490394"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-lais-undergrad-9201:1490643|e4b8a7478e98",
-      "event_type": "added",
-      "notice_id": "pnu-academic-lais-undergrad-9201:1490643",
-      "source_id": "pnu-academic-lais-undergrad-9201",
-      "source_name": "부산대 문헌정보학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-04",
-      "title": "[기타] 2026년 사회과학대학 PNU Meets the World Program 신청 공모",
-      "url": "https://lais.pusan.ac.kr/bbs/lais/486/1490643/artclView.do",
-      "topics": [
-        "undergraduate",
-        "contest"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-lais-undergrad-9201:1490643",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-lais-undergrad-9201"
-      ],
-      "content_hash": "e4b8a7478e98665fcd2449e173842aafe646077416b46c9af5e34aaa25a93c98",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-lais-undergrad-9201:1490643"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-liberal-general-8696:1475282|28452ca86657",
-      "event_type": "added",
-      "notice_id": "pnu-academic-liberal-general-8696:1475282",
-      "source_id": "pnu-academic-liberal-general-8696",
-      "source_name": "부산대 자유전공학부 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "2027학년도 1학기 학부대학 자유전공학부 전공배정 시행계획(안)",
-      "url": "https://liberal.pusan.ac.kr/bbs/liberal/858/1475282/artclView.do",
-      "topics": [
-        "undergraduate"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-liberal-general-8696:1475282",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-liberal-general-8696"
-      ],
-      "content_hash": "28452ca86657d4ea4456f2af8c0970282feda61a3fa29b134b8d70827f9e56d9",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-liberal-general-8696:1475282"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-liberal-general-8696:1475359|c75cc868cd4a",
-      "event_type": "added",
-      "notice_id": "pnu-academic-liberal-general-8696:1475359",
-      "source_id": "pnu-academic-liberal-general-8696",
-      "source_name": "부산대 자유전공학부 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-27",
-      "title": "2026년 자유전공학부 재학생 대상 캠퍼스 공간 이용 조사(~11/30까지)",
-      "url": "https://liberal.pusan.ac.kr/bbs/liberal/858/1475359/artclView.do",
-      "topics": [
-        "undergraduate"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-liberal-general-8696:1475359",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-liberal-general-8696"
-      ],
-      "content_hash": "c75cc868cd4ac8f6995b26f73596ffebba61bc6d03650b70acf50944fec3410a",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-liberal-general-8696:1475359"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1475133|1e589eaae0f9",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1475133",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1475133/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:5ce59a91d8206c22",
-      "canonical_item_id": "pnu-academic-pharmacy-undergrad-5754:1475149",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-aerospace-scholarship-1449",
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-biology-undergrad-5536",
-        "pnu-academic-bkorea-undergrad-3346",
-        "pnu-academic-chem-general-6291",
-        "pnu-academic-ee-general-5204",
-        "pnu-academic-fashion-general-8612",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-math-undergrad-11218",
-        "pnu-academic-me-scholarship-sub01-05",
-        "pnu-academic-ome-scholarship-9052",
-        "pnu-academic-pharmacy-undergrad-5754",
-        "pnu-academic-phys-undergrad-12920",
-        "pnu-academic-semi-general-2869",
-        "pnu-academic-stat-general-4227",
-        "pnu-academic-ste-scholarship-9558"
-      ],
-      "content_hash": "1e589eaae0f9a131868f68482a4ff134e5f53f4c09e9351b677f18745fe0f667",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1475133"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1475134|c59428ef6887",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1475134",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "2026학년도 동계 계절학기·어학연수 자비 프로그램 선발 안내",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1475134/artclView.do",
-      "topics": [
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:a32701de130b0d6f",
-      "canonical_item_id": "pnu-academic-fashion-general-8612:1475198",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-fashion-general-8612",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-math-undergrad-11218"
-      ],
-      "content_hash": "c59428ef688753405a28d02f2105211f2b110849a2195d4e9ed6c55bd3306b1c",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1475134"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1475135|f59990b67b40",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1475135",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "[국립대육성] 2026학년도 「학생성공우수사례공모전」 개최 안내",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1475135/artclView.do",
-      "topics": [
-        "contest"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-linguistics-general-8764:1475135",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-linguistics-general-8764"
-      ],
-      "content_hash": "f59990b67b40abdfda25253b2425b1a463efd0976ba600d9f0cdad228937e899",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1475135"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1475156|cb705d5d7228",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1475156",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "[BK21 대학원혁신]「2026학년도 학문후속세대 강의 역량 강화 지원사업」운영 안내",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1475156/artclView.do",
-      "topics": [
-        "course",
-        "graduate"
-      ],
-      "same_notice_group_id": "same_notice:fa3cf35d595f1913",
-      "canonical_item_id": "pnu-academic-bce-general-5012:1475283",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bce-general-5012",
-        "pnu-academic-bkorea-grad-3347",
-        "pnu-academic-fashion-general-8618",
-        "pnu-academic-history-grad-6510",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-pnuenglish-grad-8312"
-      ],
-      "content_hash": "cb705d5d7228597cea31119d06ab31b1988cbba1a5841b7f3c11b779b207df1a",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1475156"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1475271|2dca196aa61e",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1475271",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "2026학년도 하반기 모의 시험(토익, 토플, 토익스피킹, 오픽) 경시 대회 실시 안내",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1475271/artclView.do",
-      "topics": [
-        "contest",
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:e865c1eaa40662c8",
-      "canonical_item_id": "pnu-academic-bkorea-undergrad-3346:1475255",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bkorea-undergrad-3346",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-russia-undergrad-2316"
-      ],
-      "content_hash": "2dca196aa61eda380221896be22e8dd5731db718778143483acf6f84291a93cf",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1475271"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1475651|e315bd9cb93a",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1475651",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[강연 안내] ‘기후변화 시대의 생태시학’ 온라인 특강 개최 (12월 4일(금) 오전 10",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1475651/artclView.do",
-      "topics": [
-        "event"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-linguistics-general-8764:1475651",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-linguistics-general-8764"
-      ],
-      "content_hash": "e315bd9cb93a7699f454c87c2c1569b67b5328e2f52b89fed8237558c359ebce",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1475651"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1475652|c7c13513f68e",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1475652",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "「학생성공개발원 기관 슬로건 공모전」 교직원 및 학생 대상 2차 투표 참여 협조 요청",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1475652/artclView.do",
-      "topics": [
-        "contest"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-linguistics-general-8764:1475652",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-linguistics-general-8764"
-      ],
-      "content_hash": "c7c13513f68e55464d829f46cd9c189c8587840bc78955b6a7111f39d48eda9a",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1475652"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1475653|aa501b39c220",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1475653",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "연구윤리 표절예방 프로그램 Turnitin 이용 교육 안내",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1475653/artclView.do",
-      "topics": [
-        "research"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-linguistics-general-8764:1475653",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-linguistics-general-8764"
-      ],
-      "content_hash": "aa501b39c220d5fc8129b6afaca718002a5e3fe25b546fa17c6b1868e335e63c",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1475653"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1490203|f1292639fdc9",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1490203",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-01",
-      "title": "[국립대육성] 2026학년도 동계 단기파견 프로그램 지원자 추가 모집 안내",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1490203/artclView.do",
-      "topics": [
-        "international"
-      ],
-      "same_notice_group_id": "same_notice:24ebedb0ef925d4a",
-      "canonical_item_id": "pnu-academic-humanities-general-11352:1490212",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-ee-general-5204",
-        "pnu-academic-eehome-undergrad-3028",
-        "pnu-academic-humanities-general-11352",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-pharmacy-undergrad-5754"
-      ],
-      "content_hash": "f1292639fdc9f8ee19f506e62b36a5a46ac302bdf882a269dc85ee8c024b436d",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1490203"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1490204|f2f364788849",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1490204",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-01",
-      "title": "[국립대육성] 2026학년도 동계 글로벌 현장실무 프로젝트 참여학생 추천 및 모집 안내",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1490204/artclView.do",
-      "topics": [],
-      "same_notice_group_id": "same_notice:7107ab7ca9124987",
-      "canonical_item_id": "pnu-academic-china-general-2652:1490321",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-china-general-2652",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-nanomecha-general-10848",
-        "pnu-academic-ocean-general-12787",
-        "pnu-academic-pnuenv-general-5930"
-      ],
-      "content_hash": "f2f3647888494760b654c423ddadcc13ea172640da17e9ea2d91790e09774e68",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1490204"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1490309|397888c1dd00",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1490309",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-01",
-      "title": "「금융감독원과 함께하는 금융교육(2회차)」 개최 안내",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1490309/artclView.do",
-      "topics": [],
-      "same_notice_group_id": "same_notice:ef29892f03a1e284",
-      "canonical_item_id": "pnu-academic-humanities-general-11352:1490237",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-china-general-2652",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-humanities-general-11352",
-        "pnu-academic-japan-undergrad-8796",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-stat-general-4227",
-        "pnu-academic-ste-general-9557"
-      ],
-      "content_hash": "397888c1dd00352642478294841453fdc53718f7765eb42d1171a1c08daffc3d",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1490309"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1490376|8b17a74f15c0",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1490376",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-02",
-      "title": "[국립대육성] 2026학년도 동계 한국·일본 대학생 공동 지역혁신 프로젝트 교류 참여학생",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1490376/artclView.do",
-      "topics": [],
-      "same_notice_group_id": "same_notice:abb192173a90b33e",
-      "canonical_item_id": "pnu-academic-bce-general-5008:1490490",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-convention-general-2097",
-        "pnu-academic-hid-general-10650",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-nanomecha-general-10848",
-        "pnu-academic-ome-general-9051"
-      ],
-      "content_hash": "8b17a74f15c03f39faec0976514479a0df95ecda13aa6345b92b284424daff39",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1490376"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-linguistics-general-8764:1490691|e4fd65f4e2e7",
-      "event_type": "added",
-      "notice_id": "pnu-academic-linguistics-general-8764:1490691",
-      "source_id": "pnu-academic-linguistics-general-8764",
-      "source_name": "부산대 언어정보학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-04",
-      "title": "[재학생맞춤형고용서비스]'공모전 실전 스쿨' 프로그램 운영 안내",
-      "url": "https://linguistics.pusan.ac.kr/bbs/linguistics/226/1490691/artclView.do",
-      "topics": [
-        "contest",
-        "campus_service"
-      ],
-      "same_notice_group_id": "same_notice:5fd70deb39287649",
-      "canonical_item_id": "pnu-academic-atmos-general-4950:1490639",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-linguistics-general-8764"
-      ],
-      "content_hash": "e4fd65f4e2e7981224a179aec799dd341fff432d48ba1294e86c5c88fbebb09c",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-linguistics-general-8764:1490691"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-math-career-11232:1475387|ad7b2f565426",
-      "event_type": "added",
-      "notice_id": "pnu-academic-math-career-11232:1475387",
-      "source_id": "pnu-academic-math-career-11232",
-      "source_name": "부산대 수학과 취업관련",
-      "source_category": "academic_unit_career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "career"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-27",
-      "title": "현대퓨처넷 추천채용 안내 및 홍보",
-      "url": "https://math.pusan.ac.kr/bbs/math/1392/1475387/artclView.do",
-      "topics": [
-        "career",
-        "recruitment"
-      ],
-      "same_notice_group_id": "same_notice:b6e9c573e7e3d1b7",
-      "canonical_item_id": "pnu-academic-hanmun-career-6084:1475413",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-hanmun-career-6084",
-        "pnu-academic-math-career-11232"
-      ],
-      "content_hash": "ad7b2f565426925c63497653fc18becfce47931faca19e957c00fdf8196c913d",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-math-career-11232:1475387"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-math-career-11232:1490439|c7e8d3176435",
-      "event_type": "added",
-      "notice_id": "pnu-academic-math-career-11232:1490439",
-      "source_id": "pnu-academic-math-career-11232",
-      "source_name": "부산대 수학과 취업관련",
-      "source_category": "academic_unit_career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "career"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-02",
-      "title": "[국립대육성] 2026학년도 동계 한국·일본 대학생 공동 지역혁신 프로젝트 교류 참여학생 추천 및 모집 안내",
-      "url": "https://math.pusan.ac.kr/bbs/math/1392/1490439/artclView.do",
-      "topics": [
-        "career"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-math-career-11232:1490439",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-math-career-11232"
-      ],
-      "content_hash": "c7e8d317643585a7adf5345cd579928daa15036e0196dbddd6ca0560d2c1c73f",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-math-career-11232:1490439"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-math-career-11232:1490537|56d801a59a47",
-      "event_type": "added",
-      "notice_id": "pnu-academic-math-career-11232:1490537",
-      "source_id": "pnu-academic-math-career-11232",
-      "source_name": "부산대 수학과 취업관련",
-      "source_category": "academic_unit_career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "career"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-03",
-      "title": "[재학생맞춤형고용서비스] '공모전 실전 스쿨'프로그램 홍보",
-      "url": "https://math.pusan.ac.kr/bbs/math/1392/1490537/artclView.do",
-      "topics": [
-        "career",
-        "contest",
-        "campus_service"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-math-career-11232:1490537",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-math-career-11232"
-      ],
-      "content_hash": "56d801a59a47fbdc3dae7e9a7aaf61db9b6075677f69325e4c7cda9a5029e96e",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-math-career-11232:1490537"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-math-career-11232:1490668|7c012825951c",
-      "event_type": "added",
-      "notice_id": "pnu-academic-math-career-11232:1490668",
-      "source_id": "pnu-academic-math-career-11232",
-      "source_name": "부산대 수학과 취업관련",
-      "source_category": "academic_unit_career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "career"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-04",
-      "title": "㈜한텍 경영관리부(재무·회계) 추천채용 안내 및 홍보",
-      "url": "https://math.pusan.ac.kr/bbs/math/1392/1490668/artclView.do",
-      "topics": [
-        "career",
-        "recruitment"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-math-career-11232:1490668",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-math-career-11232"
-      ],
-      "content_hash": "7c012825951c71d8ab9092b5d232a5b127eb12b39b28ec4c86f1f44378586340",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-math-career-11232:1490668"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-math-undergrad-11218:1475144|4fb2adae0f3e",
-      "event_type": "added",
-      "notice_id": "pnu-academic-math-undergrad-11218:1475144",
-      "source_id": "pnu-academic-math-undergrad-11218",
-      "source_name": "부산대 수학과 학부공지",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "2026학년도 동계 계절학기·어학연수 자비 프로그램 선발 안내",
-      "url": "https://math.pusan.ac.kr/bbs/math/867/1475144/artclView.do",
-      "topics": [
-        "undergraduate",
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:a32701de130b0d6f",
-      "canonical_item_id": "pnu-academic-fashion-general-8612:1475198",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-fashion-general-8612",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-math-undergrad-11218"
-      ],
-      "content_hash": "4fb2adae0f3e46ea09ef9bd20cd3983443500e9a1387d2839e0baa5c787b1944",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-math-undergrad-11218:1475144"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-math-undergrad-11218:1475201|dde75811eb84",
-      "event_type": "added",
-      "notice_id": "pnu-academic-math-undergrad-11218:1475201",
-      "source_id": "pnu-academic-math-undergrad-11218",
-      "source_name": "부산대 수학과 학부공지",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내",
-      "url": "https://math.pusan.ac.kr/bbs/math/867/1475201/artclView.do",
-      "topics": [
-        "undergraduate",
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:5ce59a91d8206c22",
-      "canonical_item_id": "pnu-academic-pharmacy-undergrad-5754:1475149",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-aerospace-scholarship-1449",
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-biology-undergrad-5536",
-        "pnu-academic-bkorea-undergrad-3346",
-        "pnu-academic-chem-general-6291",
-        "pnu-academic-ee-general-5204",
-        "pnu-academic-fashion-general-8612",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-math-undergrad-11218",
-        "pnu-academic-me-scholarship-sub01-05",
-        "pnu-academic-ome-scholarship-9052",
-        "pnu-academic-pharmacy-undergrad-5754",
-        "pnu-academic-phys-undergrad-12920",
-        "pnu-academic-semi-general-2869",
-        "pnu-academic-stat-general-4227",
-        "pnu-academic-ste-scholarship-9558"
-      ],
-      "content_hash": "dde75811eb8416d7637ee34ecffe13cd7f628a8fd0853f5bde88e03173dceb41",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-math-undergrad-11218:1475201"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-math-undergrad-11218:1475321|25cd70d19f56",
-      "event_type": "added",
-      "notice_id": "pnu-academic-math-undergrad-11218:1475321",
-      "source_id": "pnu-academic-math-undergrad-11218",
-      "source_name": "부산대 수학과 학부공지",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-27",
-      "title": "2027 교원임용 2차 특강_「교육현장 실전 수업설계와 적용」신청 안내",
-      "url": "https://math.pusan.ac.kr/bbs/math/867/1475321/artclView.do",
-      "topics": [
-        "undergraduate",
-        "event",
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:6620fc6e34c472c0",
-      "canonical_item_id": "pnu-academic-cdfs-general-1556:1475329",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-cdfs-general-1556",
-        "pnu-academic-math-undergrad-11218"
-      ],
-      "content_hash": "25cd70d19f564ebb3622bc573774743a2b71ab2ffea9474eaedbfe915ccd754c",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-math-undergrad-11218:1475321"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-math-undergrad-11218:1475703|d4c79e4ec86e",
-      "event_type": "added",
-      "notice_id": "pnu-academic-math-undergrad-11218:1475703",
-      "source_id": "pnu-academic-math-undergrad-11218",
-      "source_name": "부산대 수학과 학부공지",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[국립대육성] 2026학년도 동계 단기파견 프로그램 지원자 추가 모집 안내",
-      "url": "https://math.pusan.ac.kr/bbs/math/867/1475703/artclView.do",
-      "topics": [
-        "undergraduate",
-        "international"
-      ],
-      "same_notice_group_id": "same_notice:2e791a6b1829e98d",
-      "canonical_item_id": "pnu-academic-history-general-6500:1490195",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-history-general-6500",
-        "pnu-academic-math-undergrad-11218",
-        "pnu-academic-sportscience-general-3107",
-        "pnu-academic-stat-general-4227",
-        "pnu-academic-ste-general-9557"
-      ],
-      "content_hash": "d4c79e4ec86e65fc697e268887fb48543c053d9ea945415e335bf90d0cb9fc73",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-math-undergrad-11218:1475703"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-math-undergrad-11218:1475725|d222ed45b954",
-      "event_type": "added",
-      "notice_id": "pnu-academic-math-undergrad-11218:1475725",
-      "source_id": "pnu-academic-math-undergrad-11218",
-      "source_name": "부산대 수학과 학부공지",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[국립대육성] 2026학년도 동계 글로벌 비즈니스 영어 역량강화 프로그램 참여학생 추천 및 모집 안내",
-      "url": "https://math.pusan.ac.kr/bbs/math/867/1475725/artclView.do",
-      "topics": [
-        "undergraduate",
-        "career"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-math-undergrad-11218:1475725",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-math-undergrad-11218"
-      ],
-      "content_hash": "d222ed45b954a77e4b0ab1cc7f38cd0dbbbbf6e8b3659e28935c5bbfea66223c",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-math-undergrad-11218:1475725"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3579|4e544bbedd5d",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-grad-sub01-02:3579",
-      "source_id": "pnu-academic-me-grad-sub01-02",
-      "source_name": "부산대 기계공학부 대학원공지",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-27",
-      "title": "2027학년도 논술고사 시행에 따른 건물 출입 통제 협조 요청",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_02.php?db=gradnotice&seq=3579&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "graduate"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-me-grad-sub01-02:3579",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "4e544bbedd5d5220a601b42c99237b676ae375491505981bc7ba587e89c368e4",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-me-grad-sub01-02:3579"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3580|e41b0ea2e42e",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-grad-sub01-02:3580",
-      "source_id": "pnu-academic-me-grad-sub01-02",
-      "source_name": "부산대 기계공학부 대학원공지",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-27",
-      "title": "[제어전공] 2026학년도 전기 학위논문발표 일정 일림(중간발표자 포함)",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_02.php?db=gradnotice&seq=3580&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "graduate",
-        "graduation"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-me-grad-sub01-02:3580",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "e41b0ea2e42e0f5171173898e8efe99a159a17adb15df2f0640ccd68f7ba22aa",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-me-grad-sub01-02:3580"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3581|922fcd8ac4bc",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-grad-sub01-02:3581",
-      "source_id": "pnu-academic-me-grad-sub01-02",
-      "source_name": "부산대 기계공학부 대학원공지",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-27",
-      "title": "연구윤리 표절예방 프로그램 Turnitin 이용교육 안내",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_02.php?db=gradnotice&seq=3581&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "graduate",
-        "research"
-      ],
-      "same_notice_group_id": "same_notice:9d2b4e6672166ddb",
-      "canonical_item_id": "pnu-academic-cdfs-general-1556:1475318",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-cdfs-general-1556",
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "922fcd8ac4bc576b68821dea261d5b60477512eedf68c0a033448856708d1b53",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-me-grad-sub01-02:3581"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3582|c1c41ab34b6a",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-grad-sub01-02:3582",
-      "source_id": "pnu-academic-me-grad-sub01-02",
-      "source_name": "부산대 기계공학부 대학원공지",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-27",
-      "title": "(교육부) 오라클 자바(Oracle Java) 취약점 업데이트 조치 권고",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_02.php?db=gradnotice&seq=3582&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "graduate"
-      ],
-      "same_notice_group_id": "same_notice:4a92e14d7a1d25ea",
-      "canonical_item_id": "pnu-academic-bce-general-5012:1475362",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bce-general-5012",
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "c1c41ab34b6a0fd43b8f2f3f8f1ccd632e80d2ca7559eb58abe8351b086cd980",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-me-grad-sub01-02:3582"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3584|25983cd79244",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-grad-sub01-02:3584",
-      "source_id": "pnu-academic-me-grad-sub01-02",
-      "source_name": "부산대 기계공학부 대학원공지",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[BK21 대학원혁신실] 「2026학년도 BK21 Bridge 대학원생 장학 프로그램」 신...",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_02.php?db=gradnotice&seq=3584&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "graduate",
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-me-grad-sub01-02:3584",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "25983cd792443b98fa1512027f9769b0c9be400b5abd1703944880f91262814f",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-me-grad-sub01-02:3584"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3585|79c13f68c6cb",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-grad-sub01-02:3585",
-      "source_id": "pnu-academic-me-grad-sub01-02",
-      "source_name": "부산대 기계공학부 대학원공지",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[BK21 대학원혁신] 2026학년도 대학원 비교과 프로그램(PNU-GCCP) 12월 운영...",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_02.php?db=gradnotice&seq=3585&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "graduate"
-      ],
-      "same_notice_group_id": "same_notice:e7f7f03e177b4b29",
-      "canonical_item_id": "pnu-academic-convention-grad-2927:1475686",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-convention-grad-2927",
-        "pnu-academic-history-grad-6510",
-        "pnu-academic-japan-grad-8797",
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "79c13f68c6cb3b4356187cc7936c7aa553081b45eeebfb5c6caf36a72eb80083",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-me-grad-sub01-02:3585"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3586|b8b26a3a0759",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-grad-sub01-02:3586",
-      "source_id": "pnu-academic-me-grad-sub01-02",
-      "source_name": "부산대 기계공학부 대학원공지",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[BK21 대학원혁신] 2026학년도 학문후속세대 맞춤형 실전 스피치 역량강화 프로그램 운...",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_02.php?db=gradnotice&seq=3586&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "graduate",
-        "career"
-      ],
-      "same_notice_group_id": "same_notice:3fb159ea21afd254",
-      "canonical_item_id": "pnu-academic-japan-grad-8797:1475688",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-grad-8797",
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "b8b26a3a0759d60c0f613df3757a0df341818414949a91478068dc78a1006b7b",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-me-grad-sub01-02:3586"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3587|dea87446d09c",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-grad-sub01-02:3587",
-      "source_id": "pnu-academic-me-grad-sub01-02",
-      "source_name": "부산대 기계공학부 대학원공지",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[BK21 대학원혁신실]「2026학년도 학문후속세대 강의 역량 강화 지원사업」운영 안내",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_02.php?db=gradnotice&seq=3587&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "graduate",
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:c814a4a0c067443f",
-      "canonical_item_id": "pnu-academic-japan-grad-8797:1475687",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-japan-grad-8797",
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "dea87446d09c8880afcfcd10832976cf8575d66f32a4ac15f3496f327f63791c",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-me-grad-sub01-02:3587"
-    },
     {
       "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3588|c5fac278a343",
       "event_type": "added",
@@ -34311,7 +32188,2127 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-onestop-notices:2249"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-aerospace-scholarship-1449:1472824|3606f0ca3257",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-aerospace-scholarship-1449:1472824",
+      "source_id": "pnu-academic-aerospace-scholarship-1449",
+      "source_name": "부산대 항공우주공학과 장학금 안내",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-12",
+      "title": "2027년 지방 국립대학 전액 장학금 시행 관련 안내문 배포",
+      "url": "https://aerospace.pusan.ac.kr/bbs/aerospace/237/1472824/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:4accb2a9a9367a07",
+      "canonical_item_id": "pnu-academic-aerospace-scholarship-1449:1472824",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-aerospace-scholarship-1449",
+        "pnu-academic-linguistics-general-8764"
+      ],
+      "content_hash": "3606f0ca3257c08d26c5eec46871e05ddcd26bcdf6feb9a4ae6f496b3f5e5456",
+      "previous_content_hash": "6fe8f028362fa7d658c84ad35a16b7e6d01208b8fd419dab2c4e1ff25ec46f22",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-aerospace-scholarship-1449:1472824"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-aerospace-scholarship-1449:1474368|33f05e923f57",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-aerospace-scholarship-1449:1474368",
+      "source_id": "pnu-academic-aerospace-scholarship-1449",
+      "source_name": "부산대 항공우주공학과 장학금 안내",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-19",
+      "title": "2027년 1학기 국가장학금 1차 신청 안내",
+      "url": "https://aerospace.pusan.ac.kr/bbs/aerospace/237/1474368/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:1a227dd78c606f94",
+      "canonical_item_id": "pnu-graduate-dent-grad-3456:1474272",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-aerospace-scholarship-1449",
+        "pnu-academic-atmos-general-4950",
+        "pnu-academic-bce-general-5008",
+        "pnu-academic-cdfs-general-1556",
+        "pnu-academic-ee-general-5204",
+        "pnu-academic-fashion-general-8612",
+        "pnu-academic-linguistics-general-8764",
+        "pnu-academic-ocean-scholarship-12797",
+        "pnu-academic-pnuenv-general-5930",
+        "pnu-academic-semi-general-2869",
+        "pnu-graduate-dent-grad-3456"
+      ],
+      "content_hash": "33f05e923f573f6f22d1e72924339995c85d86452959c0c1dddc5c2ce5215448",
+      "previous_content_hash": "2d4d2ce7c2886c6a2bbfb403875bb2501e230106350fed74e3b292f4645ef2af",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-aerospace-scholarship-1449:1474368"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-aerospace-scholarship-1449:1475300|3e3ff6dbf144",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-aerospace-scholarship-1449:1475300",
+      "source_id": "pnu-academic-aerospace-scholarship-1449",
+      "source_name": "부산대 항공우주공학과 장학금 안내",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-26",
+      "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내",
+      "url": "https://aerospace.pusan.ac.kr/bbs/aerospace/237/1475300/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:5ce59a91d8206c22",
+      "canonical_item_id": "pnu-academic-pharmacy-undergrad-5754:1475149",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-aerospace-scholarship-1449",
+        "pnu-academic-atmos-general-4950",
+        "pnu-academic-bce-general-5008",
+        "pnu-academic-biology-undergrad-5536",
+        "pnu-academic-bkorea-undergrad-3346",
+        "pnu-academic-chem-general-6291",
+        "pnu-academic-ee-general-5204",
+        "pnu-academic-fashion-general-8612",
+        "pnu-academic-linguistics-general-8764",
+        "pnu-academic-math-undergrad-11218",
+        "pnu-academic-me-scholarship-sub01-05",
+        "pnu-academic-ome-scholarship-9052",
+        "pnu-academic-pharmacy-undergrad-5754",
+        "pnu-academic-phys-undergrad-12920",
+        "pnu-academic-semi-general-2869",
+        "pnu-academic-stat-general-4227",
+        "pnu-academic-ste-scholarship-9558"
+      ],
+      "content_hash": "3e3ff6dbf144bfaad1947a3ce6f663ce6038ad29b4300a1c833d7facdd18bd6c",
+      "previous_content_hash": "44c65d647787251f63b08dc41ba1ef8dcff5b6dfa1c8d8436a5287029e3b4be5",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-aerospace-scholarship-1449:1475300"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-biz-scholarship-8960:1490848|9d8344aeb225",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-biz-scholarship-8960:1490848",
+      "source_id": "pnu-academic-biz-scholarship-8960",
+      "source_name": "부산대 경영대학/경영학과 취업/장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-08",
+      "title": "[학생성공개발원] (주)디알액시온 2차 추천채용 안내(~12/20)",
+      "url": "https://biz.pusan.ac.kr/bbs/biz/1093/1490848/artclView.do",
+      "topics": [
+        "scholarship",
+        "recruitment"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-biz-scholarship-8960:1490848",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-biz-scholarship-8960"
+      ],
+      "content_hash": "9d8344aeb225a5e0a9a592c44844ce89a9f0f93f315145ec3fca78666d1f6de3",
+      "previous_content_hash": "a43161bbbd8621388b8a5b1e3c6f7a7c8dc4b6b2d6d2b1746578cc15d6cab2c8",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-biz-scholarship-8960:1490848"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-biz-scholarship-8960:1490862|80ca81c01e1b",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-biz-scholarship-8960:1490862",
+      "source_id": "pnu-academic-biz-scholarship-8960",
+      "source_name": "부산대 경영대학/경영학과 취업/장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-08",
+      "title": "[학생성공개발원] (주)인앤컴 추천채용 안내(~12/29)",
+      "url": "https://biz.pusan.ac.kr/bbs/biz/1093/1490862/artclView.do",
+      "topics": [
+        "scholarship",
+        "recruitment"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-biz-scholarship-8960:1490862",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-biz-scholarship-8960"
+      ],
+      "content_hash": "80ca81c01e1bc95900dd4d7a7736f0e4b39d6212ed099d3e93ccda004315db24",
+      "previous_content_hash": "31034ca979341467aa994ed9b8a608131b4b70ded86a508470d1e336c2d50803",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-biz-scholarship-8960:1490862"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-biz-scholarship-8960:1490889|bb15e42cc317",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-biz-scholarship-8960:1490889",
+      "source_id": "pnu-academic-biz-scholarship-8960",
+      "source_name": "부산대 경영대학/경영학과 취업/장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-08",
+      "title": "[학생성공개발원] ㈜클래스101 추천채용 안내(~12/20)",
+      "url": "https://biz.pusan.ac.kr/bbs/biz/1093/1490889/artclView.do",
+      "topics": [
+        "scholarship",
+        "recruitment"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-biz-scholarship-8960:1490889",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-biz-scholarship-8960"
+      ],
+      "content_hash": "bb15e42cc317ff5376d5cb631d5887ee3e83e27d0b9e7fad506ad0d0c5c6480d",
+      "previous_content_hash": "c2a075750d6173eb04340ff013a91d66c0b27e716cc39972ce5dd51b5e5c5d07",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-biz-scholarship-8960:1490889"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-biz-scholarship-8961:1475002|2d320259a7e4",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-biz-scholarship-8961:1475002",
+      "source_id": "pnu-academic-biz-scholarship-8961",
+      "source_name": "부산대 경영대학/경영학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-25",
+      "title": "[장학] 2027 CFA Student Scholarship 신청 안내(~1/8, 10시)",
+      "url": "https://biz.pusan.ac.kr/bbs/biz/1092/1475002/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:72ca84334e3676e7",
+      "canonical_item_id": "pnu-academic-biz-undergrad-8941:1474990",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-biz-scholarship-8961",
+        "pnu-academic-biz-undergrad-8941"
+      ],
+      "content_hash": "2d320259a7e45c175bc48adc9bd9f6bc6f9e93b2d30eac148a592a829bf67842",
+      "previous_content_hash": "15b506a705c9bf5d5216fc799430850ed8c478ff02978773ec494ca12d8c3fa9",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-biz-scholarship-8961:1475002"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-biz-scholarship-8961:1475147|907730770ac7",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-biz-scholarship-8961:1475147",
+      "source_id": "pnu-academic-biz-scholarship-8961",
+      "source_name": "부산대 경영대학/경영학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-26",
+      "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내(~1/7)",
+      "url": "https://biz.pusan.ac.kr/bbs/biz/1092/1475147/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-biz-scholarship-8961:1475147",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-biz-scholarship-8961"
+      ],
+      "content_hash": "907730770ac7fef3792898ba7f5bc169972b1184786cdf0056b40e7d62416fc2",
+      "previous_content_hash": "2d6382469167e81877af8f0d86c80d4b42b635a4afbbda0e3fa9d7804f4a1960",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-biz-scholarship-8961:1475147"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-biz-scholarship-8961:1475665|ff1625248809",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-biz-scholarship-8961:1475665",
+      "source_id": "pnu-academic-biz-scholarship-8961",
+      "source_name": "부산대 경영대학/경영학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-30",
+      "title": "2026학년도 발전기금(일반기금-에스원, NH농협) 장학생 추천 안내(~12/6)",
+      "url": "https://biz.pusan.ac.kr/bbs/biz/1092/1475665/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-biz-scholarship-8961:1475665",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-biz-scholarship-8961"
+      ],
+      "content_hash": "ff16252488095cef3aa95e04abc46272656e2bde62925ec3084ff8c482167081",
+      "previous_content_hash": "474bcc276e76c0fea54ab8908ded0d469d44849984616aac6d21e3c7500bab41",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-biz-scholarship-8961:1475665"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-chemeng-scholarship-6433:1474986|6e63dfa07d2a",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-chemeng-scholarship-6433:1474986",
+      "source_id": "pnu-academic-chemeng-scholarship-6433",
+      "source_name": "부산대 화공생명공학과 취업 및 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-25",
+      "title": "[취업] 하이록코리아 경력직 추천채용",
+      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/778/1474986/artclView.do",
+      "topics": [
+        "scholarship",
+        "recruitment",
+        "career"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-chemeng-scholarship-6433:1474986",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-chemeng-scholarship-6433"
+      ],
+      "content_hash": "6e63dfa07d2a32b8f77b3d402e664c7ee887c632bfcd125d5fbdd82d01853b12",
+      "previous_content_hash": "7394dead845ca0f84810905796dde763eae6830ea74bb07b1b320ed1629ee446",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-chemeng-scholarship-6433:1474986"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-chemeng-scholarship-6433:1490240|c542272585b9",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-chemeng-scholarship-6433:1490240",
+      "source_id": "pnu-academic-chemeng-scholarship-6433",
+      "source_name": "부산대 화공생명공학과 취업 및 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-01",
+      "title": "[취업] 2026학년도 동계 글로벌 비즈니스 영어 역량강화 프로그램",
+      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/778/1490240/artclView.do",
+      "topics": [
+        "scholarship",
+        "career"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-chemeng-scholarship-6433:1490240",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-chemeng-scholarship-6433"
+      ],
+      "content_hash": "c542272585b949c3b4f7c25ef9361191a8d6691b8bbc733aa9c6e8bcf22dc1c4",
+      "previous_content_hash": "a8f81b51094ae342d0cb520ba589e31c63cec36b6e625299fbcd20e3efab7f67",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-chemeng-scholarship-6433:1490240"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-chemeng-scholarship-6433:1490433|1da6068926bb",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-chemeng-scholarship-6433:1490433",
+      "source_id": "pnu-academic-chemeng-scholarship-6433",
+      "source_name": "부산대 화공생명공학과 취업 및 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-02",
+      "title": "[취업] 송원산업㈜ 정규직 신입사원 추천채용",
+      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/778/1490433/artclView.do",
+      "topics": [
+        "scholarship",
+        "recruitment",
+        "career",
+        "dormitory"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-chemeng-scholarship-6433:1490433",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-chemeng-scholarship-6433"
+      ],
+      "content_hash": "1da6068926bbe92ed4acd89829235901d0126d6d467911a0d2ca20e0a86e4118",
+      "previous_content_hash": "442ea67af234b74c2c229f4dd0f1448546d3ecc1ddfe0d62338c65a432f25ffe",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-chemeng-scholarship-6433:1490433"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-chemeng-scholarship-6440:1433590|675f94a6f802",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-chemeng-scholarship-6440:1433590",
+      "source_id": "pnu-academic-chemeng-scholarship-6440",
+      "source_name": "부산대 화공생명공학과 장학회 게시판",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-04-06",
+      "title": "2025문창화공장학회 공익법인 결산서류 공시",
+      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/1312/1433590/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-chemeng-scholarship-6440:1433590",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-chemeng-scholarship-6440"
+      ],
+      "content_hash": "675f94a6f802bd3a04a0014f908a3837396ad92a7682ca3cb03728159305fda5",
+      "previous_content_hash": "7702e3d6c8c98fb7239927c51effc0233653d5952f028ad6584372dca52d9f6e",
+      "archive_file": "./archive/2026-04.json",
+      "archive_item_id": "pnu-academic-chemeng-scholarship-6440:1433590"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-chemeng-scholarship-6440:1433591|3344b656e94a",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-chemeng-scholarship-6440:1433591",
+      "source_id": "pnu-academic-chemeng-scholarship-6440",
+      "source_name": "부산대 화공생명공학과 장학회 게시판",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-04-06",
+      "title": "2025문창화공장학회 기부금모금액 및 활용실적명세서",
+      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/1312/1433591/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-chemeng-scholarship-6440:1433591",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-chemeng-scholarship-6440"
+      ],
+      "content_hash": "3344b656e94a52e84ebb82ac717da301518b32a0dd4b1c98ebaa764ee545a7c8",
+      "previous_content_hash": "014d1bb6d29a1502a1de77d7d89cfbbc8f93f77c586a5bb1973a43f532dd00b7",
+      "archive_file": "./archive/2026-04.json",
+      "archive_item_id": "pnu-academic-chemeng-scholarship-6440:1433591"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-chemeng-scholarship-6440:957794|448325fb9d73",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-chemeng-scholarship-6440:957794",
+      "source_id": "pnu-academic-chemeng-scholarship-6440",
+      "source_name": "부산대 화공생명공학과 장학회 게시판",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2025-04-10",
+      "title": "2024문창화공장학회 기부금모금액 및 활용실적명세서",
+      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/1312/957794/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-chemeng-scholarship-6440:957794",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-chemeng-scholarship-6440"
+      ],
+      "content_hash": "448325fb9d73939ffc03190a90ba7a4d082e5c983f4661c13113487a39604d55",
+      "previous_content_hash": "0b07f646619040311187dfe200b264cdb56c4f27b3a06c0b064c591ffddece89",
+      "archive_file": "./archive/2025-04.json",
+      "archive_item_id": "pnu-academic-chemeng-scholarship-6440:957794"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-china-scholarship-3084:1467851|49c06d8b2ed8",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-china-scholarship-3084:1467851",
+      "source_id": "pnu-academic-china-scholarship-3084",
+      "source_name": "부산대 중어중문학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-10-23",
+      "title": "2026년 2학기 푸른등대 기부장학금(2차) 신규장학생 선발 안내",
+      "url": "https://china.pusan.ac.kr/bbs/china/332/1467851/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:ae850947bc29bdbb",
+      "canonical_item_id": "pnu-academic-atmos-general-4950:1467943",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-atmos-general-4950",
+        "pnu-academic-china-scholarship-3084",
+        "pnu-academic-eehome-undergrad-3028",
+        "pnu-academic-hanmun-undergrad-6062",
+        "pnu-academic-linguistics-general-8764",
+        "pnu-academic-semi-general-2869",
+        "pnu-academic-stat-general-4227"
+      ],
+      "content_hash": "49c06d8b2ed89d6086dee171c4c7ffed92bfaee3ba2db379edd3f11a31fe124f",
+      "previous_content_hash": "d341ff4c05755083eccef4aa0b9201ad1b9f7637e8dfbe45c36ec35846a87d6e",
+      "archive_file": "./archive/2026-10.json",
+      "archive_item_id": "pnu-academic-china-scholarship-3084:1467851"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-china-scholarship-3084:1468730|b7a424b5a2bb",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-china-scholarship-3084:1468730",
+      "source_id": "pnu-academic-china-scholarship-3084",
+      "source_name": "부산대 중어중문학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-10-29",
+      "title": "2027년도 한국지도자육성장학재단 장학생 선발 안내",
+      "url": "https://china.pusan.ac.kr/bbs/china/332/1468730/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:dbbc51608afe830f",
+      "canonical_item_id": "pnu-academic-archaeology-undergrad-3497:1468716",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-archaeology-undergrad-3497",
+        "pnu-academic-bkorea-undergrad-3346",
+        "pnu-academic-china-scholarship-3084"
+      ],
+      "content_hash": "b7a424b5a2bbe89f10eefb417716b08af39a67d14a4e83af83a6cc4fcb4f6a01",
+      "previous_content_hash": "ea1a963e7b0da0d125616946fc285909da63b4fe8eae3673f8ae6f2e583ddea9",
+      "archive_file": "./archive/2026-10.json",
+      "archive_item_id": "pnu-academic-china-scholarship-3084:1468730"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-china-scholarship-3084:1471569|1a3462bebb7e",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-china-scholarship-3084:1471569",
+      "source_id": "pnu-academic-china-scholarship-3084",
+      "source_name": "부산대 중어중문학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-05",
+      "title": "2027년도 관정재단 장학생 선발 안내",
+      "url": "https://china.pusan.ac.kr/bbs/china/332/1471569/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:3603f0acaac7113b",
+      "canonical_item_id": "pnu-academic-china-scholarship-3084:1471569",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-china-scholarship-3084",
+        "pnu-academic-japan-scholarship-8798"
+      ],
+      "content_hash": "1a3462bebb7ef6249a278e04667773c9112e1d267a84708e0d9a924c59f42570",
+      "previous_content_hash": "a2de75e565dd26d5c7f220687d384f510bc5bf0b94529bd968855ab08a1a5448",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-china-scholarship-3084:1471569"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-comm-scholarship-12534:1126326|795a7b9f0c8f",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-comm-scholarship-12534:1126326",
+      "source_id": "pnu-academic-comm-scholarship-12534",
+      "source_name": "부산대 미디어커뮤니케이션학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2025-04-11",
+      "title": "2025학년도 1학기 장학사정관 추천 학업지원장학생 선발계획 알림",
+      "url": "https://comm.pusan.ac.kr/bbs/comm/1636/1126326/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:6655e3295d020af5",
+      "canonical_item_id": "pnu-academic-comm-general-12538:1126060",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-comm-general-12538",
+        "pnu-academic-comm-scholarship-12534"
+      ],
+      "content_hash": "795a7b9f0c8f578d30cabc95109f7438141a856c2537537fcad7230ab33a1805",
+      "previous_content_hash": "acb9989ef047fe16d9a86e80b3d698de69c43b4f31e5a39baf5104a4fff0820d",
+      "archive_file": "./archive/2025-04.json",
+      "archive_item_id": "pnu-academic-comm-scholarship-12534:1126326"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-comm-scholarship-12534:1126327|a7f89f49d2e2",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-comm-scholarship-12534:1126327",
+      "source_id": "pnu-academic-comm-scholarship-12534",
+      "source_name": "부산대 미디어커뮤니케이션학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2025-06-11",
+      "title": "2025학년도 반석나라 장학회 비전장학금 장학생",
+      "url": "https://comm.pusan.ac.kr/bbs/comm/1636/1126327/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-comm-scholarship-12534:1126327",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-comm-scholarship-12534"
+      ],
+      "content_hash": "a7f89f49d2e210ac6f7b9efb77832490202c6ec6142962b505de417a49b52b11",
+      "previous_content_hash": "fa407da1b1d1eeea87e2f6067a416a9d1a812efe90bb965e2c7e95057967135b",
+      "archive_file": "./archive/2025-06.json",
+      "archive_item_id": "pnu-academic-comm-scholarship-12534:1126327"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-comm-scholarship-12534:1434389|9d8ff7eeadea",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-comm-scholarship-12534:1434389",
+      "source_id": "pnu-academic-comm-scholarship-12534",
+      "source_name": "부산대 미디어커뮤니케이션학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-04-10",
+      "title": "2026학년도 국가우수(인문100년) 신규장학생 추천",
+      "url": "https://comm.pusan.ac.kr/bbs/comm/1636/1434389/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-comm-scholarship-12534:1434389",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-comm-scholarship-12534"
+      ],
+      "content_hash": "9d8ff7eeadea9d4acd1c95a4959d49aff065a689d99083936092cfc8809d8382",
+      "previous_content_hash": "37c8c7adc2056b39834d2fe627462537c14de04ab2dc0ca5fa23b6ba6489198b",
+      "archive_file": "./archive/2026-04.json",
+      "archive_item_id": "pnu-academic-comm-scholarship-12534:1434389"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-convention-scholarship-2929:879157|ba1e34e5a946",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-convention-scholarship-2929:879157",
+      "source_id": "pnu-academic-convention-scholarship-2929",
+      "source_name": "부산대 관광컨벤션학과 장학안내",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2021-06-01",
+      "title": "OK배정장학재단 7기 OK생활장학생 선발 안내",
+      "url": "https://convention.pusan.ac.kr/bbs/convention/272/879157/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-convention-scholarship-2929:879157",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-convention-scholarship-2929"
+      ],
+      "content_hash": "ba1e34e5a9464410ce9d5c911a1ff8b8eb9f090a009f8e916666cfafb64db201",
+      "previous_content_hash": "60388a25b3ad45452dedcc3018d66f2e3dd902baa70d8bc919f026e3859a61a6",
+      "archive_file": "./archive/2021-06.json",
+      "archive_item_id": "pnu-academic-convention-scholarship-2929:879157"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-convention-scholarship-2929:879158|98328ba9bee3",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-convention-scholarship-2929:879158",
+      "source_id": "pnu-academic-convention-scholarship-2929",
+      "source_name": "부산대 관광컨벤션학과 장학안내",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2021-06-03",
+      "title": "2021학년도 1학기 경제사정 곤란 대학생 국가장학금 추가 지원 신청 알림",
+      "url": "https://convention.pusan.ac.kr/bbs/convention/272/879158/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-convention-scholarship-2929:879158",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-convention-scholarship-2929"
+      ],
+      "content_hash": "98328ba9bee36c4075616684160002d9bf09a89e09c303c1352e109abe42fee3",
+      "previous_content_hash": "4709e59a343288e1f8aaa2e49959b94bdab1ccfe7b5d80d51a47b9b6616d69fc",
+      "archive_file": "./archive/2021-06.json",
+      "archive_item_id": "pnu-academic-convention-scholarship-2929:879158"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-convention-scholarship-2929:879159|f9aa080dd88e",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-convention-scholarship-2929:879159",
+      "source_id": "pnu-academic-convention-scholarship-2929",
+      "source_name": "부산대 관광컨벤션학과 장학안내",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2021-06-03",
+      "title": "2021년 제30회 사랑의 날개 장애인 대학생 장학금 지원",
+      "url": "https://convention.pusan.ac.kr/bbs/convention/272/879159/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-convention-scholarship-2929:879159",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-convention-scholarship-2929"
+      ],
+      "content_hash": "f9aa080dd88ef7e0355f05001025e42688d383174eb59721bd9f09bd90ac17c9",
+      "previous_content_hash": "98ebfe49cbe6c75982cd4451d284c4153a12b1b087559c19c270915dcf48731c",
+      "archive_file": "./archive/2021-06.json",
+      "archive_item_id": "pnu-academic-convention-scholarship-2929:879159"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-cse-general-14221:1490896|b650feeb3175",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-cse-general-14221:1490896",
+      "source_id": "pnu-academic-cse-general-14221",
+      "source_name": "부산대 정보컴퓨터공학부 공지사항",
+      "source_category": "academic_unit_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "general"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-08",
+      "title": "[수업]AI 스마트기기 등을 활용한 시험 부정행위 방지 대책 안내 및 협조 요청",
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2055/1490896/artclView.do",
+      "topics": [
+        "course"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-cse-general-14221:1490896",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-cse-general-14221"
+      ],
+      "content_hash": "b650feeb31750dcfe7e666c74611a1512545c6ecc9a86de43bb1d0bef49f2a41",
+      "previous_content_hash": "418563c985ec3ed2d4dd02df4c760abf633b9bc38c7fd115ebe8b366f2130f5c",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-cse-general-14221:1490896"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-cse-general-14221:1490902|96af5a508525",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-cse-general-14221:1490902",
+      "source_id": "pnu-academic-cse-general-14221",
+      "source_name": "부산대 정보컴퓨터공학부 공지사항",
+      "source_category": "academic_unit_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "general"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-08",
+      "title": "[수업]2026학년도 2학기 강의평가 실시 안내",
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2055/1490902/artclView.do",
+      "topics": [
+        "course"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-cse-general-14221:1490902",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-cse-general-14221"
+      ],
+      "content_hash": "96af5a5085256737efcdb8594e4c84e4d3997fedd7e65f9c502c6ff2776565cf",
+      "previous_content_hash": "98b8d12f0487d82ef6ce08f6b48a8163fbceac0e6e5c6031f3f1936398d43e03",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-cse-general-14221:1490902"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-cse-general-14221:1490984|534a842bb370",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-cse-general-14221:1490984",
+      "source_id": "pnu-academic-cse-general-14221",
+      "source_name": "부산대 정보컴퓨터공학부 공지사항",
+      "source_category": "academic_unit_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "general"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-09",
+      "title": "[등록] 2026학년도 겨울 계절·도약수업 등록금 납부 및 수강취소 안내",
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2055/1490984/artclView.do",
+      "topics": [
+        "course",
+        "tuition"
+      ],
+      "same_notice_group_id": "same_notice:3b6d8d66b62d8143",
+      "canonical_item_id": "pnu-academic-biz-undergrad-8941:1490970",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-bce-general-5008",
+        "pnu-academic-bce-general-5012",
+        "pnu-academic-biz-undergrad-8941",
+        "pnu-academic-bkorea-undergrad-3346",
+        "pnu-academic-chem-general-6291",
+        "pnu-academic-cse-general-14221",
+        "pnu-academic-energy-general-5109",
+        "pnu-academic-fashion-general-8612",
+        "pnu-academic-history-general-6500",
+        "pnu-academic-nanomecha-general-10848",
+        "pnu-academic-ome-general-9051",
+        "pnu-academic-pnutrade-undergrad-2560",
+        "pnu-academic-russia-undergrad-2316",
+        "pnu-academic-semi-general-2869",
+        "pnu-academic-sportscience-general-3107",
+        "pnu-academic-stat-general-4227",
+        "pnu-academic-ste-general-9557"
+      ],
+      "content_hash": "534a842bb370fca0be05c0505b68db22093630940d4e2f0c3a52dd7e1c00ad5a",
+      "previous_content_hash": "869eb16e2e096830f14d431710fd1ca6ce484d28161c65f6c7ee732efb4b2adb",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-cse-general-14221:1490984"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-cse-general-14227:1490682|641d2bd19c31",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-cse-general-14227:1490682",
+      "source_id": "pnu-academic-cse-general-14227",
+      "source_name": "부산대 정보컴퓨터공학부 공지사항",
+      "source_category": "academic_unit_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "general"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-04",
+      "title": "[연구진흥과] 2027 박사후연구과정(Post-Doc.) 지원사업 신청 안내(~12/14)",
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2058/1490682/artclView.do",
+      "topics": [
+        "graduate",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-cse-general-14227:1490682",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-cse-general-14227"
+      ],
+      "content_hash": "641d2bd19c310b342fa90fee7965aec279135d0e1d76301f0fa1477504432d49",
+      "previous_content_hash": "919ff8c32961103f138e0b944e42edc3ec28f04033aec61f3d2a5fa58ba03400",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-cse-general-14227:1490682"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-cse-general-14227:1490759|2f84e882d9b9",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-cse-general-14227:1490759",
+      "source_id": "pnu-academic-cse-general-14227",
+      "source_name": "부산대 정보컴퓨터공학부 공지사항",
+      "source_category": "academic_unit_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "general"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-07",
+      "title": "[장영실AI연구원] 2026 AX1000 프로그램 신청자 2차 모집 안내(~12/13)",
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2058/1490759/artclView.do",
+      "topics": [
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-cse-general-14227:1490759",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-cse-general-14227"
+      ],
+      "content_hash": "2f84e882d9b9f4afba1f6a636c1cb746ffb43149e0ccc8d2357801b5289122e3",
+      "previous_content_hash": "696c20e302a0c448fb2299f74fe1d0070dbfe6c97011643d3fe9abf3a13f4684",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-cse-general-14227:1490759"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-cse-general-14227:1490847|a2f9c3f08936",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-cse-general-14227:1490847",
+      "source_id": "pnu-academic-cse-general-14227",
+      "source_name": "부산대 정보컴퓨터공학부 공지사항",
+      "source_category": "academic_unit_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "general"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-08",
+      "title": "[BK21] 2026 학문후속세대 맞춤형 실전 스피치 역량강화 프로그램 운영 안내(수정)",
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2058/1490847/artclView.do",
+      "topics": [
+        "career"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-cse-general-14227:1490847",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-cse-general-14227"
+      ],
+      "content_hash": "a2f9c3f0893654f398db1eb90b99e8a1902c89cb0f42a9a996af7631098769ea",
+      "previous_content_hash": "3d7a633fb517064620c635454148db26e5cf57cb33241927d6b4f00cd5770229",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-cse-general-14227:1490847"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-energy-scholarship-5110:1458551|9359d916c6e1",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-energy-scholarship-5110:1458551",
+      "source_id": "pnu-academic-energy-scholarship-5110",
+      "source_name": "부산대 나노에너지공학과/미래에너지전공 장학정보 게시판",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-09-01",
+      "title": "2026학년도 2학기 고졸 후학습자 장학사업(희망사다리 Ⅱ유형) 신규 장학생 신청 안내",
+      "url": "https://energy.pusan.ac.kr/bbs/energy/588/1458551/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-energy-scholarship-5110:1458551",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-energy-scholarship-5110"
+      ],
+      "content_hash": "9359d916c6e198b364d7e2977a9a658ab389fa6ccb782b580c6e48a0f3599776",
+      "previous_content_hash": "a43f917ce59056d35e62004af6855873675fcfc47e35f9fd6e7a710bf8a98d49",
+      "archive_file": "./archive/2026-09.json",
+      "archive_item_id": "pnu-academic-energy-scholarship-5110:1458551"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-energy-scholarship-5110:1468606|eb217e16c0f4",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-energy-scholarship-5110:1468606",
+      "source_id": "pnu-academic-energy-scholarship-5110",
+      "source_name": "부산대 나노에너지공학과/미래에너지전공 장학정보 게시판",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-10-28",
+      "title": "2027년도 한국지도자육성장학재단 장학생 선발 안내",
+      "url": "https://energy.pusan.ac.kr/bbs/energy/588/1468606/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:3390fdd9f4fc4d92",
+      "canonical_item_id": "pnu-academic-atmos-general-4950:1468550",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-atmos-general-4950",
+        "pnu-academic-energy-scholarship-5110",
+        "pnu-academic-nanomecha-scholarship-10850"
+      ],
+      "content_hash": "eb217e16c0f45d0afb1ad17cb78145d1f6068132ef85ab5226bf337dc24d0953",
+      "previous_content_hash": "b2e8ff8d10f998f9328c242a0f903ae710eac91cce23dbb87545ad8446cb4d94",
+      "archive_file": "./archive/2026-10.json",
+      "archive_item_id": "pnu-academic-energy-scholarship-5110:1468606"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-energy-scholarship-5110:1474596|8ecbd08268fd",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-energy-scholarship-5110:1474596",
+      "source_id": "pnu-academic-energy-scholarship-5110",
+      "source_name": "부산대 나노에너지공학과/미래에너지전공 장학정보 게시판",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-20",
+      "title": "2027학년도 1학기 국가장학금 1차 신청 안내",
+      "url": "https://energy.pusan.ac.kr/bbs/energy/588/1474596/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-energy-scholarship-5110:1474596",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-energy-scholarship-5110"
+      ],
+      "content_hash": "8ecbd08268fddec258e848938dac23ac7fd48d779f829029840abfc974035187",
+      "previous_content_hash": "6f55172733d2947d6036a28680f10995d3ff5df472c0e8b869f237a71aaafd4f",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-energy-scholarship-5110:1474596"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-japan-scholarship-8798:1471584|e14c9a905d14",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-japan-scholarship-8798:1471584",
+      "source_id": "pnu-academic-japan-scholarship-8798",
+      "source_name": "부산대 일어일문학과 장학 공지사항",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-05",
+      "title": "2027년도 관정재단 장학생 선발 안내",
+      "url": "https://japan.pusan.ac.kr/bbs/japan/1115/1471584/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:3603f0acaac7113b",
+      "canonical_item_id": "pnu-academic-china-scholarship-3084:1471569",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-china-scholarship-3084",
+        "pnu-academic-japan-scholarship-8798"
+      ],
+      "content_hash": "e14c9a905d149e36b2e6ae4d69e624f413fc6e375b0fee82a92457240f008e60",
+      "previous_content_hash": "ba32dadebcd12f35846dd90544351f876a8e45febb939836b4359b89330c0f9d",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-japan-scholarship-8798:1471584"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-japan-scholarship-8798:1471853|61c6f47908eb",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-japan-scholarship-8798:1471853",
+      "source_id": "pnu-academic-japan-scholarship-8798",
+      "source_name": "부산대 일어일문학과 장학 공지사항",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-09",
+      "title": "2026년도 발전기금회계 목적사업「산학협력단 창업장학금」지원 안내(모집 기간 연장 : ~1",
+      "url": "https://japan.pusan.ac.kr/bbs/japan/1115/1471853/artclView.do",
+      "topics": [
+        "scholarship",
+        "research",
+        "startup"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-japan-scholarship-8798:1471853",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-japan-scholarship-8798"
+      ],
+      "content_hash": "61c6f47908eb8e3328b2fbaeefadc29d6490ad22908dacc274a2f67d376aaa41",
+      "previous_content_hash": "43c10f1c25b0bb7e2d5414485b25eb295c2d6972bfe0e50777ebbc1834a82b7b",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-japan-scholarship-8798:1471853"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-japan-scholarship-8798:1475681|83cb62c5d2b8",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-japan-scholarship-8798:1475681",
+      "source_id": "pnu-academic-japan-scholarship-8798",
+      "source_name": "부산대 일어일문학과 장학 공지사항",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-30",
+      "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내",
+      "url": "https://japan.pusan.ac.kr/bbs/japan/1115/1475681/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:17570c475dba3b78",
+      "canonical_item_id": "pnu-academic-medicine-general-14551:1475661",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-japan-scholarship-8798",
+        "pnu-academic-medicine-general-14551"
+      ],
+      "content_hash": "83cb62c5d2b80a5ee4f886ffe63bc5078e50ea796bd8d2768f718c7fd6569bdc",
+      "previous_content_hash": "81cfb0f23c03543719d5645346ca819b6e272d1c3c69789bb8aa3c7fbfc6c451",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-japan-scholarship-8798:1475681"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-music-scholarship-11764:1122135|fca57d957e7a",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-music-scholarship-11764:1122135",
+      "source_id": "pnu-academic-music-scholarship-11764",
+      "source_name": "부산대 음악학과 장학금 수여 명단",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2025-03-05",
+      "title": "2023학년도 부산대학교 피아노 총동문회 장학금 - 김나영, 김나영",
+      "url": "https://music.pusan.ac.kr/bbs/music/1480/1122135/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-music-scholarship-11764:1122135",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-music-scholarship-11764"
+      ],
+      "content_hash": "fca57d957e7a3f3ccc1cd317938a2a7f02b58d0f198dfd1beb80cf7b3dbdc29f",
+      "previous_content_hash": "932b6f8c3c74b574ac2781e62cdb2573e0f5814afea2cd912026a659c7b95ed7",
+      "archive_file": "./archive/2025-03.json",
+      "archive_item_id": "pnu-academic-music-scholarship-11764:1122135"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-music-scholarship-11764:1122136|da72ad14f390",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-music-scholarship-11764:1122136",
+      "source_id": "pnu-academic-music-scholarship-11764",
+      "source_name": "부산대 음악학과 장학금 수여 명단",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2025-03-05",
+      "title": "2024학년도 권혜령 명예교수 장학금 - 민지원",
+      "url": "https://music.pusan.ac.kr/bbs/music/1480/1122136/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-music-scholarship-11764:1122136",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-music-scholarship-11764"
+      ],
+      "content_hash": "da72ad14f3903cc7efc6c0e339017cda7f09835ff0721b0ecf24c522085e1cbd",
+      "previous_content_hash": "872a16e71f9fca5c47b6db8b7bb0632dc179c7512c1f6511171b20dc29813ca4",
+      "archive_file": "./archive/2025-03.json",
+      "archive_item_id": "pnu-academic-music-scholarship-11764:1122136"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-music-scholarship-11764:1122137|d4dd2b9d91c2",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-music-scholarship-11764:1122137",
+      "source_id": "pnu-academic-music-scholarship-11764",
+      "source_name": "부산대 음악학과 장학금 수여 명단",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2025-03-05",
+      "title": "2024학년도 부산대학교 피아노 총동문회 장학금 - 김나영, 김소은",
+      "url": "https://music.pusan.ac.kr/bbs/music/1480/1122137/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-music-scholarship-11764:1122137",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-music-scholarship-11764"
+      ],
+      "content_hash": "d4dd2b9d91c2b45f80d73f7d4d7a90d5a8b588106a861845beed022a33ae924b",
+      "previous_content_hash": "b38ea5075c1bd2032ca425ed1a45d352b8a985fc817002abf245c6dfa0475be7",
+      "archive_file": "./archive/2025-03.json",
+      "archive_item_id": "pnu-academic-music-scholarship-11764:1122137"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-nanomecha-scholarship-10850:1468604|7d2ae7a737bc",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-nanomecha-scholarship-10850:1468604",
+      "source_id": "pnu-academic-nanomecha-scholarship-10850",
+      "source_name": "부산대 나노메카트로닉스공학과/나노소자첨단제조전공 장학정보",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-10-28",
+      "title": "2027년도 한국지도자육성장학재단 장학생 선발 안내",
+      "url": "https://nanomecha.pusan.ac.kr/bbs/nanomecha/1326/1468604/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:3390fdd9f4fc4d92",
+      "canonical_item_id": "pnu-academic-atmos-general-4950:1468550",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-atmos-general-4950",
+        "pnu-academic-energy-scholarship-5110",
+        "pnu-academic-nanomecha-scholarship-10850"
+      ],
+      "content_hash": "7d2ae7a737bc8199809dd0c92e8b591a682b63ee30fb6acb28994bb240547ad4",
+      "previous_content_hash": "6fed6ff85c677ba3008f2eceb8d9f4e8aa829ab9061827337f012b1c3d346aa6",
+      "archive_file": "./archive/2026-10.json",
+      "archive_item_id": "pnu-academic-nanomecha-scholarship-10850:1468604"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-nanomecha-scholarship-10850:1471721|95e092236a52",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-nanomecha-scholarship-10850:1471721",
+      "source_id": "pnu-academic-nanomecha-scholarship-10850",
+      "source_name": "부산대 나노메카트로닉스공학과/나노소자첨단제조전공 장학정보",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-06",
+      "title": "2026년도 발전기금회계 목적사업「산학협력단 창업장학금」안내",
+      "url": "https://nanomecha.pusan.ac.kr/bbs/nanomecha/1326/1471721/artclView.do",
+      "topics": [
+        "scholarship",
+        "research",
+        "startup"
+      ],
+      "same_notice_group_id": "same_notice:0830896057e2ebb9",
+      "canonical_item_id": "pnu-academic-humanities-general-11352:1471681",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-bce-general-5008",
+        "pnu-academic-history-general-6500",
+        "pnu-academic-humanities-general-11352",
+        "pnu-academic-nanomecha-scholarship-10850",
+        "pnu-academic-stat-career-4807"
+      ],
+      "content_hash": "95e092236a52a142684ec56298d04581bc5d81b1bcf8dc763cd0e2382a58019c",
+      "previous_content_hash": "8edd0401c7c0fbabf4970147e6b8cc3ad4ae97f108b3a734cccd1445355e94f4",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-nanomecha-scholarship-10850:1471721"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-nanomecha-scholarship-10850:1475377|3246b8e49e55",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-nanomecha-scholarship-10850:1475377",
+      "source_id": "pnu-academic-nanomecha-scholarship-10850",
+      "source_name": "부산대 나노메카트로닉스공학과/나노소자첨단제조전공 장학정보",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-27",
+      "title": "2027학년도 1학기 국가근로장학금 1차 신청기간 안내",
+      "url": "https://nanomecha.pusan.ac.kr/bbs/nanomecha/1326/1475377/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-nanomecha-scholarship-10850:1475377",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-nanomecha-scholarship-10850"
+      ],
+      "content_hash": "3246b8e49e55b18b45b39ad11c185079d0145bf6ac152fc08f9ddefcc81bf248",
+      "previous_content_hash": "7c0d5b9638e5216ee731992eb5cf479cf9634a6e8cdf5ca65b3c3b4521c8f0f2",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-nanomecha-scholarship-10850:1475377"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-ocean-scholarship-12797:1474050|2c09184cfd05",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-ocean-scholarship-12797:1474050",
+      "source_id": "pnu-academic-ocean-scholarship-12797",
+      "source_name": "부산대 해양학과 장학 공지사항",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-19",
+      "title": "2027년 1학기 국가장학금 1차 신청 안내",
+      "url": "https://ocean.pusan.ac.kr/bbs/ocean/1602/1474050/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:1a227dd78c606f94",
+      "canonical_item_id": "pnu-graduate-dent-grad-3456:1474272",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-aerospace-scholarship-1449",
+        "pnu-academic-atmos-general-4950",
+        "pnu-academic-bce-general-5008",
+        "pnu-academic-cdfs-general-1556",
+        "pnu-academic-ee-general-5204",
+        "pnu-academic-fashion-general-8612",
+        "pnu-academic-linguistics-general-8764",
+        "pnu-academic-ocean-scholarship-12797",
+        "pnu-academic-pnuenv-general-5930",
+        "pnu-academic-semi-general-2869",
+        "pnu-graduate-dent-grad-3456"
+      ],
+      "content_hash": "2c09184cfd0585e34501243b3aff6ab6f95d3b335a4095268d138f4d432c1480",
+      "previous_content_hash": "c3ed9c24a1b1751063f4fc5e62f22a5d902bceaf6093722c81775fa4cdb5ecdc",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-ocean-scholarship-12797:1474050"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-ocean-scholarship-12797:1475656|1c750fe268dd",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-ocean-scholarship-12797:1475656",
+      "source_id": "pnu-academic-ocean-scholarship-12797",
+      "source_name": "부산대 해양학과 장학 공지사항",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-30",
+      "title": "[한국농어촌희망재단] 2027년 1학기 농림축산식품부 대학장학금 선발안내",
+      "url": "https://ocean.pusan.ac.kr/bbs/ocean/1602/1475656/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-ocean-scholarship-12797:1475656",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-ocean-scholarship-12797"
+      ],
+      "content_hash": "1c750fe268dd80b37753585cfcf00d218483b47f085a45320dcae7393c7869b8",
+      "previous_content_hash": "494b08e9f552f60a33a5f70642200c882c4bb0d102f96e6f836de3d681d91c96",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-ocean-scholarship-12797:1475656"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-ocean-scholarship-12797:1490377|32ee8b5848fb",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-ocean-scholarship-12797:1490377",
+      "source_id": "pnu-academic-ocean-scholarship-12797",
+      "source_name": "부산대 해양학과 장학 공지사항",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-02",
+      "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내",
+      "url": "https://ocean.pusan.ac.kr/bbs/ocean/1602/1490377/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-ocean-scholarship-12797:1490377",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-ocean-scholarship-12797"
+      ],
+      "content_hash": "32ee8b5848fb08e5f668181ce46ad5eabadc872a3924ecabc226e4ecb3036984",
+      "previous_content_hash": "1ffb91d33679edfa31a841e3f880b353d5d87a616b433ad6687d5d11c5566fe5",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-ocean-scholarship-12797:1490377"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-ome-scholarship-9052:1474667|95d13c058294",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-ome-scholarship-9052:1474667",
+      "source_id": "pnu-academic-ome-scholarship-9052",
+      "source_name": "부산대 광메카트로닉스공학과/광메카트로닉스공학전공 장학정보",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-23",
+      "title": "2027년 1학기 국가장학금 1차 신청 안내",
+      "url": "https://ome.pusan.ac.kr/bbs/ome/1106/1474667/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:586dd49f80068cad",
+      "canonical_item_id": "pnu-academic-ome-scholarship-9052:1474667",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-ome-scholarship-9052",
+        "pnu-academic-russia-undergrad-2316"
+      ],
+      "content_hash": "95d13c0582946a3bfa3f4c89e45e62f687c80c9ae4513c2cf3e742dc0af35f29",
+      "previous_content_hash": "22b18373e3c91657ff247bbe9b429ce666251eb4d42199c37a49103ecb963515",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-ome-scholarship-9052:1474667"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-ome-scholarship-9052:1475140|b62bf75c53d1",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-ome-scholarship-9052:1475140",
+      "source_id": "pnu-academic-ome-scholarship-9052",
+      "source_name": "부산대 광메카트로닉스공학과/광메카트로닉스공학전공 장학정보",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-26",
+      "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내",
+      "url": "https://ome.pusan.ac.kr/bbs/ome/1106/1475140/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:5ce59a91d8206c22",
+      "canonical_item_id": "pnu-academic-pharmacy-undergrad-5754:1475149",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-aerospace-scholarship-1449",
+        "pnu-academic-atmos-general-4950",
+        "pnu-academic-bce-general-5008",
+        "pnu-academic-biology-undergrad-5536",
+        "pnu-academic-bkorea-undergrad-3346",
+        "pnu-academic-chem-general-6291",
+        "pnu-academic-ee-general-5204",
+        "pnu-academic-fashion-general-8612",
+        "pnu-academic-linguistics-general-8764",
+        "pnu-academic-math-undergrad-11218",
+        "pnu-academic-me-scholarship-sub01-05",
+        "pnu-academic-ome-scholarship-9052",
+        "pnu-academic-pharmacy-undergrad-5754",
+        "pnu-academic-phys-undergrad-12920",
+        "pnu-academic-semi-general-2869",
+        "pnu-academic-stat-general-4227",
+        "pnu-academic-ste-scholarship-9558"
+      ],
+      "content_hash": "b62bf75c53d192c3a8c1e330513f6370a40b87c39008b56dedb57c22f0c04948",
+      "previous_content_hash": "732b58b3420b3f10c4b7c723b2ca39f67d56406440fa89dd57c0b2f91119256b",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-ome-scholarship-9052:1475140"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-ome-scholarship-9052:1490282|95b56e675d11",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-ome-scholarship-9052:1490282",
+      "source_id": "pnu-academic-ome-scholarship-9052",
+      "source_name": "부산대 광메카트로닉스공학과/광메카트로닉스공학전공 장학정보",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-12-01",
+      "title": "2026학년도 발전기금(일반기금-좋은데이 등) 장학생 신청 안내",
+      "url": "https://ome.pusan.ac.kr/bbs/ome/1106/1490282/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-ome-scholarship-9052:1490282",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-ome-scholarship-9052"
+      ],
+      "content_hash": "95b56e675d1103f038800c0428522a2f719b6021597c3d3c5d594f297311f50c",
+      "previous_content_hash": "c20b0631c4e051865c8b03ff61cd16681e554db820967f2941dded1cbad3791f",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-ome-scholarship-9052:1490282"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-polymer-scholarship-5488:1463651|6d6000be87ca",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-polymer-scholarship-5488:1463651",
+      "source_id": "pnu-academic-polymer-scholarship-5488",
+      "source_name": "부산대 고분자공학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-09-21",
+      "title": "2026학년도 이공 우수인재 성장경로 지원 시범사업 장학생 공모 안내",
+      "url": "https://polymer.pusan.ac.kr/bbs/polymer/647/1463651/artclView.do",
+      "topics": [
+        "scholarship",
+        "contest"
+      ],
+      "same_notice_group_id": "same_notice:cfc43b277becd737",
+      "canonical_item_id": "pnu-academic-math-undergrad-11218:1463635",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-math-undergrad-11218",
+        "pnu-academic-polymer-scholarship-5488"
+      ],
+      "content_hash": "6d6000be87ca387f7bbe10dbdb1059fdedf160c7a7690c702189e915110cecdd",
+      "previous_content_hash": "4d97f6279370229c3c4c07f69d1e020e39bffa26ca758b4df8966934bceab800",
+      "archive_file": "./archive/2026-09.json",
+      "archive_item_id": "pnu-academic-polymer-scholarship-5488:1463651"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-polymer-scholarship-5488:1468577|5c1cc01d390d",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-polymer-scholarship-5488:1468577",
+      "source_id": "pnu-academic-polymer-scholarship-5488",
+      "source_name": "부산대 고분자공학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-10-28",
+      "title": "2027년도 한국지도자육성장학재단 장학생 추천",
+      "url": "https://polymer.pusan.ac.kr/bbs/polymer/647/1468577/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-polymer-scholarship-5488:1468577",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-polymer-scholarship-5488"
+      ],
+      "content_hash": "5c1cc01d390df86cc66eb878c802115d6374542c2e95143e26eb97d95d35359e",
+      "previous_content_hash": "f3bafe4748a586438fcf1694379ad5ef357e7d547e10db3d99f2adaeb6685e48",
+      "archive_file": "./archive/2026-10.json",
+      "archive_item_id": "pnu-academic-polymer-scholarship-5488:1468577"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-polymer-scholarship-5488:1471699|b41f2cdafc57",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-polymer-scholarship-5488:1471699",
+      "source_id": "pnu-academic-polymer-scholarship-5488",
+      "source_name": "부산대 고분자공학과 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-06",
+      "title": "2027년도 관정재단 장학생 신청 안내",
+      "url": "https://polymer.pusan.ac.kr/bbs/polymer/647/1471699/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:23ad1b635cc6059b",
+      "canonical_item_id": "pnu-academic-fashion-general-8612:1471715",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-fashion-general-8612",
+        "pnu-academic-polymer-scholarship-5488"
+      ],
+      "content_hash": "b41f2cdafc579cc9c2182ad3b0d9c8c53172c56b7e29d8b5b95101c6b079ff9d",
+      "previous_content_hash": "0695e8a2a6452239e5fb18d764ba08a9e2582479cd017669b26e480e0ea04cbc",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-polymer-scholarship-5488:1471699"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-ste-scholarship-9558:1474595|623229da6df8",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-ste-scholarship-9558:1474595",
+      "source_id": "pnu-academic-ste-scholarship-9558",
+      "source_name": "부산대 첨단융합학부 장학정보",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-20",
+      "title": "[한국장학재단] 2027년 1학기 국가장학금 1차 신청 안내",
+      "url": "https://ste.pusan.ac.kr/bbs/ste/1187/1474595/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:ee8489bffcb2dc58",
+      "canonical_item_id": "pnu-academic-hid-general-10648:1474585",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-hid-general-10648",
+        "pnu-academic-ste-scholarship-9558"
+      ],
+      "content_hash": "623229da6df82fabbd3f01b6d5397175c0139bac9bb3c62b62c9d32038d546cf",
+      "previous_content_hash": "afaaf0e561d7747a9a4a1b5891887a9af98920c12b6a2e5af8a1e6f1a93ffac7",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-ste-scholarship-9558:1474595"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-ste-scholarship-9558:1474768|b7824ccc73fa",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-ste-scholarship-9558:1474768",
+      "source_id": "pnu-academic-ste-scholarship-9558",
+      "source_name": "부산대 첨단융합학부 장학정보",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-24",
+      "title": "[창업지원부] 2026년도 발전기금회계 목적사업「산학협력단 창업장학금」모집 연장 안내",
+      "url": "https://ste.pusan.ac.kr/bbs/ste/1187/1474768/artclView.do",
+      "topics": [
+        "scholarship",
+        "research",
+        "startup"
+      ],
+      "same_notice_group_id": "same_notice:4b5bbfb67f83b1dd",
+      "canonical_item_id": "pnu-sanhak-notices:4-96",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-bce-general-5008",
+        "pnu-academic-history-general-6500",
+        "pnu-academic-humanities-general-11352",
+        "pnu-academic-linguistics-general-8764",
+        "pnu-academic-math-career-11232",
+        "pnu-academic-semi-general-2869",
+        "pnu-academic-stat-career-4807",
+        "pnu-academic-ste-scholarship-9558",
+        "pnu-sanhak-notices"
+      ],
+      "content_hash": "b7824ccc73fa6ed3bfc838010d6041d98159eeaea59f81462ca373ede2420abc",
+      "previous_content_hash": "a7948d9a88911febcfbfefcaf6e0b7830310051190697eebf874b154cfef38a9",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-ste-scholarship-9558:1474768"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-ste-scholarship-9558:1475136|be430a7281aa",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-ste-scholarship-9558:1475136",
+      "source_id": "pnu-academic-ste-scholarship-9558",
+      "source_name": "부산대 첨단융합학부 장학정보",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-11-26",
+      "title": "[한국장학재단] 2027학년도 1학기 국가근로장학금 1차 신청 안내",
+      "url": "https://ste.pusan.ac.kr/bbs/ste/1187/1475136/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:5ce59a91d8206c22",
+      "canonical_item_id": "pnu-academic-pharmacy-undergrad-5754:1475149",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-aerospace-scholarship-1449",
+        "pnu-academic-atmos-general-4950",
+        "pnu-academic-bce-general-5008",
+        "pnu-academic-biology-undergrad-5536",
+        "pnu-academic-bkorea-undergrad-3346",
+        "pnu-academic-chem-general-6291",
+        "pnu-academic-ee-general-5204",
+        "pnu-academic-fashion-general-8612",
+        "pnu-academic-linguistics-general-8764",
+        "pnu-academic-math-undergrad-11218",
+        "pnu-academic-me-scholarship-sub01-05",
+        "pnu-academic-ome-scholarship-9052",
+        "pnu-academic-pharmacy-undergrad-5754",
+        "pnu-academic-phys-undergrad-12920",
+        "pnu-academic-semi-general-2869",
+        "pnu-academic-stat-general-4227",
+        "pnu-academic-ste-scholarship-9558"
+      ],
+      "content_hash": "be430a7281aac16d372fe88e70d9c95503542ef44360fb6c7fcddeae3bb6ae99",
+      "previous_content_hash": "041618c91de35a63c13b6b07b743168df395aad1912b9d9f7718807eb1f7ff55",
+      "archive_file": "./archive/2026-11.json",
+      "archive_item_id": "pnu-academic-ste-scholarship-9558:1475136"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-swf-scholarship-13750:1251235|8f06dad908e7",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-swf-scholarship-13750:1251235",
+      "source_id": "pnu-academic-swf-scholarship-13750",
+      "source_name": "부산대 사회복지학과 장학공지",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2020-09-21",
+      "title": "2020년 서원나눔재단 예비사회복지사 장학전달식",
+      "url": "https://swf.pusan.ac.kr/bbs/swf/1813/1251235/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-swf-scholarship-13750:1251235",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-swf-scholarship-13750"
+      ],
+      "content_hash": "8f06dad908e7d578a55c5d30876047fdb029a37e04d8e181d38928dbf8bd025a",
+      "previous_content_hash": "f353961ad2c20a925905584d929315bd32244d28d4ca5a4936e21f5a597f62ac",
+      "archive_file": "./archive/2020-09.json",
+      "archive_item_id": "pnu-academic-swf-scholarship-13750:1251235"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-swf-scholarship-13750:1251236|f5a5731b049a",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-swf-scholarship-13750:1251236",
+      "source_id": "pnu-academic-swf-scholarship-13750",
+      "source_name": "부산대 사회복지학과 장학공지",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2021-06-30",
+      "title": "2021년 서원나눔재단 예비사회복지사 장학전달식",
+      "url": "https://swf.pusan.ac.kr/bbs/swf/1813/1251236/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-swf-scholarship-13750:1251236",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-swf-scholarship-13750"
+      ],
+      "content_hash": "f5a5731b049a0aa7271a84db470a1ae070bf5c1ea9a3001c2e56784f77950df6",
+      "previous_content_hash": "da1250dd0d3f24383159598db62df2c78181c48c4bcdf6d7e5909911aa55ac30",
+      "archive_file": "./archive/2021-06.json",
+      "archive_item_id": "pnu-academic-swf-scholarship-13750:1251236"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-swf-scholarship-13750:1251237|64f83e5210ec",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-swf-scholarship-13750:1251237",
+      "source_id": "pnu-academic-swf-scholarship-13750",
+      "source_name": "부산대 사회복지학과 장학공지",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2022-07-18",
+      "title": "2022년 대선공익재단 장학생 선발 공고",
+      "url": "https://swf.pusan.ac.kr/bbs/swf/1813/1251237/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-swf-scholarship-13750:1251237",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-swf-scholarship-13750"
+      ],
+      "content_hash": "64f83e5210ecde5347198342562436bbd1f74c2d7c3c21612821ce582bdb0db0",
+      "previous_content_hash": "4a77dd04c04c4d3239f60869af58f48bd2db9c63eadc9618e0a92814dfd8dc53",
+      "archive_file": "./archive/2022-07.json",
+      "archive_item_id": "pnu-academic-swf-scholarship-13750:1251237"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-uni-scholarship-8190:1459652|121fe82ef603",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-uni-scholarship-8190:1459652",
+      "source_id": "pnu-academic-uni-scholarship-8190",
+      "source_name": "부산대 학부대학 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-09-08",
+      "title": "2026학년도 장학재단-교육청 다담다 멘토링 모집",
+      "url": "https://uni.pusan.ac.kr/bbs/uni/927/1459652/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-uni-scholarship-8190:1459652",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-uni-scholarship-8190"
+      ],
+      "content_hash": "121fe82ef6036442cb9eedf8b4907ea662b475a76dbc944fecdfd167ef168847",
+      "previous_content_hash": "f007293cb31cb7a2db89bf53889083ae4a425a8d0981b5fbe22d971b18fb6dbb",
+      "archive_file": "./archive/2026-09.json",
+      "archive_item_id": "pnu-academic-uni-scholarship-8190:1459652"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-uni-scholarship-8190:1463686|3daac4fc5398",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-uni-scholarship-8190:1463686",
+      "source_id": "pnu-academic-uni-scholarship-8190",
+      "source_name": "부산대 학부대학 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-09-21",
+      "title": "[BK21 대학원혁신] 2026학년도 이공 우수인재 성장경로 지원 시범사업 장학생 공모 안",
+      "url": "https://uni.pusan.ac.kr/bbs/uni/927/1463686/artclView.do",
+      "topics": [
+        "scholarship",
+        "contest",
+        "graduate"
+      ],
+      "same_notice_group_id": "same_notice:4614cbe9ed7884d6",
+      "canonical_item_id": "pnu-academic-aerospace-general-1455:1463630",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-aerospace-general-1455",
+        "pnu-academic-archi-undergrad-6175",
+        "pnu-academic-uni-scholarship-8190"
+      ],
+      "content_hash": "3daac4fc539805a1ed496b078214caa38ba86abac5f648edaf51e92b209a8270",
+      "previous_content_hash": "9db023fd1898eb5768adce43b09d4a9e9556aa02dbbbf74e831b294aa03e1bde",
+      "archive_file": "./archive/2026-09.json",
+      "archive_item_id": "pnu-academic-uni-scholarship-8190:1463686"
+    },
+    {
+      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-uni-scholarship-8190:1468693|b717f23333cc",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-uni-scholarship-8190:1468693",
+      "source_id": "pnu-academic-uni-scholarship-8190",
+      "source_name": "부산대 학부대학 장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-12T22:32:24+09:00",
+      "published_at": "2026-10-29",
+      "title": "2027년도 한국지도자육성장학재단 장학생 추천 관련",
+      "url": "https://uni.pusan.ac.kr/bbs/uni/927/1468693/artclView.do",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-uni-scholarship-8190:1468693",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-uni-scholarship-8190"
+      ],
+      "content_hash": "b717f23333ccf0088002b9bcd46f8867eee7e0e6392620c730efe6e1fb78f8b3",
+      "previous_content_hash": "fdb57f745707b7cd48a26046cf7882e8c3bf6da31e641fe1fec0d59e8ce4c086",
+      "archive_file": "./archive/2026-10.json",
+      "archive_item_id": "pnu-academic-uni-scholarship-8190:1468693"
     }
   ],
-  "checked_at": "2026-12-12T20:28:01+09:00"
+  "checked_at": "2026-12-12T22:32:24+09:00"
 }
