@@ -32,10 +32,13 @@
           "preview": {"type": ["string", "null"], "maxLength": 240},
           "content_access": {
             "type": "object",
-            "required": ["availability", "detail_url", "fallback_url"],
+            "required": ["detail_url", "fallback_url"],
+            "oneOf": [
+              {"required": ["availability"], "properties": {"availability": {"const": "detail_unverified"}, "detail_url": {"type": "null"}}},
+              {"required": ["requires_login"], "properties": {"requires_login": {"const": true}, "detail_url": {"type": "string", "format": "uri"}}}
+            ],
             "properties": {
               "availability": {"const": "detail_unverified"},
-              "detail_url": {"type": "null"},
               "fallback_url": {"type": "string", "format": "uri"}
             }
           }

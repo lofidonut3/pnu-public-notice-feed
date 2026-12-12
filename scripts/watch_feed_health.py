@@ -24,8 +24,11 @@ def wake_collection(repository: str, token: str, *, now: datetime | None = None)
         age = (current - datetime.fromisoformat(run['created_at'].replace('Z','+00:00'))).total_seconds()
         if run['status'] in {'queued','in_progress','requested','waiting','pending'} and age < 20*60:
             return 'Collection is already queued or running; no duplicate wake-up.'
-    if len(runs) >= 3 and all(run.get('conclusion')=='failure' for run in runs[:3]):
-        return 'Automatic wake-up budget exhausted after three failed collection runs; operator action is required.'
+    recent = runs[:3]
+    if len(recent) == 3 and all(run.get('conclusion') in {'failure', 'timed_out', 'startup_failure'} for run in recent):
+        last_start = max(datetime.fromisoformat(run['created_at'].replace('Z', '+00:00')) for run in recent)
+        if (current - last_start).total_seconds() < 2 * 60 * 60:
+            return 'Automatic wake-up budget exhausted for two hours after repeated failures.'
     request = Request(base+'/dispatches', data=json.dumps({'ref':'main'}).encode(), method='POST', headers={**headers,'Content-Type':'application/json'})
     with urlopen(request, timeout=20) as response:
         if response.status == 200:

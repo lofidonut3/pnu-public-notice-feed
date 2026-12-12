@@ -15,6 +15,7 @@ from .types import Attachment, Notice, Source
 USER_AGENT = "PNUPublicNoticeFeed/0.1 (+https://github.com/pnu-public-notice-feed)"
 DETAIL_REVALIDATE_TOP_N = 10
 DETAIL_REVALIDATE_TTL_HOURS = 12
+MAX_CATCHUP_PAGES = 50
 
 
 @dataclass(frozen=True)
@@ -23,6 +24,7 @@ class ListItem:
     title: str
     url: str
     published_at: str | None
+    is_pinned: bool = False
 
 
 def fetch_cms_static_board(
@@ -32,11 +34,10 @@ def fetch_cms_static_board(
     cached_items: dict[str, dict] | None = None,
     checked_at: str | None = None,
 ) -> list[Notice]:
-    html_text = fetch_text(source.entry_url)
-    list_items = parse_cms_list(html_text, source.entry_url)[:limit]
     notices: list[Notice] = []
     seen_notice_ids = seen_notice_ids or set()
     cached_items = cached_items or {}
+    list_items = fetch_cms_listing(source, limit, set(cached_items) | seen_notice_ids)
     checked_at = checked_at or datetime.now(ZoneInfo("Asia/Seoul")).isoformat(
         timespec="seconds"
     )
@@ -57,6 +58,8 @@ def fetch_cms_static_board(
 
         detail_html = fetch_text(item.url)
         detail = parse_cms_detail(detail_html, item.url)
+        if not (detail.title or detail.snippet or detail.attachments):
+            raise ValueError(f"CMS detail page contains no notice metadata: {notice_id}")
         title = detail.title or item.title
         snippet = detail.snippet
         attachments = detail.attachments
@@ -78,6 +81,31 @@ def fetch_cms_static_board(
         )
 
     return notices
+
+
+def fetch_cms_listing(source: Source, limit: int, known_ids: set[str]) -> list[ListItem]:
+    page_url = source.entry_url
+    collected: dict[str, ListItem] = {}
+    for page_number in range(1, MAX_CATCHUP_PAGES + 1):
+        page = CmsListParser(page_url)
+        page.feed(fetch_text(page_url))
+        if not page.items:
+            raise ValueError(f"CMS list page {page_number} returned no notice rows")
+        found_boundary = False
+        for item in page.items:
+            collected.setdefault(item.notice_id, item)
+            if not item.is_pinned and f"{source.id}:{item.notice_id}" in known_ids:
+                found_boundary = True
+            if found_boundary and (page_number > 1 or len(collected) >= limit):
+                break
+        if not known_ids:
+            return list(collected.values())[:limit]
+        if found_boundary:
+            return list(collected.values())
+        if not page.next_url:
+            break
+        page_url = page.next_url
+    raise ValueError("CMS catch-up could not reach a previously observed non-pinned notice")
 
 
 def should_fetch_cms_detail(
@@ -137,6 +165,8 @@ class CmsListParser(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.base_url = base_url
         self.items: list[ListItem] = []
+        self.next_url: str | None = None
+        self._row_is_pinned = False
         self._in_row = False
         self._cell: str | None = None
         self._row: dict[str, str] = {}
@@ -145,8 +175,22 @@ class CmsListParser(HTMLParser):
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         attr = dict(attrs)
         class_name = attr.get("class", "")
+        if tag == "a" and "afterpage" in class_name.split() and attr.get("href"):
+            url = urlparse(urljoin(self.base_url, attr["href"]))
+            base = urlparse(self.base_url)
+            base_query = parse_qs(base.query)
+            query = parse_qs(url.query)
+            current_page = base_query.get("page", ["1"])[0]
+            if (
+                (url.scheme, url.netloc, url.path) == (base.scheme, base.netloc, base.path)
+                and current_page.isdecimal()
+                and query.get("page") == [str(int(current_page) + 1)]
+                and all(query.get(k) == base_query[k] for k in ("mCode", "mgr_seq") if k in base_query)
+            ):
+                self.next_url = url.geturl()
         if tag == "tr":
             self._in_row = True
+            self._row_is_pinned = "isnotice" in class_name.split()
             self._row = {}
             return
 
@@ -201,6 +245,7 @@ class CmsListParser(HTMLParser):
                         title=title,
                         url=url,
                         published_at=self._row.get("published_at"),
+                        is_pinned=self._row_is_pinned,
                     )
                 )
             self._in_row = False

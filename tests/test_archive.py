@@ -4,6 +4,21 @@ from pnu_notice_feed.archive import build_archive_documents, build_recent_events
 from pnu_notice_feed.generator import CONTENT_TEXT_NOTICE
 
 
+def test_library_file_route_repair_covers_historical_only_notices_without_events():
+    old_url = "https://lib.pusan.ac.kr/attachments/BULLETIN/file-id"
+    file_url = "https://lib.pusan.ac.kr/pyxis-api/attachments/BULLETIN/file-id"
+    item = _item("file", "original")
+    item["_pnu"]["source_id"] = "pnu-library-notices"
+    docs, index = build_archive_documents(_feed([item]))
+    doc = docs["2026-06"]
+    doc["items"][0]["_pnu"]["attachments"] = [{"url": old_url, "download_url": old_url}]
+    corrected, _ = build_archive_documents(_feed([]), existing_archive_docs=docs, previous_index=index)
+    new_doc = corrected["2026-06"]
+    assert new_doc["events"] == doc["events"]
+    assert new_doc["items"][0]["_archive"] == doc["items"][0]["_archive"]
+    assert new_doc["items"][0]["_pnu"]["attachments"] == [{"url": file_url, "download_url": file_url}]
+
+
 def test_body_fingerprint_baseline_is_quiet_but_later_body_edit_emits_update():
     docs,index=build_archive_documents(_feed([_item('1','list-hash')]))
     baseline=_item('1','list-plus-body')

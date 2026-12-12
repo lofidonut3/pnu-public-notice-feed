@@ -55,3 +55,30 @@ def test_parse_plato_ubboard_list_extracts_public_rows():
         "https://plato.pusan.ac.kr/mod/ubboard/article.php?id=1&bwid=2446603"
     )
     assert items[0].published_at == "2026-06-01"
+
+
+def test_plato_home_discovery_follows_pagination_past_known_pins(monkeypatch):
+    from pnu_notice_feed import simple_html_board as board
+    from pnu_notice_feed.types import Source
+
+    home = "https://plato.pusan.ac.kr/"
+    board_url = home + "mod/ubboard/view.php?id=2624"
+    source = Source("plato", "PLATO", "plato-ubboard", home)
+    def row(number, pinned=False):
+        classes = "grid-row row-fixed" if pinned else "grid-row"
+        return (f'<div class="{classes}"><a href="/mod/ubboard/article.php?bwid={number}&amp;id=2624">'
+                f'공지 {number} 마감 2030-01-01</a><div class="grid-cell-date">'
+                '<span>2026-12-10</span></div></div>')
+
+    next_url = board_url + "&page=2"
+    pages = {
+        home: f'<a href="{board_url}"><span>공지사항</span></a>',
+        board_url: row(94715, True) + row(94600) + f'<a href="{next_url}">2</a>',
+        next_url: row(94500) + row(94400),
+    }
+    monkeypatch.setattr(board, "fetch_text", pages.__getitem__)
+    cached = {f"plato:{n}": {"url": home + f"mod/ubboard/article.php?id=2624&bwid={n}", "_pnu": {}}
+              for n in (94715, 94400)}
+    items = board.fetch_plato_ubboard(source, 2, cached)
+    assert [i.notice_id for i in items] == ["plato:94715", "plato:94600", "plato:94500", "plato:94400"]
+    assert all(i.published_at == "2026-12-10" for i in items)
