@@ -403,6 +403,7 @@ class SourceResult:
     skipped_reason: str | None = None
     error: str | None = None
     duration_ms: int | None = None
+    last_possible_gap: dict[str, str] | None = None
 
     @property
     def success(self) -> bool:
@@ -774,6 +775,7 @@ def fetch_source_result(
 ) -> SourceResult:
     started_at = time.perf_counter()
     source_state = get_source_state(state, source.id)
+    last_possible_gap = source_state.get("last_possible_gap")
     if not source.enabled:
         return source_result_with_duration(
             SourceResult(
@@ -782,6 +784,7 @@ def fetch_source_result(
                 items=list(cached_items_by_id(source_state, source).values()),
                 last_success_at=source_state.get("last_success_at"),
                 status="disabled",
+                last_possible_gap=last_possible_gap,
                 skipped_reason="disabled",
                 error=source.disabled_reason,
             ),
@@ -797,6 +800,7 @@ def fetch_source_result(
                 items=cached_items,
                 last_success_at=source_state.get("last_success_at"),
                 status="skipped",
+                last_possible_gap=last_possible_gap,
                 next_check_at=next_check_at,
                 backoff_until=source_state.get("backoff_until"),
                 error_count=int(source_state.get("error_count") or 0),
@@ -830,6 +834,7 @@ def fetch_source_result(
                 items=cached_items,
                 last_success_at=source_state.get("last_success_at"),
                 status="error",
+                last_possible_gap=last_possible_gap,
                 next_check_at=backoff_until,
                 backoff_until=backoff_until,
                 error_count=error_count,
@@ -875,6 +880,18 @@ def fetch_source_result(
     for item in fetched_items:
         if item["id"] in source.baseline_notice_ids:
             item["_pnu"]["migration_baseline"] = True
+    previous_success = source_state.get("last_success_at")
+    if source.adapter == "medicine-home-headlines" and previous_success and fetched_items:
+        previous_visible = {
+            item["id"] for item in cached_items.values()
+            if item["_pnu"].get("fetched_at") == previous_success
+        }
+        if previous_visible and previous_visible.isdisjoint(item["id"] for item in fetched_items):
+            last_possible_gap = {
+                "reason": "no_overlap_in_public_headlines",
+                "previous_success_at": previous_success,
+                "detected_at": checked_at,
+            }
     merged_items = merge_cached_items(
         [
             enrich_item_with_source_metadata(item, source)
@@ -890,6 +907,7 @@ def fetch_source_result(
             items=merged_items,
             last_success_at=checked_at,
             status="ok",
+            last_possible_gap=last_possible_gap,
             next_check_at=next_check_at_from_interval(
                 checked_at,
                 source.poll_interval_minutes,
@@ -1253,6 +1271,7 @@ def build_state(
                 ),
                 "last_checked_at": result.checked_at,
                 "last_success_at": result.last_success_at,
+                **({"last_possible_gap": result.last_possible_gap} if result.last_possible_gap else {}),
                 "last_error_at": result.checked_at if result.error else None,
                 "next_check_at": result.next_check_at,
                 "backoff_until": result.backoff_until,
@@ -1775,6 +1794,7 @@ def source_to_status_json(result: SourceResult) -> dict:
         "item_count": len(result.items),
         "error_type": error_type(result.error),
         "error": result.error,
+        **({"last_possible_gap": result.last_possible_gap} if result.last_possible_gap else {}),
     }
 
 
@@ -2116,6 +2136,7 @@ def source_status_signature(source: dict) -> dict:
         # A successful real poll is a freshness heartbeat even if no notice
         # changed. Poll-interval skips retain the previous success timestamp.
         "last_success_at": source.get("last_success_at"),
+        **({"last_possible_gap": source["last_possible_gap"]} if source.get("last_possible_gap") else {}),
         "enabled": source.get("enabled"),
         "critical": source.get("critical"),
         "max_staleness_minutes": source.get("max_staleness_minutes"),

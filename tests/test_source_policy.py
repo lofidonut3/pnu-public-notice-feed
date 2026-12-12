@@ -40,6 +40,47 @@ def test_medicine_public_tab_retains_identity_and_flags_login_for_cached_and_cur
     assert record["_pnu"]["content_access"]["fallback_url"] == src.official_url
 
 
+def test_medicine_window_turnover_retains_new_notices_and_reports_last_possible_gap(monkeypatch):
+    src = next(s for s in load_sources(Path(__file__).parents[1] / "sources.json")
+               if s.id == "pnu-academic-medicine-grad-14500")
+    def notice(number):
+        return Notice(src.id, src.name, f"{src.id}:{number}", f"공지 {number}",
+                      f"https://medicine.pusan.ac.kr/bbs/medicine/1951/{number}/artclView.do",
+                      "2026-12-01", None, [], [], "hash")
+
+    initial_time = "2026-12-01T09:00:00+09:00"
+    second_time = "2026-12-02T09:00:00+09:00"
+    third_time = "2026-12-03T09:00:00+09:00"
+    initial = [notice(n) for n in range(1, 10)]
+    second = [notice(9)] + [notice(n) for n in range(10, 18)]
+    # An older cached article returns, but no article from the preceding poll remains.
+    third = [notice(1)] + [notice(n) for n in range(18, 26)]
+    observations = iter([initial, second, third, third])
+    monkeypatch.setattr(generator, "fetch_source", lambda *a, **kw: next(observations))
+
+    first = fetch_source_result(src, 80, initial_time)
+    assert "last_possible_gap" not in generator.source_to_status_json(first)
+    state = generator.build_state([first], initial_time)
+    partial_overlap = fetch_source_result(src, 80, second_time, state)
+    assert "last_possible_gap" not in generator.source_to_status_json(partial_overlap)
+    state = generator.build_state([partial_overlap], second_time, state)
+    turnover = fetch_source_result(src, 80, third_time, state)
+    expected_gap = {"reason": "no_overlap_in_public_headlines",
+                    "previous_success_at": second_time, "detected_at": third_time}
+    assert turnover.status == "ok"
+    assert generator.source_to_status_json(turnover)["last_possible_gap"] == expected_gap
+    assert {i["id"] for i in turnover.items} == {n.notice_id for n in initial + second + third}
+
+    state = generator.build_state([turnover], third_time, state)
+    skipped = fetch_source_result(src, 80, "2026-12-03T09:01:00+09:00", state)
+    assert skipped.status == "skipped"
+    assert generator.source_to_status_json(skipped)["last_possible_gap"] == expected_gap
+    state = generator.build_state([skipped], skipped.checked_at, state)
+    steady = fetch_source_result(src, 80, "2026-12-04T09:00:00+09:00", state)
+    assert steady.status == "ok"
+    assert generator.source_to_status_json(steady)["last_possible_gap"] == expected_gap
+
+
 def test_library_replatform_preserves_canonical_id_and_replaces_broken_url(monkeypatch):
     source = next(s for s in load_sources(Path(__file__).parents[1]/'sources.json') if s.id=='pnu-library-notices')
     notice = Notice(source.id,source.name,source.id+':58212','[안내] 도서관 홈페이지 및 모바일 앱 개편 안내','https://lib.pusan.ac.kr/guide/notice/58212','2026-11-06',None,[],[],'hash')
