@@ -1,135 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-13T05:02:22+09:00",
+  "generated_at": "2026-12-13T07:32:21+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 24542,
+  "total_event_count": 24545,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-uni-scholarship-8190:1468693|b717f23333cc",
-  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3588|c5fac278a343",
+  "latest_event_id": "2026-12-13T07:32:21+09:00|updated|pnu-international-student-notices:1494027|b9e17fbea45e",
+  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-scholarship-sub01-05:373|2d0590acd610",
   "oldest_seen_at": "2026-12-07T04:13:12+09:00",
-  "latest_seen_at": "2026-12-12T22:32:24+09:00",
+  "latest_seen_at": "2026-12-13T07:32:21+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3588|c5fac278a343",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-grad-sub01-02:3588",
-      "source_id": "pnu-academic-me-grad-sub01-02",
-      "source_name": "부산대 기계공학부 대학원공지",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-03",
-      "title": "2026년 12월 이공계 연구생활장려금 지원사업 추가(신규) 신청 안내",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_02.php?db=gradnotice&seq=3588&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "graduate",
-        "research"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-me-grad-sub01-02:3588",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "c5fac278a34375a06f119502f4108a1d18a3e622c8d428362999540da49bf814",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-me-grad-sub01-02:3588"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-grad-sub01-02:3589|de1f72ef63d0",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-grad-sub01-02:3589",
-      "source_id": "pnu-academic-me-grad-sub01-02",
-      "source_name": "부산대 기계공학부 대학원공지",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-04",
-      "title": "2027년 박사후연수과정(Post-Doc.) 지원사업 시행계획 안내",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_02.php?db=gradnotice&seq=3589&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "graduate"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-me-grad-sub01-02:3589",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-me-grad-sub01-02"
-      ],
-      "content_hash": "de1f72ef63d06fe520889da797003e14257beeefc85fa84f5b4bbdee7185b0d1",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-me-grad-sub01-02:3589"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-scholarship-sub01-05:372|082ea3430938",
-      "event_type": "added",
-      "notice_id": "pnu-academic-me-scholarship-sub01-05:372",
-      "source_id": "pnu-academic-me-scholarship-sub01-05",
-      "source_name": "부산대 기계공학부 장학공지",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-26",
-      "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내",
-      "url": "https://me.pusan.ac.kr/new/sub05/sub01_05.php?db=supervision&seq=372&page=1&perPage=10&page_mode=view",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:5ce59a91d8206c22",
-      "canonical_item_id": "pnu-academic-pharmacy-undergrad-5754:1475149",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-aerospace-scholarship-1449",
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-biology-undergrad-5536",
-        "pnu-academic-bkorea-undergrad-3346",
-        "pnu-academic-chem-general-6291",
-        "pnu-academic-ee-general-5204",
-        "pnu-academic-fashion-general-8612",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-math-undergrad-11218",
-        "pnu-academic-me-scholarship-sub01-05",
-        "pnu-academic-ome-scholarship-9052",
-        "pnu-academic-pharmacy-undergrad-5754",
-        "pnu-academic-phys-undergrad-12920",
-        "pnu-academic-semi-general-2869",
-        "pnu-academic-stat-general-4227",
-        "pnu-academic-ste-scholarship-9558"
-      ],
-      "content_hash": "082ea34309388ba89250551879b7fbbde1277ed82fabe57bfe6257dedace8fba",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-me-scholarship-sub01-05:372"
-    },
     {
       "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-me-scholarship-sub01-05:373|2d0590acd610",
       "event_type": "added",
@@ -34308,7 +34192,103 @@
       "previous_content_hash": "fdb57f745707b7cd48a26046cf7882e8c3bf6da31e641fe1fec0d59e8ce4c086",
       "archive_file": "./archive/2026-10.json",
       "archive_item_id": "pnu-academic-uni-scholarship-8190:1468693"
+    },
+    {
+      "event_id": "2026-12-13T07:32:21+09:00|updated|pnu-international-student-notices:1490829|d9c2e5388f8d",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1490829",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-13T07:32:21+09:00",
+      "published_at": "2026-12-08",
+      "title": "[장학] [삼성꿈장학재단] 2027학년도 1학기 글로벌 희망장학생 모집 안내",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1490829/artclView.do",
+      "topics": [
+        "international",
+        "scholarship"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1490829",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "d9c2e5388f8db366c5421916fd90576679e198cc7255a0ab958a509bdeb9e90e",
+      "previous_content_hash": "1836c4d56365e0cc9ced3976d3084660358cbb9c3303535c9f00ad475e45c79c",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1490829"
+    },
+    {
+      "event_id": "2026-12-13T07:32:21+09:00|updated|pnu-international-student-notices:1494023|503b92dca98b",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494023",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-13T07:32:21+09:00",
+      "published_at": "2026-12-11",
+      "title": "[학사] '26 겨울계절/도약수업 등록금 납부, 수강취소 안내 Tuition Payment & Withdra",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494023/artclView.do",
+      "topics": [
+        "international",
+        "course",
+        "tuition"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494023",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "503b92dca98b4b2e7df7ac16a0e151d4294bedca89a5185987a16a2841143b44",
+      "previous_content_hash": "c32b181d6c1ac79a89e8dd37059148bf0c36188f43d4d8b4602aca4617368564",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494023"
+    },
+    {
+      "event_id": "2026-12-13T07:32:21+09:00|updated|pnu-international-student-notices:1494027|b9e17fbea45e",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494027",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-13T07:32:21+09:00",
+      "published_at": "2026-12-11",
+      "title": "[교내활동] 2026학년도 동계방학 한국어 능력 향상 프로그램 사전 수요조사 / Preliminary Survey fo",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494027/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494027",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "b9e17fbea45eccb9c087d8dba8caa45c6f7f1f404f4e943ace672928fcd60e42",
+      "previous_content_hash": "efbd6730b1f9641ead1bf8d9154baf7dcedf71c3542eae2bc8d3cbf168332335",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494027"
     }
   ],
-  "checked_at": "2026-12-13T07:02:22+09:00"
+  "checked_at": "2026-12-13T07:32:21+09:00"
 }
