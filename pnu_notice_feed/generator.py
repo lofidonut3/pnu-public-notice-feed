@@ -31,7 +31,7 @@ from .k2web_board import fetch_k2web_board
 from .detail_fingerprint import body_fingerprint, is_detail_baseline_only
 from .io_utils import write_utf8_if_changed
 from .legacy_php_board import fetch_legacy_php_board
-from .library_pyxis_board import fetch_library_pyxis_board
+from .library_pyxis_board import fetch_library_pyxis_board, repair_library_attachments
 from .onestop_js_board import fetch_onestop_js_board
 from .search_views import search_views_exist, write_search_views
 from .simple_html_board import fetch_plato_ubboard, fetch_simple_html_board
@@ -970,7 +970,13 @@ def fetch_source(
     if source.adapter == "job-recruit-html-board":
         return fetch_job_recruit_board(adapter_source, limit, cached_items=cached_items)
     if source.adapter == "library-pyxis-board":
-        return fetch_library_pyxis_board(adapter_source, limit)
+        known_ids = {
+            (item.get("_pnu", {}).get("upstream_notice_id") or item["id"]).rsplit(":", 1)[-1]
+            for item in (cached_items or {}).values()
+            if item.get("_pnu", {}).get("content_access", {}).get("availability")
+            not in {"superseded", "unavailable_after_source_migration"}
+        }
+        return fetch_library_pyxis_board(adapter_source, limit, known_ids=known_ids)
     if source.adapter == "simple-html-board":
         return fetch_simple_html_board(adapter_source, limit)
     if source.adapter == "plato-ubboard":
@@ -1697,7 +1703,7 @@ def notice_to_feed_item(
 
 
 def normalize_feed_item(item: dict) -> dict:
-    pnu = item.get("_pnu", {})
+    pnu = repair_library_attachments(item.get("_pnu", {}))
     snippet = sanitize_preview_text(pnu.get("snippet"))
     summary = sanitize_preview_text(item.get("summary", snippet))
     normalized = {

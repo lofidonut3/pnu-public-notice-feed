@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 from .detail_fingerprint import is_detail_baseline_only
 from .io_utils import write_utf8_if_changed
+from .library_pyxis_board import repair_library_attachments
 from .search_views import write_search_views
 
 ARCHIVE_VERSION = "0.4"
@@ -65,6 +66,12 @@ def build_archive_documents(
     archive_docs = copy.deepcopy(existing_archive_docs or {})
     archived_items = archived_items_by_id(archive_docs)
     touched_months: set[str] = set()
+    for month, item in archived_items.values():
+        pnu = item.get("_pnu", {})
+        corrected = repair_library_attachments(pnu)
+        if corrected is not pnu:
+            item["_pnu"] = corrected
+            touched_months.add(month)
     baseline_item_ids: set[str] = set()
 
     for current_item in feed.get("items", []):
@@ -427,7 +434,7 @@ def normalize_archive_input_item(item: dict) -> dict:
     }
     return {
         **archive_item_copy,
-        "_pnu": copy.deepcopy(item.get("_pnu", {})),
+        "_pnu": repair_library_attachments(archive_item_copy.get("_pnu", {})),
     }
 
 
