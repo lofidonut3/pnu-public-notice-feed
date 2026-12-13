@@ -1,55 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-13T11:32:20+09:00",
+  "generated_at": "2026-12-13T14:17:20+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 24605,
+  "total_event_count": 24606,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-13T11:32:20+09:00|updated|pnu-academic-uni-scholarship-8190:1468693|dd827ee92990",
-  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-ome-general-9051:1490506|51386fef2605",
+  "latest_event_id": "2026-12-13T14:17:20+09:00|added|pnu-main-notice:1512763|d507407ab920",
+  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-ome-general-9051:1490508|5000efb7e380",
   "oldest_seen_at": "2026-12-07T04:13:12+09:00",
-  "latest_seen_at": "2026-12-13T11:32:20+09:00",
+  "latest_seen_at": "2026-12-13T14:17:20+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-ome-general-9051:1490506|51386fef2605",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ome-general-9051:1490506",
-      "source_id": "pnu-academic-ome-general-9051",
-      "source_name": "부산대 광메카트로닉스공학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-03",
-      "title": "“AI 스마트기기 등을 활용한 시험 부정행위” 방지 안내 및 협조 요청",
-      "url": "https://ome.pusan.ac.kr/bbs/ome/1105/1490506/artclView.do",
-      "topics": [
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:083ff371c221687a",
-      "canonical_item_id": "pnu-academic-energy-general-5109:1490504",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-energy-general-5109",
-        "pnu-academic-nanomecha-general-10848",
-        "pnu-academic-ome-general-9051",
-        "pnu-academic-ste-general-9557"
-      ],
-      "content_hash": "51386fef26059917d269b1f88458ed7e8aa536c1b6ff87ae9d09a3c317a3e37b",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-ome-general-9051:1490506"
-    },
     {
       "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-ome-general-9051:1490508|5000efb7e380",
       "event_type": "added",
@@ -34372,7 +34336,38 @@
       "previous_content_hash": "b717f23333ccf0088002b9bcd46f8867eee7e0e6392620c730efe6e1fb78f8b3",
       "archive_file": "./archive/2026-10.json",
       "archive_item_id": "pnu-academic-uni-scholarship-8190:1468693"
+    },
+    {
+      "event_id": "2026-12-13T14:17:20+09:00|added|pnu-main-notice:1512763|d507407ab920",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512763",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-13T14:17:20+09:00",
+      "published_at": "2026-12-13",
+      "title": "[앵커] 2027 반도체 겨울 설계캠프 학생 모집(~12/24)",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512763",
+      "topics": [
+        "academic",
+        "event"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512763",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "d507407ab9202cb69ff4ec70087affc41088e277a41cc17877ab169c279f491d",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512763"
     }
   ],
-  "checked_at": "2026-12-13T13:47:22+09:00"
+  "checked_at": "2026-12-13T14:17:20+09:00"
 }
