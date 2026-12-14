@@ -1,86 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-14T22:22:25+09:00",
+  "generated_at": "2026-12-14T23:52:20+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 24850,
+  "total_event_count": 24852,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-14T21:22:20+09:00|updated|pnu-library-notices:grsqdvyudpvntwnl|b5bd99272720",
-  "oldest_event_id": "2026-12-07T04:13:12+09:00|updated|pnu-academic-comm-scholarship-12534:1126326|ba65de9b9964",
+  "latest_event_id": "2026-12-14T23:52:20+09:00|updated|pnu-main-faculty-staff-recruitment:1512766|7e3c1a7cc8cc",
+  "oldest_event_id": "2026-12-07T04:13:12+09:00|updated|pnu-academic-comm-scholarship-12534:1434389|2beacf5d8e28",
   "oldest_seen_at": "2026-12-07T04:13:12+09:00",
-  "latest_seen_at": "2026-12-14T21:22:20+09:00",
+  "latest_seen_at": "2026-12-14T23:52:20+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|updated|pnu-academic-comm-scholarship-12534:1126326|ba65de9b9964",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-comm-scholarship-12534:1126326",
-      "source_id": "pnu-academic-comm-scholarship-12534",
-      "source_name": "부산대 미디어커뮤니케이션학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2025-04-11",
-      "title": "2025학년도 1학기 장학사정관 추천 학업지원장학생 선발계획 알림",
-      "url": "https://comm.pusan.ac.kr/bbs/comm/1636/1126326/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:6655e3295d020af5",
-      "canonical_item_id": "pnu-academic-comm-general-12538:1126060",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-comm-general-12538",
-        "pnu-academic-comm-scholarship-12534"
-      ],
-      "content_hash": "ba65de9b9964cfe67e823164e9bfca17217bdf1618a5559351acdee2efb42680",
-      "previous_content_hash": "3f4de6dcad5478268a5ce53c094aafab0296cbb2094d254f600468620b2b8fc2",
-      "archive_file": "./archive/2025-04.json",
-      "archive_item_id": "pnu-academic-comm-scholarship-12534:1126326"
-    },
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|updated|pnu-academic-comm-scholarship-12534:1126327|ec4abac10f8e",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-comm-scholarship-12534:1126327",
-      "source_id": "pnu-academic-comm-scholarship-12534",
-      "source_name": "부산대 미디어커뮤니케이션학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2025-06-11",
-      "title": "2025학년도 반석나라 장학회 비전장학금 장학생",
-      "url": "https://comm.pusan.ac.kr/bbs/comm/1636/1126327/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-comm-scholarship-12534:1126327",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-comm-scholarship-12534"
-      ],
-      "content_hash": "ec4abac10f8ef875c69cc453064439922a7717836459c73d4cd1a49afa40e993",
-      "previous_content_hash": "469769df3e226497d270368b09d12074a88839906174127e131984791371e974",
-      "archive_file": "./archive/2025-06.json",
-      "archive_item_id": "pnu-academic-comm-scholarship-12534:1126327"
-    },
     {
       "event_id": "2026-12-07T04:13:12+09:00|updated|pnu-academic-comm-scholarship-12534:1434389|2beacf5d8e28",
       "event_type": "updated",
@@ -35091,7 +35024,71 @@
       "previous_content_hash": "ac22b734ebd30074b6c095ad222448cb3b215fddccffa9fc0c38eb67a68e78c6",
       "archive_file": "./archive/2026-11.json",
       "archive_item_id": "pnu-library-notices:grsqdvyudpvntwnl"
+    },
+    {
+      "event_id": "2026-12-14T23:52:20+09:00|added|pnu-library-notices:b9wtdvtvotlp3m7n|69e4e60e7c66",
+      "event_type": "added",
+      "notice_id": "pnu-library-notices:b9wtdvtvotlp3m7n",
+      "source_id": "pnu-library-notices",
+      "source_name": "부산대 도서관 공지사항",
+      "source_category": "library_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "library"
+      ],
+      "seen_at": "2026-12-14T23:52:20+09:00",
+      "published_at": "2026-09-16",
+      "title": "[당첨자발표] 2027년도 학술DB 구독 수요조사 이벤트",
+      "url": "https://lib.pusan.ac.kr/guide/notice/b9wtdvtvotlp3m7n",
+      "topics": [
+        "library",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-library-notices:b9wtdvtvotlp3m7n",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-library-notices"
+      ],
+      "content_hash": "69e4e60e7c6669287a735a53c4f46bfd92bbd850f4cd7676c528603b64d9a284",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-09.json",
+      "archive_item_id": "pnu-library-notices:b9wtdvtvotlp3m7n"
+    },
+    {
+      "event_id": "2026-12-14T23:52:20+09:00|updated|pnu-main-faculty-staff-recruitment:1512766|7e3c1a7cc8cc",
+      "event_type": "updated",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1512766",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-14T23:52:20+09:00",
+      "published_at": "2026-12-14",
+      "title": "부산대학교 환경관리원 신규채용 서류전형 합격자 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1512766",
+      "topics": [
+        "recruitment",
+        "career"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1512766",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "7e3c1a7cc8cc194e121ba333be406491213f68d46e86bc933f314acd2a59e919",
+      "previous_content_hash": "60088ca4afc288f1c9627b29f8295a3ce47008c9ae8d1f8e754d3e90891e9bdf",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1512766"
     }
   ],
-  "checked_at": "2026-12-14T23:22:23+09:00"
+  "checked_at": "2026-12-14T23:52:20+09:00"
 }
