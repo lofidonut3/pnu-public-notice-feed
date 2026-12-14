@@ -1,53 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-14T09:22:30+09:00",
+  "generated_at": "2026-12-14T10:22:22+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 24677,
+  "total_event_count": 24678,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-14T09:22:30+09:00|added|pnu-main-faculty-staff-recruitment:1512760|334d612c8487",
-  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-sportscience-general-3107:1490582|9a833dc1ab95",
+  "latest_event_id": "2026-12-14T10:22:22+09:00|added|pnu-main-notice:1512769|28ddf4782c7d",
+  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-stat-career-4807:1475246|bf3f8a72adc0",
   "oldest_seen_at": "2026-12-07T04:13:12+09:00",
-  "latest_seen_at": "2026-12-14T09:22:30+09:00",
+  "latest_seen_at": "2026-12-14T10:22:22+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-sportscience-general-3107:1490582|9a833dc1ab95",
-      "event_type": "added",
-      "notice_id": "pnu-academic-sportscience-general-3107:1490582",
-      "source_id": "pnu-academic-sportscience-general-3107",
-      "source_name": "부산대 스포츠과학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-03",
-      "title": "[재학생맞춤형고용서비스]'공모전 실전 스쿨' 프로그램 홍보 협조 요청",
-      "url": "https://sportscience.pusan.ac.kr/bbs/sportscience/106/1490582/artclView.do",
-      "topics": [
-        "contest",
-        "campus_service"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-sportscience-general-3107:1490582",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-sportscience-general-3107"
-      ],
-      "content_hash": "9a833dc1ab9533e03ebcb439491fad29c4dd3205591e36035fe1e3a42eca06bb",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-sportscience-general-3107:1490582"
-    },
     {
       "event_id": "2026-12-07T04:13:12+09:00|added|pnu-academic-stat-career-4807:1475246|bf3f8a72adc0",
       "event_type": "added",
@@ -34349,7 +34315,40 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1512760"
+    },
+    {
+      "event_id": "2026-12-14T10:22:22+09:00|added|pnu-main-notice:1512769|28ddf4782c7d",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512769",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-14T10:22:22+09:00",
+      "published_at": "2026-12-14",
+      "title": "[앵커사업단] 대학원생 단기 해외 학술활동 지원 프로그램 추가 모집(~12/22)",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512769",
+      "topics": [
+        "academic",
+        "graduate",
+        "international",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512769",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "28ddf4782c7d3d63e08b65f2848a8762512dd3c2185471c08a0c83cd57a37dc6",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512769"
     }
   ],
-  "checked_at": "2026-12-14T09:52:22+09:00"
+  "checked_at": "2026-12-14T10:22:22+09:00"
 }
