@@ -1,52 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-14T13:22:31+09:00",
+  "generated_at": "2026-12-14T14:22:34+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 24793,
+  "total_event_count": 24794,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-14T13:22:31+09:00|added|pnu-dorm-busan-notices:5385|b8fcf427a031",
-  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-job-notices:204658|8ba714cdde35",
+  "latest_event_id": "2026-12-14T14:22:34+09:00|added|pnu-main-notice:1512779|68661bde4715",
+  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-job-notices:204660|6a6a1de58278",
   "oldest_seen_at": "2026-12-07T04:13:12+09:00",
-  "latest_seen_at": "2026-12-14T13:22:31+09:00",
+  "latest_seen_at": "2026-12-14T14:22:34+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-job-notices:204658|8ba714cdde35",
-      "event_type": "added",
-      "notice_id": "pnu-job-notices:204658",
-      "source_id": "pnu-job-notices",
-      "source_name": "부산대 취업전략과 공지사항",
-      "source_category": "career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "career",
-        "job_notice"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-11-30",
-      "title": "[재학생맞춤형고용서비스] 2027 겨울방학 집중과정 「공모전 실전 스쿨」 참가자 모집 안내",
-      "url": "https://job.pusan.ac.kr/ko/notice/notice/view/204658?p=1",
-      "topics": [
-        "career",
-        "contest",
-        "campus_service"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-job-notices:204658",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-job-notices"
-      ],
-      "content_hash": "8ba714cdde35f0a0325380ca0c1ec1adfdfab22e35c900d7cde2d1d0f6ab8b28",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-job-notices:204658"
-    },
     {
       "event_id": "2026-12-07T04:13:12+09:00|added|pnu-job-notices:204660|6a6a1de58278",
       "event_type": "added",
@@ -34756,7 +34723,38 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-dorm-busan-notices:5385"
+    },
+    {
+      "event_id": "2026-12-14T14:22:34+09:00|added|pnu-main-notice:1512779|68661bde4715",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512779",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-14T14:22:34+09:00",
+      "published_at": "2026-12-14",
+      "title": "[앵커사업단] 2026 반도체 특허 경진대회 모집(~12/18)",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512779",
+      "topics": [
+        "academic",
+        "contest"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512779",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "68661bde4715a8fa1fbb1b0593e3d0ab697fc0fdbc45f0f17c01fcbe1bf7b3cb",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512779"
     }
   ],
-  "checked_at": "2026-12-14T13:52:22+09:00"
+  "checked_at": "2026-12-14T14:22:34+09:00"
 }
