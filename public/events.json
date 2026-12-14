@@ -1,51 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-14T12:52:26+09:00",
+  "generated_at": "2026-12-14T13:22:31+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 24792,
+  "total_event_count": 24793,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-14T12:52:26+09:00|updated|pnu-lei-foreign-language-notices:1275|9d99962cf4f8",
-  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-international-student-notices:1490662|21ee5f1e3fc0",
+  "latest_event_id": "2026-12-14T13:22:31+09:00|added|pnu-dorm-busan-notices:5385|b8fcf427a031",
+  "oldest_event_id": "2026-12-07T04:13:12+09:00|added|pnu-job-notices:204658|8ba714cdde35",
   "oldest_seen_at": "2026-12-07T04:13:12+09:00",
-  "latest_seen_at": "2026-12-14T12:52:26+09:00",
+  "latest_seen_at": "2026-12-14T13:22:31+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-07T04:13:12+09:00|added|pnu-international-student-notices:1490662|21ee5f1e3fc0",
-      "event_type": "added",
-      "notice_id": "pnu-international-student-notices:1490662",
-      "source_id": "pnu-international-student-notices",
-      "source_name": "부산대 국제처 외국인학생 공지사항",
-      "source_category": "international_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "international",
-        "international_students"
-      ],
-      "seen_at": "2026-12-07T04:13:12+09:00",
-      "published_at": "2026-12-04",
-      "title": "[장학] [삼성꿈장학재단] 2027학년도 1학기 글로벌 희망장학생 모집 사전 안내",
-      "url": "https://international.pusan.ac.kr/bbs/international/2081/1490662/artclView.do",
-      "topics": [
-        "international",
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-international-student-notices:1490662",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-international-student-notices"
-      ],
-      "content_hash": "21ee5f1e3fc054d08ba2783e701b0134a3c14a1867d1ef150f9abbeaa3160759",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-international-student-notices:1490662"
-    },
     {
       "event_id": "2026-12-07T04:13:12+09:00|added|pnu-job-notices:204658|8ba714cdde35",
       "event_type": "added",
@@ -34757,7 +34725,38 @@
       "previous_content_hash": "e714e230b556cf38f653e29e3d6e403433e6d8e621f031f7cc33e06c5024531e",
       "archive_file": "./archive/2026-11.json",
       "archive_item_id": "pnu-lei-foreign-language-notices:1275"
+    },
+    {
+      "event_id": "2026-12-14T13:22:31+09:00|added|pnu-dorm-busan-notices:5385|b8fcf427a031",
+      "event_type": "added",
+      "notice_id": "pnu-dorm-busan-notices:5385",
+      "source_id": "pnu-dorm-busan-notices",
+      "source_name": "부산대 대학생활원 부산캠퍼스 공지사항",
+      "source_category": "dormitory_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "dormitory",
+        "busan_campus"
+      ],
+      "seen_at": "2026-12-14T13:22:31+09:00",
+      "published_at": "2026-12-14",
+      "title": "[공지사항] 화재 예방 및 취사 금지 안내",
+      "url": "https://dorm.pusan.ac.kr/pdorm/page?menuCD=000000000000642&mode=DETAIL&seq=5385&typeSeqNo=1&cateSeq=3",
+      "topics": [
+        "dormitory"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-dorm-busan-notices:5385",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-dorm-busan-notices"
+      ],
+      "content_hash": "b8fcf427a0315bdadb429c655ba72a875f21ebd04db5666a891b3c8ef5945f50",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-dorm-busan-notices:5385"
     }
   ],
-  "checked_at": "2026-12-14T12:52:26+09:00"
+  "checked_at": "2026-12-14T13:22:31+09:00"
 }
