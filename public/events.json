@@ -1,50 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-15T01:52:34+09:00",
+  "generated_at": "2026-12-15T02:52:32+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 24914,
+  "total_event_count": 24915,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-15T01:52:34+09:00|updated|pnu-academic-uni-scholarship-8190:1468693|c4ee55d85f94",
-  "oldest_event_id": "2026-12-07T10:47:23+09:00|added|pnu-job-notices:204673|7c8a607ceb05",
+  "latest_event_id": "2026-12-15T02:52:32+09:00|updated|pnu-main-notice:1512779|f809515bd7e7",
+  "oldest_event_id": "2026-12-07T10:47:23+09:00|added|pnu-job-recruit-general:118756|d9a42cd4b5e9",
   "oldest_seen_at": "2026-12-07T10:47:23+09:00",
-  "latest_seen_at": "2026-12-15T01:52:34+09:00",
+  "latest_seen_at": "2026-12-15T02:52:32+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-07T10:47:23+09:00|added|pnu-job-notices:204673|7c8a607ceb05",
-      "event_type": "added",
-      "notice_id": "pnu-job-notices:204673",
-      "source_id": "pnu-job-notices",
-      "source_name": "부산대 취업전략과 공지사항",
-      "source_category": "career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "career",
-        "job_notice"
-      ],
-      "seen_at": "2026-12-07T10:47:23+09:00",
-      "published_at": "2026-12-07",
-      "title": "2026학년도 가장 일하고 싶은 지역기업 TOP10 최종 심사 결과 공고",
-      "url": "https://job.pusan.ac.kr/ko/notice/notice/view/204673?p=1",
-      "topics": [
-        "career"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-job-notices:204673",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-job-notices"
-      ],
-      "content_hash": "7c8a607ceb05a20208a68950d1e58dcaf3c82bef1b18a144c7a8d55073390612",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-job-notices:204673"
-    },
     {
       "event_id": "2026-12-07T10:47:23+09:00|added|pnu-job-recruit-general:118756|d9a42cd4b5e9",
       "event_type": "added",
@@ -35199,7 +35168,38 @@
       "previous_content_hash": "739e3e44ee8cc964291ff3e2642008b38754ecd793f0b172066a496e4c44f7e3",
       "archive_file": "./archive/2026-10.json",
       "archive_item_id": "pnu-academic-uni-scholarship-8190:1468693"
+    },
+    {
+      "event_id": "2026-12-15T02:52:32+09:00|updated|pnu-main-notice:1512779|f809515bd7e7",
+      "event_type": "updated",
+      "notice_id": "pnu-main-notice:1512779",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-15T02:52:32+09:00",
+      "published_at": "2026-12-14",
+      "title": "[앵커사업단] 2026 반도체 특허 경진대회 모집(~12/18)",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512779",
+      "topics": [
+        "academic",
+        "contest"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512779",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "f809515bd7e7fd158f87adb0b9f7ebb30146f8d353e4e12e709b762252d7fef1",
+      "previous_content_hash": "68661bde4715a8fa1fbb1b0593e3d0ab697fc0fdbc45f0f17c01fcbe1bf7b3cb",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512779"
     }
   ],
-  "checked_at": "2026-12-15T02:22:24+09:00"
+  "checked_at": "2026-12-15T02:52:32+09:00"
 }
