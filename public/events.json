@@ -1,53 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-15T05:22:21+09:00",
+  "generated_at": "2026-12-15T08:22:23+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 24916,
+  "total_event_count": 24917,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-15T03:52:22+09:00|updated|pnu-main-notice:1512763|22d9f64bd114",
-  "oldest_event_id": "2026-12-07T10:47:23+09:00|added|pnu-job-recruit-general:118757|9825e71c48ba",
+  "latest_event_id": "2026-12-15T08:22:23+09:00|updated|pnu-academic-cse-general-14221:1494146|39dd1d97c278",
+  "oldest_event_id": "2026-12-07T10:47:23+09:00|added|pnu-job-recruit-general:118758|422a19474a67",
   "oldest_seen_at": "2026-12-07T10:47:23+09:00",
-  "latest_seen_at": "2026-12-15T03:52:22+09:00",
+  "latest_seen_at": "2026-12-15T08:22:23+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-07T10:47:23+09:00|added|pnu-job-recruit-general:118757|9825e71c48ba",
-      "event_type": "added",
-      "notice_id": "pnu-job-recruit-general:118757",
-      "source_id": "pnu-job-recruit-general",
-      "source_name": "부산대 취업전략과 일반채용",
-      "source_category": "recruitment_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "career",
-        "recruitment",
-        "general_recruitment"
-      ],
-      "seen_at": "2026-12-07T10:47:23+09:00",
-      "published_at": null,
-      "title": "미원상사 공정연구, 생산기술 담당자 채용",
-      "url": "https://job.pusan.ac.kr/ko/recruit/board/view/118757",
-      "topics": [
-        "recruitment",
-        "career",
-        "research"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-job-recruit-general:118757",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-job-recruit-general"
-      ],
-      "content_hash": "9825e71c48bade4e4b0b5264b566fc8d1579c3bdd5baaeb3f3f3f47668d02d87",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-job-recruit-general:118757"
-    },
     {
       "event_id": "2026-12-07T10:47:23+09:00|added|pnu-job-recruit-general:118758|422a19474a67",
       "event_type": "added",
@@ -35197,7 +35163,42 @@
       "previous_content_hash": "d507407ab9202cb69ff4ec70087affc41088e277a41cc17877ab169c279f491d",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-notice:1512763"
+    },
+    {
+      "event_id": "2026-12-15T08:22:23+09:00|updated|pnu-academic-cse-general-14221:1494146|39dd1d97c278",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-cse-general-14221:1494146",
+      "source_id": "pnu-academic-cse-general-14221",
+      "source_name": "부산대 정보컴퓨터공학부 공지사항",
+      "source_category": "academic_unit_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "general"
+      ],
+      "seen_at": "2026-12-15T08:22:23+09:00",
+      "published_at": "2026-12-14",
+      "title": "[AI융합교육원] 2026년도 채용연계형 단기인턴십(㈜샌드버그) 참가 신청 모집",
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do",
+      "topics": [
+        "recruitment",
+        "career"
+      ],
+      "same_notice_group_id": "same_notice:19af99a08be8a4b7",
+      "canonical_item_id": "pnu-academic-bce-general-5008:1494147",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-bce-general-5008",
+        "pnu-academic-cse-general-14221"
+      ],
+      "content_hash": "39dd1d97c2784ee26958b03c50468d7e35c278d8da43893d8c5f20f86cd4bfca",
+      "previous_content_hash": "64dd6667b3d593cbbe7a5772a2cbaa81d5429d42947837e041ad3c530b743ce1",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-cse-general-14221:1494146"
     }
   ],
-  "checked_at": "2026-12-15T07:52:27+09:00"
+  "checked_at": "2026-12-15T08:22:23+09:00"
 }
