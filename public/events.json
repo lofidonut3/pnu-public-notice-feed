@@ -1,94 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-15T09:22:36+09:00",
+  "generated_at": "2026-12-15T10:22:25+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 24922,
+  "total_event_count": 24924,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-15T09:22:36+09:00|updated|pnu-international-student-notices:1494027|9006fe228fa0",
-  "oldest_event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-am-general-4498:1491031|f741b952aaef",
+  "latest_event_id": "2026-12-15T10:22:25+09:00|updated|pnu-onestop-scholarship:710|94db96ad82ff",
+  "oldest_event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-archi-grad-6176:1490793|90f633d0d4b8",
   "oldest_seen_at": "2026-12-10T07:20:31+09:00",
-  "latest_seen_at": "2026-12-15T09:22:36+09:00",
+  "latest_seen_at": "2026-12-15T10:22:25+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-am-general-4498:1491031|f741b952aaef",
-      "event_type": "added",
-      "notice_id": "pnu-academic-am-general-4498:1491031",
-      "source_id": "pnu-academic-am-general-4498",
-      "source_name": "부산대 첨단소재자율전공 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-10T07:20:31+09:00",
-      "published_at": "2026-12-09",
-      "title": "[공고] 2026학년도 겨울 계절수업 및 도약수업 등록금 납부, 수강취소 안내",
-      "url": "https://am.pusan.ac.kr/bbs/am/545/1491031/artclView.do",
-      "topics": [
-        "course",
-        "tuition"
-      ],
-      "same_notice_group_id": "same_notice:d13b4d68b9bfa6bb",
-      "canonical_item_id": "pnu-main-notice:1512716",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-am-general-4498",
-        "pnu-academic-fu-general-4474",
-        "pnu-academic-it-general-4402",
-        "pnu-academic-mo-general-4426",
-        "pnu-academic-phys-undergrad-12920",
-        "pnu-main-notice",
-        "pnu-onestop-notices"
-      ],
-      "content_hash": "f741b952aaefda2f89bfd3a2d467a7838c2de0c268c57dab5ebe50e53b3fbbb4",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-am-general-4498:1491031"
-    },
-    {
-      "event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-archaeology-undergrad-3497:1490961|c296640f2cec",
-      "event_type": "added",
-      "notice_id": "pnu-academic-archaeology-undergrad-3497:1490961",
-      "source_id": "pnu-academic-archaeology-undergrad-3497",
-      "source_name": "부산대 고고학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-10T07:20:31+09:00",
-      "published_at": "2026-12-09",
-      "title": "[학사] 2026학년도 겨울 계절수업 및 도약수업 등록금 납부 및 수강취소 절차 안내",
-      "url": "https://archaeology.pusan.ac.kr/bbs/archaeology/208/1490961/artclView.do",
-      "topics": [
-        "undergraduate",
-        "course",
-        "tuition"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-archaeology-undergrad-3497:1490961",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-archaeology-undergrad-3497"
-      ],
-      "content_hash": "c296640f2cec218260aa1ceb1165e368bb0e1d1f9f7f5bfe945a284ddf3410ce",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-archaeology-undergrad-3497:1490961"
-    },
     {
       "event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-archi-grad-6176:1490793|90f633d0d4b8",
       "event_type": "added",
@@ -35194,7 +35119,71 @@
       "previous_content_hash": "29d6caf6894ade921c3a4164d7eab01454577838c0e82e792516dc341290fd42",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-international-student-notices:1494027"
+    },
+    {
+      "event_id": "2026-12-15T10:22:25+09:00|added|pnu-main-notice:1512806|e788b01cb09b",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512806",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-15T10:22:25+09:00",
+      "published_at": "2026-12-15",
+      "title": "[에듀테크센터] 12/18(금) Busan AI Edtech Summit 2026 행사 개최 안내 (사전등록 12/15(화) 자정까지)",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512806",
+      "topics": [
+        "academic",
+        "event",
+        "tuition"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512806",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "e788b01cb09be547ec36958b24884b32aa45f36e96e69c4b80a4d75a6d35a36d",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512806"
+    },
+    {
+      "event_id": "2026-12-15T10:22:25+09:00|updated|pnu-onestop-scholarship:710|94db96ad82ff",
+      "event_type": "updated",
+      "notice_id": "pnu-onestop-scholarship:710",
+      "source_id": "pnu-onestop-scholarship",
+      "source_name": "부산대 장학공지",
+      "source_category": "scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "onestop",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-15T10:22:25+09:00",
+      "published_at": "2026-12-11",
+      "title": "2026학년도 2학기 경제사정곤란 대학생 장학금 신청 및 국가장학금Ⅱ유형 지급 기준 안내",
+      "url": "https://onestop.pusan.ac.kr/page?menuCD=000000000000062&mode=DETAIL&seq=710",
+      "topics": [
+        "scholarship"
+      ],
+      "same_notice_group_id": "same_notice:c64299a48914ed36",
+      "canonical_item_id": "pnu-main-notice:1512755",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-main-notice",
+        "pnu-onestop-scholarship"
+      ],
+      "content_hash": "94db96ad82ffd79e3d7fbbfe0f01504250219bb05ed73758e782a07fcd8d4031",
+      "previous_content_hash": "2b57a22b19b0eb284639c7668053302b45b1a27dcdc0db1baf06c99fe01b9677",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-onestop-scholarship:710"
     }
   ],
-  "checked_at": "2026-12-15T09:52:22+09:00"
+  "checked_at": "2026-12-15T10:22:25+09:00"
 }
