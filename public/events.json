@@ -1,155 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-15T15:37:24+09:00",
+  "generated_at": "2026-12-15T16:37:37+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25035,
+  "total_event_count": 25039,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-15T15:37:24+09:00|added|pnu-job-notices:204695|a78fdcffee31",
-  "oldest_event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-naoe-grad-14354:1490953|725ca93bf6f4",
+  "latest_event_id": "2026-12-15T16:37:37+09:00|added|pnu-onestop-notices:2251|6d8a1710f379",
+  "oldest_event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-ome-general-9051:1490956|af1c31598091",
   "oldest_seen_at": "2026-12-10T07:20:31+09:00",
-  "latest_seen_at": "2026-12-15T15:37:24+09:00",
+  "latest_seen_at": "2026-12-15T16:37:37+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-naoe-grad-14354:1490953|725ca93bf6f4",
-      "event_type": "added",
-      "notice_id": "pnu-academic-naoe-grad-14354:1490953",
-      "source_id": "pnu-academic-naoe-grad-14354",
-      "source_name": "부산대 조선해양공학과 대학원공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-10T07:20:31+09:00",
-      "published_at": "2026-12-09",
-      "title": "2026 PNU BV 장학생 선발",
-      "url": "https://naoe.pusan.ac.kr/bbs/naoe/1878/1490953/artclView.do",
-      "topics": [
-        "graduate",
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-naoe-grad-14354:1490953",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-naoe-grad-14354"
-      ],
-      "content_hash": "725ca93bf6f4c93dcab74a8b2163c9a081cf0dc0abcc8d9edf1bb81e63409c6e",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-naoe-grad-14354:1490953"
-    },
-    {
-      "event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-naoe-undergrad-14346:1490937|76ee1abb589b",
-      "event_type": "added",
-      "notice_id": "pnu-academic-naoe-undergrad-14346:1490937",
-      "source_id": "pnu-academic-naoe-undergrad-14346",
-      "source_name": "부산대 조선해양공학과 학부공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-10T07:20:31+09:00",
-      "published_at": "2026-12-09",
-      "title": "[조선·해양공학과] 2027학년도 상반기 전임교원 신규채용 공개강의 안내",
-      "url": "https://naoe.pusan.ac.kr/bbs/naoe/1876/1490937/artclView.do",
-      "topics": [
-        "undergraduate",
-        "recruitment",
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:8a85905dd9e01495",
-      "canonical_item_id": "pnu-academic-ie-general-5850:1490940",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-ie-general-5850",
-        "pnu-academic-naoe-grad-14354",
-        "pnu-academic-naoe-undergrad-14346"
-      ],
-      "content_hash": "76ee1abb589bdf9554917e71a91a605af77ee6cb98da722369edb7e401e0af15",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-naoe-undergrad-14346:1490937"
-    },
-    {
-      "event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-ocean-general-12787:1490971|15292c50e3be",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ocean-general-12787:1490971",
-      "source_id": "pnu-academic-ocean-general-12787",
-      "source_name": "부산대 해양학과 학사 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-10T07:20:31+09:00",
-      "published_at": "2026-12-09",
-      "title": "「2027학년도 기초학문(SAM) 분야 교수·학습 지원 계획」수립을 위한 설문조사 (추첨을",
-      "url": "https://ocean.pusan.ac.kr/bbs/ocean/1596/1490971/artclView.do",
-      "topics": [],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-ocean-general-12787:1490971",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-ocean-general-12787"
-      ],
-      "content_hash": "15292c50e3be269782764480db47ec29412ec9a6081d5c5059429fc46823e451",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-ocean-general-12787:1490971"
-    },
-    {
-      "event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-ocean-general-12787:1491013|c5077e4f2a42",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ocean-general-12787:1491013",
-      "source_id": "pnu-academic-ocean-general-12787",
-      "source_name": "부산대 해양학과 학사 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-10T07:20:31+09:00",
-      "published_at": "2026-12-09",
-      "title": "2026학년도 겨울 계절수업 및 도약수업 등록금 납부 및 수강취소 안내",
-      "url": "https://ocean.pusan.ac.kr/bbs/ocean/1596/1491013/artclView.do",
-      "topics": [
-        "course",
-        "tuition"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-ocean-general-12787:1491013",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-ocean-general-12787"
-      ],
-      "content_hash": "c5077e4f2a4235340c991858d4d0a60833a26d91c3202686cda8e1fa41a9d56d",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-ocean-general-12787:1491013"
-    },
     {
       "event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-ome-general-9051:1490956|af1c31598091",
       "event_type": "added",
@@ -35019,7 +34883,141 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-job-notices:204695"
+    },
+    {
+      "event_id": "2026-12-15T16:37:37+09:00|added|pnu-main-notice:1512837|59d223f095e6",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512837",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-15T16:37:37+09:00",
+      "published_at": "2026-12-15",
+      "title": "2027학년도 1학기 대학원 전과 및 전공변경 신청계획 안내",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512837",
+      "topics": [
+        "academic",
+        "graduate",
+        "academic_records"
+      ],
+      "same_notice_group_id": "same_notice:1666a888e06e38a0",
+      "canonical_item_id": "pnu-main-notice:1512837",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice",
+        "pnu-onestop-notices"
+      ],
+      "content_hash": "59d223f095e60cee0c409b7df138311e0a9cb204c3edd186fc519be8eef39199",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512837"
+    },
+    {
+      "event_id": "2026-12-15T16:37:37+09:00|added|pnu-main-notice:1512838|f57d45568cdb",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512838",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-15T16:37:37+09:00",
+      "published_at": "2026-12-15",
+      "title": "2027학년도 1학기 특수대학원 기 수료자의 무논문 학위취득 신청 계획 안내",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512838",
+      "topics": [
+        "academic",
+        "graduation",
+        "graduate"
+      ],
+      "same_notice_group_id": "same_notice:0fe9f66d870f8bca",
+      "canonical_item_id": "pnu-main-notice:1512838",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice",
+        "pnu-onestop-notices"
+      ],
+      "content_hash": "f57d45568cdbe79c6dbb7f85b172462cce00c009f7b44998066e9ae5e4f5d56c",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512838"
+    },
+    {
+      "event_id": "2026-12-15T16:37:37+09:00|added|pnu-onestop-notices:2250|311dba091b5d",
+      "event_type": "added",
+      "notice_id": "pnu-onestop-notices:2250",
+      "source_id": "pnu-onestop-notices",
+      "source_name": "부산대 학지시 공지",
+      "source_category": "academic_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "onestop",
+        "academic"
+      ],
+      "seen_at": "2026-12-15T16:37:37+09:00",
+      "published_at": "2026-12-15",
+      "title": "2027학년도 1학기 대학원 전과 및 전공변경 신청계획 안내",
+      "url": "https://onestop.pusan.ac.kr/page?menuCD=000000000000386&mode=DETAIL&seq=2250",
+      "topics": [
+        "academic",
+        "graduate",
+        "academic_records"
+      ],
+      "same_notice_group_id": "same_notice:1666a888e06e38a0",
+      "canonical_item_id": "pnu-main-notice:1512837",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-main-notice",
+        "pnu-onestop-notices"
+      ],
+      "content_hash": "311dba091b5d6f56e56114559e708e0abaa9a441178a404d3059988a671bfbd4",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-onestop-notices:2250"
+    },
+    {
+      "event_id": "2026-12-15T16:37:37+09:00|added|pnu-onestop-notices:2251|6d8a1710f379",
+      "event_type": "added",
+      "notice_id": "pnu-onestop-notices:2251",
+      "source_id": "pnu-onestop-notices",
+      "source_name": "부산대 학지시 공지",
+      "source_category": "academic_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "onestop",
+        "academic"
+      ],
+      "seen_at": "2026-12-15T16:37:37+09:00",
+      "published_at": "2026-12-15",
+      "title": "2027학년도 1학기 특수대학원 기 수료자의 무논문 학위취득 신청 계획 안내",
+      "url": "https://onestop.pusan.ac.kr/page?menuCD=000000000000386&mode=DETAIL&seq=2251",
+      "topics": [
+        "academic",
+        "graduation",
+        "graduate"
+      ],
+      "same_notice_group_id": "same_notice:0fe9f66d870f8bca",
+      "canonical_item_id": "pnu-main-notice:1512838",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-main-notice",
+        "pnu-onestop-notices"
+      ],
+      "content_hash": "6d8a1710f379850a2fb68707ad4950b4450a8ed682f384ad4b527d1413c7924b",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-onestop-notices:2251"
     }
   ],
-  "checked_at": "2026-12-15T16:07:19+09:00"
+  "checked_at": "2026-12-15T16:37:37+09:00"
 }
