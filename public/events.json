@@ -1,56 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-15T14:36:34+09:00",
+  "generated_at": "2026-12-15T15:37:24+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25034,
+  "total_event_count": 25035,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-15T14:36:34+09:00|updated|pnu-dorm-miryang-notices:2475|dea49d324cb4",
-  "oldest_event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-naoe-grad-14354:1490938|c3a46d5a8f6b",
+  "latest_event_id": "2026-12-15T15:37:24+09:00|added|pnu-job-notices:204695|a78fdcffee31",
+  "oldest_event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-naoe-grad-14354:1490953|725ca93bf6f4",
   "oldest_seen_at": "2026-12-10T07:20:31+09:00",
-  "latest_seen_at": "2026-12-15T14:36:34+09:00",
+  "latest_seen_at": "2026-12-15T15:37:24+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-naoe-grad-14354:1490938|c3a46d5a8f6b",
-      "event_type": "added",
-      "notice_id": "pnu-academic-naoe-grad-14354:1490938",
-      "source_id": "pnu-academic-naoe-grad-14354",
-      "source_name": "부산대 조선해양공학과 대학원공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-10T07:20:31+09:00",
-      "published_at": "2026-12-09",
-      "title": "[조선·해양공학과] 2027학년도 상반기 전임교원 신규채용 공개강의 안내",
-      "url": "https://naoe.pusan.ac.kr/bbs/naoe/1878/1490938/artclView.do",
-      "topics": [
-        "graduate",
-        "recruitment",
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:8a85905dd9e01495",
-      "canonical_item_id": "pnu-academic-ie-general-5850:1490940",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-ie-general-5850",
-        "pnu-academic-naoe-grad-14354",
-        "pnu-academic-naoe-undergrad-14346"
-      ],
-      "content_hash": "c3a46d5a8f6be05864812816916abe75d8a9e1189699f03c25c90fe2e26f6232",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-naoe-grad-14354:1490938"
-    },
     {
       "event_id": "2026-12-10T07:20:31+09:00|added|pnu-academic-naoe-grad-14354:1490953|725ca93bf6f4",
       "event_type": "added",
@@ -35024,7 +34987,39 @@
       "previous_content_hash": "e5810220902e3e817a034a7ab2676c6e73dd77de527e78adad0bfc6b3186db59",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-dorm-miryang-notices:2475"
+    },
+    {
+      "event_id": "2026-12-15T15:37:24+09:00|added|pnu-job-notices:204695|a78fdcffee31",
+      "event_type": "added",
+      "notice_id": "pnu-job-notices:204695",
+      "source_id": "pnu-job-notices",
+      "source_name": "부산대 취업전략과 공지사항",
+      "source_category": "career_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "career",
+        "job_notice"
+      ],
+      "seen_at": "2026-12-15T15:37:24+09:00",
+      "published_at": "2026-12-15",
+      "title": "[재학생맞춤형고용서비스] 겨울방학 '컴활 1급 실기 한번에 합격' 참여자 모집 안내",
+      "url": "https://job.pusan.ac.kr/ko/notice/notice/view/204695?p=1",
+      "topics": [
+        "career",
+        "campus_service"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-job-notices:204695",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-job-notices"
+      ],
+      "content_hash": "a78fdcffee31a8146663cb8a3e8837a87d438c8eb6542893715986c46c67926c",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-job-notices:204695"
     }
   ],
-  "checked_at": "2026-12-15T15:07:22+09:00"
+  "checked_at": "2026-12-15T15:37:24+09:00"
 }
