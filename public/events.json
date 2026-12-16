@@ -1,63 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-16T21:07:26+09:00",
+  "generated_at": "2026-12-16T22:22:23+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25221,
+  "total_event_count": 25222,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-16T21:07:26+09:00|added|pnu-main-faculty-staff-recruitment:1512886|7d5b49381390",
-  "oldest_event_id": "2026-12-12T06:20:51+09:00|added|pnu-academic-eehome-undergrad-3028:1491103|8db5e33266d7",
+  "latest_event_id": "2026-12-16T22:22:23+09:00|updated|pnu-international-student-notices:1494228|7e97790ffa18",
+  "oldest_event_id": "2026-12-12T06:20:51+09:00|added|pnu-academic-geology-general-3212:1494061|75a7e34c0e72",
   "oldest_seen_at": "2026-12-12T06:20:51+09:00",
-  "latest_seen_at": "2026-12-16T21:07:26+09:00",
+  "latest_seen_at": "2026-12-16T22:22:23+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-12T06:20:51+09:00|added|pnu-academic-eehome-undergrad-3028:1491103|8db5e33266d7",
-      "event_type": "added",
-      "notice_id": "pnu-academic-eehome-undergrad-3028:1491103",
-      "source_id": "pnu-academic-eehome-undergrad-3028",
-      "source_name": "부산대 전기공학전공 학부공지",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-12T06:20:51+09:00",
-      "published_at": "2026-12-10",
-      "title": "[학생성공개발원] 공공전문인재 자격시험 설명회」개최 안내",
-      "url": "https://eec.pusan.ac.kr/bbs/eehome/102/1491103/artclView.do",
-      "topics": [
-        "undergraduate",
-        "event",
-        "course"
-      ],
-      "same_notice_group_id": "same_notice:b1a181d309a598ea",
-      "canonical_item_id": "pnu-graduate-law-grad-10741:1491090",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-cdfs-general-1556",
-        "pnu-academic-ee-general-5204",
-        "pnu-academic-eehome-undergrad-3028",
-        "pnu-academic-japan-undergrad-8796",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-medicine-general-14551",
-        "pnu-academic-pnutrade-undergrad-2560",
-        "pnu-academic-stat-general-4227",
-        "pnu-graduate-law-grad-10741"
-      ],
-      "content_hash": "8db5e33266d7a6bb356baa2735a1fa7006dea62769319ca2b2812448a24c58b4",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-eehome-undergrad-3028:1491103"
-    },
     {
       "event_id": "2026-12-12T06:20:51+09:00|added|pnu-academic-geology-general-3212:1494061|75a7e34c0e72",
       "event_type": "added",
@@ -34939,7 +34895,38 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1512886"
+    },
+    {
+      "event_id": "2026-12-16T22:22:23+09:00|updated|pnu-international-student-notices:1494228|7e97790ffa18",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494228",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-16T22:22:23+09:00",
+      "published_at": "2026-12-15",
+      "title": "[홍보] [12/19·20] 커넥트현대 부산 신년 사주 나전칠기 체험 「2027, 나의 결」 및 가야금 무료체험 안내",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494228/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494228",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "7e97790ffa18b073a380aa3d490eee2cb40d82b7590251bfa3f47743299e1096",
+      "previous_content_hash": "f1635a6ab74f0e2df85b4f34fc838bed99d4423ea9cebdb3f17fa7e5e87df083",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494228"
     }
   ],
-  "checked_at": "2026-12-16T21:51:25+09:00"
+  "checked_at": "2026-12-16T22:22:23+09:00"
 }
