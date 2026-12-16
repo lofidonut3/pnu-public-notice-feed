@@ -1,50 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-16T14:37:21+09:00",
+  "generated_at": "2026-12-16T15:37:21+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25191,
+  "total_event_count": 25192,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-16T14:37:21+09:00|updated|pnu-academic-biz-scholarship-8961:1494187|98a2b357e915",
-  "oldest_event_id": "2026-12-10T07:20:31+09:00|updated|pnu-graduate-gspa-grad-10899:1490513|5a8813e712c0",
+  "latest_event_id": "2026-12-16T15:37:21+09:00|added|pnu-library-notices:8niomne8wcy2amlp|5bfd62602a65",
+  "oldest_event_id": "2026-12-10T07:20:31+09:00|updated|pnu-health-notices:101|90290740cd03",
   "oldest_seen_at": "2026-12-10T07:20:31+09:00",
-  "latest_seen_at": "2026-12-16T14:37:21+09:00",
+  "latest_seen_at": "2026-12-16T15:37:21+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-10T07:20:31+09:00|updated|pnu-graduate-gspa-grad-10899:1490513|5a8813e712c0",
-      "event_type": "updated",
-      "notice_id": "pnu-graduate-gspa-grad-10899:1490513",
-      "source_id": "pnu-graduate-gspa-grad-10899",
-      "source_name": "부산대 행정대학원 공지사항 1",
-      "source_category": "graduate_school_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "graduate_school",
-        "graduate"
-      ],
-      "seen_at": "2026-12-10T07:20:31+09:00",
-      "published_at": "2026-12-03",
-      "title": "[학사] 2026학년도 2학기 지도교수 배정결과 안내",
-      "url": "https://gspa.pusan.ac.kr/bbs/gspa/1338/1490513/artclView.do",
-      "topics": [
-        "graduate"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-graduate-gspa-grad-10899:1490513",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-graduate-gspa-grad-10899"
-      ],
-      "content_hash": "5a8813e712c070d46771af630687e40f7b295b22c0468ddba47b898b63ba6d60",
-      "previous_content_hash": "2c809166623b2347116f1d5f3e86b749ee2e4e2c36e88373951b1061bd16a2cd",
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-graduate-gspa-grad-10899:1490513"
-    },
     {
       "event_id": "2026-12-10T07:20:31+09:00|updated|pnu-health-notices:101|90290740cd03",
       "event_type": "updated",
@@ -34945,7 +34914,38 @@
       "previous_content_hash": "7f0265eaa25667d58f1afc6d7b008b9a79b634afd826615f4d8ec9cd9ddd0e62",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-academic-biz-scholarship-8961:1494187"
+    },
+    {
+      "event_id": "2026-12-16T15:37:21+09:00|added|pnu-library-notices:8niomne8wcy2amlp|5bfd62602a65",
+      "event_type": "added",
+      "notice_id": "pnu-library-notices:8niomne8wcy2amlp",
+      "source_id": "pnu-library-notices",
+      "source_name": "부산대 도서관 공지사항",
+      "source_category": "library_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "library"
+      ],
+      "seen_at": "2026-12-16T15:37:21+09:00",
+      "published_at": "2026-09-23",
+      "title": "[부산캠퍼스] 2026학년도 2학기 노션(Notion) 이용교육 안내 (10월)",
+      "url": "https://lib.pusan.ac.kr/guide/notice/8niomne8wcy2amlp",
+      "topics": [
+        "library"
+      ],
+      "same_notice_group_id": "same_notice:58ca067718e0c0a7",
+      "canonical_item_id": "pnu-library-notices:8niomne8wcy2amlp",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-bee-general-13472",
+        "pnu-library-notices"
+      ],
+      "content_hash": "5bfd62602a65b922472b4d4b0430319bfb9a8935591f2436e8ef971347bccf79",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-09.json",
+      "archive_item_id": "pnu-library-notices:8niomne8wcy2amlp"
     }
   ],
-  "checked_at": "2026-12-16T15:07:31+09:00"
+  "checked_at": "2026-12-16T15:37:21+09:00"
 }
