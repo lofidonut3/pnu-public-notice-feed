@@ -1,114 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-17T08:42:20+09:00",
+  "generated_at": "2026-12-17T09:12:22+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25284,
+  "total_event_count": 25287,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-17T02:52:22+09:00|updated|pnu-academic-cse-general-14221:1494308|db9967345a88",
-  "oldest_event_id": "2026-12-12T06:20:51+09:00|added|pnu-health-notices:123|ce63b8932778",
+  "latest_event_id": "2026-12-17T09:12:22+09:00|added|pnu-graduate-law-grad-10741:1494351|4b1aefaca59a",
+  "oldest_event_id": "2026-12-12T06:20:51+09:00|added|pnu-international-student-notices:1494027|c242751241ec",
   "oldest_seen_at": "2026-12-12T06:20:51+09:00",
-  "latest_seen_at": "2026-12-17T02:52:22+09:00",
+  "latest_seen_at": "2026-12-17T09:12:22+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-12T06:20:51+09:00|added|pnu-health-notices:123|ce63b8932778",
-      "event_type": "added",
-      "notice_id": "pnu-health-notices:123",
-      "source_id": "pnu-health-notices",
-      "source_name": "부산대 보건진료소 공지사항",
-      "source_category": "health_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "health",
-        "campus_service"
-      ],
-      "seen_at": "2026-12-12T06:20:51+09:00",
-      "published_at": "2026-12-11",
-      "title": "[부산대학교 부속의원] 휴진안내 (12.14.(월) 9:00~14:00 미운영)",
-      "url": "https://health.pusan.ac.kr/page?menuCD=000000000000002&mode=DETAIL&seq=123&typeSeqNo=1",
-      "topics": [
-        "health"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-health-notices:123",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-health-notices"
-      ],
-      "content_hash": "ce63b8932778c340664d13a64b8c5d8187595d48320c56ce0212de72f9aca554",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-health-notices:123"
-    },
-    {
-      "event_id": "2026-12-12T06:20:51+09:00|added|pnu-international-office-notices:1494053|e32532439000",
-      "event_type": "added",
-      "notice_id": "pnu-international-office-notices:1494053",
-      "source_id": "pnu-international-office-notices",
-      "source_name": "부산대 국제처 공지사항",
-      "source_category": "international_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "international",
-        "outbound_exchange"
-      ],
-      "seen_at": "2026-12-12T06:20:51+09:00",
-      "published_at": "2026-12-11",
-      "title": "[단기파견] 2026학년도 동계 단기파견(영어연수) 프로그램 추가(2차) 합격자 발표",
-      "url": "https://international.pusan.ac.kr/bbs/international/2080/1494053/artclView.do",
-      "topics": [
-        "international"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-international-office-notices:1494053",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-international-office-notices"
-      ],
-      "content_hash": "e32532439000368da5d83ea71d6d19e687706355429b1d57495f2e719fee2b79",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-international-office-notices:1494053"
-    },
-    {
-      "event_id": "2026-12-12T06:20:51+09:00|added|pnu-international-student-notices:1494023|8a04b6e7fda4",
-      "event_type": "added",
-      "notice_id": "pnu-international-student-notices:1494023",
-      "source_id": "pnu-international-student-notices",
-      "source_name": "부산대 국제처 외국인학생 공지사항",
-      "source_category": "international_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "international",
-        "international_students"
-      ],
-      "seen_at": "2026-12-12T06:20:51+09:00",
-      "published_at": "2026-12-11",
-      "title": "[학사] '26 겨울계절/도약수업 등록금 납부, 수강취소 안내 Tuition Payment & Withdra",
-      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494023/artclView.do",
-      "topics": [
-        "international",
-        "course",
-        "tuition"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-international-student-notices:1494023",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-international-student-notices"
-      ],
-      "content_hash": "8a04b6e7fda4e0c75176332561306f6981fc64d73ad3da770f3cd4f319873893",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-international-student-notices:1494023"
-    },
     {
       "event_id": "2026-12-12T06:20:51+09:00|added|pnu-international-student-notices:1494027|c242751241ec",
       "event_type": "added",
@@ -34934,7 +34839,107 @@
       "previous_content_hash": "a9e42f8d2ac307fa49ce36c3fa473f8bf3c4a2192e36a6c2591ca8507011fd8a",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-academic-cse-general-14221:1494308"
+    },
+    {
+      "event_id": "2026-12-17T09:12:22+09:00|added|pnu-academic-mse-undergrad-38585:1766582|4a9040f91dfd",
+      "event_type": "added",
+      "notice_id": "pnu-academic-mse-undergrad-38585:1766582",
+      "source_id": "pnu-academic-mse-undergrad-38585",
+      "source_name": "부산대 재료공학부 학부공지",
+      "source_category": "academic_unit_undergraduate_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "undergrad"
+      ],
+      "seen_at": "2026-12-17T09:12:22+09:00",
+      "published_at": "2026-12-17",
+      "title": "2027학년도 1학기 동남권(부산)공유대학 학생 모집요강",
+      "url": "https://mse.pusan.ac.kr/bbs/mse/8972/1766582/artclView.do",
+      "topics": [
+        "undergraduate",
+        "admissions"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-mse-undergrad-38585:1766582",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-mse-undergrad-38585"
+      ],
+      "content_hash": "4a9040f91dfd5d609a5633eb3d0e8b4d724e230a9df9a19180ad4b253223751f",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-mse-undergrad-38585:1766582"
+    },
+    {
+      "event_id": "2026-12-17T09:12:22+09:00|added|pnu-graduate-law-career-10745:1494352|cbb2ad62c2bb",
+      "event_type": "added",
+      "notice_id": "pnu-graduate-law-career-10745:1494352",
+      "source_id": "pnu-graduate-law-career-10745",
+      "source_name": "부산대 법학전문대학원 취업공고",
+      "source_category": "graduate_school_career_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "graduate_school",
+        "career"
+      ],
+      "seen_at": "2026-12-17T09:12:22+09:00",
+      "published_at": "2026-12-17",
+      "title": "[취업-1473] HD한국조선해양 2026년 변호사 경력 채용 공고 (~1/4 23:59)",
+      "url": "https://law.pusan.ac.kr/bbs/law/1305/1494352/artclView.do",
+      "topics": [
+        "graduate",
+        "career",
+        "recruitment"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-graduate-law-career-10745:1494352",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-graduate-law-career-10745"
+      ],
+      "content_hash": "cbb2ad62c2bb895a638c37744db87a9d71489d1ff0f8b43cf8dc27ccd9ee4ffe",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-graduate-law-career-10745:1494352"
+    },
+    {
+      "event_id": "2026-12-17T09:12:22+09:00|added|pnu-graduate-law-grad-10741:1494351|4b1aefaca59a",
+      "event_type": "added",
+      "notice_id": "pnu-graduate-law-grad-10741:1494351",
+      "source_id": "pnu-graduate-law-grad-10741",
+      "source_name": "부산대 법학전문대학원 공지사항",
+      "source_category": "graduate_school_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "graduate_school",
+        "graduate"
+      ],
+      "seen_at": "2026-12-17T09:12:22+09:00",
+      "published_at": "2026-12-17",
+      "title": "연구논문의 올바른 저자표시에 관한 권고사항 발간 알림",
+      "url": "https://law.pusan.ac.kr/bbs/law/482/1494351/artclView.do",
+      "topics": [
+        "graduate",
+        "graduation",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-graduate-law-grad-10741:1494351",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-graduate-law-grad-10741"
+      ],
+      "content_hash": "4b1aefaca59a0ca9604766a0747b274d1d46cf226ce01cf3434629a33cc7bd93",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-graduate-law-grad-10741:1494351"
     }
   ],
-  "checked_at": "2026-12-17T08:42:20+09:00"
+  "checked_at": "2026-12-17T09:12:22+09:00"
 }
