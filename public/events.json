@@ -1,53 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-17T09:42:47+09:00",
+  "generated_at": "2026-12-17T10:42:22+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25288,
+  "total_event_count": 25289,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-17T09:42:47+09:00|added|pnu-main-faculty-staff-recruitment:1512885|e0d41d6e94d8",
-  "oldest_event_id": "2026-12-12T06:20:51+09:00|added|pnu-job-recruit-general:118768|d800118007c8",
+  "latest_event_id": "2026-12-17T10:42:22+09:00|added|pnu-main-notice:1512896|773bbf7f5330",
+  "oldest_event_id": "2026-12-12T06:20:51+09:00|added|pnu-job-recruit-general:118769|f6e03f3a7fb2",
   "oldest_seen_at": "2026-12-12T06:20:51+09:00",
-  "latest_seen_at": "2026-12-17T09:42:47+09:00",
+  "latest_seen_at": "2026-12-17T10:42:22+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-12T06:20:51+09:00|added|pnu-job-recruit-general:118768|d800118007c8",
-      "event_type": "added",
-      "notice_id": "pnu-job-recruit-general:118768",
-      "source_id": "pnu-job-recruit-general",
-      "source_name": "부산대 취업전략과 일반채용",
-      "source_category": "recruitment_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "career",
-        "recruitment",
-        "general_recruitment"
-      ],
-      "seen_at": "2026-12-12T06:20:51+09:00",
-      "published_at": null,
-      "title": "[국립한국해양대학교] 2026년 제5회 국립한국해양대학교 한시임기제7호(전산) 공무원 경력경쟁채용시험 안내",
-      "url": "https://job.pusan.ac.kr/ko/recruit/board/view/118768",
-      "topics": [
-        "recruitment",
-        "career",
-        "course"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-job-recruit-general:118768",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-job-recruit-general"
-      ],
-      "content_hash": "d800118007c847045d00a43aed55c21fea4be60b2752bc7695ddff96a8f4a346",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-job-recruit-general:118768"
-    },
     {
       "event_id": "2026-12-12T06:20:51+09:00|added|pnu-job-recruit-general:118769|f6e03f3a7fb2",
       "event_type": "added",
@@ -34942,7 +34908,38 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1512885"
+    },
+    {
+      "event_id": "2026-12-17T10:42:22+09:00|added|pnu-main-notice:1512896|773bbf7f5330",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512896",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-17T10:42:22+09:00",
+      "published_at": "2026-12-17",
+      "title": "[학생성공개발원] 2026학년도 동계 글로벌 비즈니스 영어 역량강화 프로그램 1차 서류전형 결과 및 2차 면접전형 안내",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512896",
+      "topics": [
+        "academic",
+        "career"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512896",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "773bbf7f5330e1a4b8b5fea3a3f028a65aa9a3e82a65ce2c6c336411fe35d0e1",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512896"
     }
   ],
-  "checked_at": "2026-12-17T10:12:39+09:00"
+  "checked_at": "2026-12-17T10:42:22+09:00"
 }
