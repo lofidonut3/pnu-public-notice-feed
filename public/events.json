@@ -1,50 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-17T22:17:26+09:00",
+  "generated_at": "2026-12-17T23:47:28+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25430,
+  "total_event_count": 25431,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-17T20:17:27+09:00|added|pnu-graduate-dent-grad-3456:1494426|0ed1c51c2cbd",
-  "oldest_event_id": "2026-12-12T14:36:55+09:00|added|pnu-plato-public-notices:16088|bf9c6bf0cc5c",
+  "latest_event_id": "2026-12-17T23:47:28+09:00|updated|pnu-international-student-notices:1494228|85a7b0053ad9",
+  "oldest_event_id": "2026-12-12T14:36:55+09:00|added|pnu-plato-public-notices:16633|2996403e4fb4",
   "oldest_seen_at": "2026-12-12T14:36:55+09:00",
-  "latest_seen_at": "2026-12-17T20:17:27+09:00",
+  "latest_seen_at": "2026-12-17T23:47:28+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-12T14:36:55+09:00|added|pnu-plato-public-notices:16088|bf9c6bf0cc5c",
-      "event_type": "added",
-      "notice_id": "pnu-plato-public-notices:16088",
-      "source_id": "pnu-plato-public-notices",
-      "source_name": "부산대 PLATO 공개 공지사항",
-      "source_category": "learning_platform_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "plato",
-        "learning_platform"
-      ],
-      "seen_at": "2026-12-12T14:36:55+09:00",
-      "published_at": "2026-08-31",
-      "title": "[에듀테크센터] Google AI Pro 재학생 무료 제공 안내",
-      "url": "https://plato.pusan.ac.kr/mod/ubboard/article.php?bwid=16088&id=2624",
-      "topics": [
-        "learning_platform"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-plato-public-notices:16088",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-plato-public-notices"
-      ],
-      "content_hash": "bf9c6bf0cc5c608df59f0f84cb47a57abf2b7850897db4794266540a3ae8a9f2",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-08.json",
-      "archive_item_id": "pnu-plato-public-notices:16088"
-    },
     {
       "event_id": "2026-12-12T14:36:55+09:00|added|pnu-plato-public-notices:16633|2996403e4fb4",
       "event_type": "added",
@@ -34974,7 +34943,38 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-graduate-dent-grad-3456:1494426"
+    },
+    {
+      "event_id": "2026-12-17T23:47:28+09:00|updated|pnu-international-student-notices:1494228|85a7b0053ad9",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494228",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-17T23:47:28+09:00",
+      "published_at": "2026-12-15",
+      "title": "[홍보] [12/19·20] 커넥트현대 부산 신년 사주 나전칠기 체험 「2027, 나의 결」 및 가야금 무료체험 안내",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494228/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494228",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "85a7b0053ad9dff3f758fde02111b4bb5a175360d501f922a19b77bd2552ba39",
+      "previous_content_hash": "2c4bf8b1d7c64fcf63c2d2578bf92ece4f0d24fa815f71880c21df5179b3bcc2",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494228"
     }
   ],
-  "checked_at": "2026-12-17T23:17:24+09:00"
+  "checked_at": "2026-12-17T23:47:28+09:00"
 }
