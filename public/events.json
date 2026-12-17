@@ -1,160 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-17T19:17:29+09:00",
+  "generated_at": "2026-12-17T20:17:27+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25426,
+  "total_event_count": 25430,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-17T19:17:29+09:00|updated|pnu-main-faculty-staff-recruitment:1512884|c8983d6b260a",
-  "oldest_event_id": "2026-12-12T14:36:55+09:00|added|pnu-academic-medicine-grad-14500:1468612|ae61940c6a24",
+  "latest_event_id": "2026-12-17T20:17:27+09:00|added|pnu-graduate-dent-grad-3456:1494426|0ed1c51c2cbd",
+  "oldest_event_id": "2026-12-12T14:36:55+09:00|added|pnu-plato-public-notices:16088|bf9c6bf0cc5c",
   "oldest_seen_at": "2026-12-12T14:36:55+09:00",
-  "latest_seen_at": "2026-12-17T19:17:29+09:00",
+  "latest_seen_at": "2026-12-17T20:17:27+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "content_access": {
-        "detail_url": "https://medicine.pusan.ac.kr/bbs/medicine/1951/1468612/artclView.do",
-        "requires_login": true,
-        "content_mirrored": false,
-        "attachments_mirrored": false,
-        "fallback_url": "https://medicine.pusan.ac.kr/medicine/index.do"
-      },
-      "event_id": "2026-12-12T14:36:55+09:00|added|pnu-academic-medicine-grad-14500:1468612|ae61940c6a24",
-      "event_type": "added",
-      "notice_id": "pnu-academic-medicine-grad-14500:1468612",
-      "source_id": "pnu-academic-medicine-grad-14500",
-      "source_name": "부산대 의과대학 의학과 일반대학원 공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "college_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-12T14:36:55+09:00",
-      "published_at": "2026-10-28",
-      "title": "[국립대학육성사업] 2026학년도 대학원생 국내 및 국제학술활동 지원사업 시행 안내",
-      "url": "https://medicine.pusan.ac.kr/bbs/medicine/1951/1468612/artclView.do",
-      "topics": [
-        "graduate",
-        "international",
-        "research"
-      ],
-      "same_notice_group_id": "same_notice:4fac26c55abfe53f",
-      "canonical_item_id": "pnu-academic-medicine-grad-14500:1468612",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-bce-general-5012",
-        "pnu-academic-math-grad-11222",
-        "pnu-academic-medicine-grad-14500",
-        "pnu-academic-microbio-grad-10801",
-        "pnu-academic-pharmacy-grad-5755"
-      ],
-      "content_hash": "ae61940c6a241997e3feab5f2004d2dec50b726964649a8278fcdb47ed572f01",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-10.json",
-      "archive_item_id": "pnu-academic-medicine-grad-14500:1468612"
-    },
-    {
-      "event_id": "2026-12-12T14:36:55+09:00|added|pnu-plato-public-notices:1230|5d55f711b7c5",
-      "event_type": "added",
-      "notice_id": "pnu-plato-public-notices:1230",
-      "source_id": "pnu-plato-public-notices",
-      "source_name": "부산대 PLATO 공개 공지사항",
-      "source_category": "learning_platform_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "plato",
-        "learning_platform"
-      ],
-      "seen_at": "2026-12-12T14:36:55+09:00",
-      "published_at": "2026-08-23",
-      "title": "[AX·정보화혁신본부] 스마트 교육플랫폼 PLATO 고도화 시스템 오픈 안내",
-      "url": "https://plato.pusan.ac.kr/mod/ubboard/article.php?bwid=1230&id=2624",
-      "topics": [
-        "learning_platform",
-        "campus_service"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-plato-public-notices:1230",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-plato-public-notices"
-      ],
-      "content_hash": "5d55f711b7c549a4a1e0581a78c0e1a8e95080a13b88fdc4dc9fc837ed48286c",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-08.json",
-      "archive_item_id": "pnu-plato-public-notices:1230"
-    },
-    {
-      "event_id": "2026-12-12T14:36:55+09:00|added|pnu-plato-public-notices:15280|bd814d9cc89f",
-      "event_type": "added",
-      "notice_id": "pnu-plato-public-notices:15280",
-      "source_id": "pnu-plato-public-notices",
-      "source_name": "부산대 PLATO 공개 공지사항",
-      "source_category": "learning_platform_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "plato",
-        "learning_platform"
-      ],
-      "seen_at": "2026-12-12T14:36:55+09:00",
-      "published_at": "2026-08-31",
-      "title": "[부산공유대학본부] 제2회 2026 기업 연계 부산공유대학 다학제 융합 프로젝트 참여 학생 모집",
-      "url": "https://plato.pusan.ac.kr/mod/ubboard/article.php?bwid=15280&id=2624",
-      "topics": [
-        "learning_platform"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-plato-public-notices:15280",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-plato-public-notices"
-      ],
-      "content_hash": "bd814d9cc89ff0820b4f2de4ed2e62a0264738022e4723f67c3577e8776aa6f1",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-08.json",
-      "archive_item_id": "pnu-plato-public-notices:15280"
-    },
-    {
-      "event_id": "2026-12-12T14:36:55+09:00|added|pnu-plato-public-notices:16029|dc96ede54fff",
-      "event_type": "added",
-      "notice_id": "pnu-plato-public-notices:16029",
-      "source_id": "pnu-plato-public-notices",
-      "source_name": "부산대 PLATO 공개 공지사항",
-      "source_category": "learning_platform_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "plato",
-        "learning_platform"
-      ],
-      "seen_at": "2026-12-12T14:36:55+09:00",
-      "published_at": "2026-08-31",
-      "title": "[학습자] 수강정정 반영",
-      "url": "https://plato.pusan.ac.kr/mod/ubboard/article.php?bwid=16029&id=2624",
-      "topics": [
-        "learning_platform",
-        "course"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-plato-public-notices:16029",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-plato-public-notices"
-      ],
-      "content_hash": "dc96ede54fffe2b019a12f7a053ca7011644b5d8de830234bff5a6bd04a07f97",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-08.json",
-      "archive_item_id": "pnu-plato-public-notices:16029"
-    },
     {
       "event_id": "2026-12-12T14:36:55+09:00|added|pnu-plato-public-notices:16088|bf9c6bf0cc5c",
       "event_type": "added",
@@ -30355,6 +30214,7 @@
         "pnu-academic-linguistics-general-8764",
         "pnu-academic-math-undergrad-11218",
         "pnu-academic-phys-undergrad-12920",
+        "pnu-academic-stat-general-4227",
         "pnu-international-office-notices",
         "pnu-main-notice"
       ],
@@ -30587,6 +30447,7 @@
         "pnu-academic-linguistics-general-8764",
         "pnu-academic-math-undergrad-11218",
         "pnu-academic-phys-undergrad-12920",
+        "pnu-academic-stat-general-4227",
         "pnu-international-office-notices",
         "pnu-main-notice"
       ],
@@ -33145,7 +33006,8 @@
       "same_notice_source_ids": [
         "pnu-academic-bce-general-5012",
         "pnu-academic-history-general-6500",
-        "pnu-academic-history-grad-6510"
+        "pnu-academic-history-grad-6510",
+        "pnu-academic-stat-general-4227"
       ],
       "content_hash": "6a1da0803e0b1f4ef91e5e45a98cec38cbec929872cbb9c34ddc77bc0a7fb492",
       "previous_content_hash": null,
@@ -33552,7 +33414,8 @@
       "same_notice_source_ids": [
         "pnu-academic-bce-general-5012",
         "pnu-academic-history-general-6500",
-        "pnu-academic-history-grad-6510"
+        "pnu-academic-history-grad-6510",
+        "pnu-academic-stat-general-4227"
       ],
       "content_hash": "98609a9524a4177b69b085a3017b19cd5a5a6af5ba7867e2869ac70bafe14cfe",
       "previous_content_hash": null,
@@ -33659,7 +33522,8 @@
       "same_notice_source_ids": [
         "pnu-academic-bce-general-5012",
         "pnu-academic-history-general-6500",
-        "pnu-academic-history-grad-6510"
+        "pnu-academic-history-grad-6510",
+        "pnu-academic-stat-general-4227"
       ],
       "content_hash": "d3f1fe5012ae4d6af4d7d5f444a4e83e019f7727463dc3569a2dd2347e6c1fdc",
       "previous_content_hash": null,
@@ -33730,6 +33594,7 @@
         "pnu-academic-linguistics-general-8764",
         "pnu-academic-math-undergrad-11218",
         "pnu-academic-phys-undergrad-12920",
+        "pnu-academic-stat-general-4227",
         "pnu-international-office-notices",
         "pnu-main-notice"
       ],
@@ -33768,6 +33633,7 @@
         "pnu-academic-linguistics-general-8764",
         "pnu-academic-math-undergrad-11218",
         "pnu-academic-phys-undergrad-12920",
+        "pnu-academic-stat-general-4227",
         "pnu-international-office-notices",
         "pnu-main-notice"
       ],
@@ -33930,6 +33796,7 @@
         "pnu-academic-linguistics-general-8764",
         "pnu-academic-math-undergrad-11218",
         "pnu-academic-phys-undergrad-12920",
+        "pnu-academic-stat-general-4227",
         "pnu-international-office-notices",
         "pnu-main-notice"
       ],
@@ -34971,7 +34838,143 @@
       "previous_content_hash": "cb2fb42da8a5f6118becc66231bd170ce457aece06b6762c20aee00f5e89c535",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1512884"
+    },
+    {
+      "event_id": "2026-12-17T20:17:27+09:00|added|pnu-academic-biz-undergrad-8941:1494425|3f9a0e38ae0e",
+      "event_type": "added",
+      "notice_id": "pnu-academic-biz-undergrad-8941:1494425",
+      "source_id": "pnu-academic-biz-undergrad-8941",
+      "source_name": "부산대 경영대학 학부 공지사항",
+      "source_category": "academic_unit_undergraduate_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "college_notice",
+        "undergrad"
+      ],
+      "seen_at": "2026-12-17T20:17:27+09:00",
+      "published_at": "2026-12-17",
+      "title": "[미래시민교육원] AI로 만드는 인스타그램 콘텐츠 과정 운영 안내",
+      "url": "https://biz.pusan.ac.kr/bbs/biz/1091/1494425/artclView.do",
+      "topics": [
+        "undergraduate"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-biz-undergrad-8941:1494425",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-biz-undergrad-8941"
+      ],
+      "content_hash": "3f9a0e38ae0e67a710ca0ec3d206b14d81cfdf295cf533dcc3e8b48efa1f1445",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-biz-undergrad-8941:1494425"
+    },
+    {
+      "event_id": "2026-12-17T20:17:27+09:00|added|pnu-academic-stat-general-4227:1494427|602c750a1a14",
+      "event_type": "added",
+      "notice_id": "pnu-academic-stat-general-4227:1494427",
+      "source_id": "pnu-academic-stat-general-4227",
+      "source_name": "부산대 통계학과 학과공지사항",
+      "source_category": "academic_unit_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "general"
+      ],
+      "seen_at": "2026-12-17T20:17:27+09:00",
+      "published_at": "2026-12-17",
+      "title": "[패키지지원대학]「AI로 만드는 인스타그램 콘텐츠」과정 안내",
+      "url": "https://stat.pusan.ac.kr/bbs/stat/502/1494427/artclView.do",
+      "topics": [],
+      "same_notice_group_id": "same_notice:57706d5eae2729de",
+      "canonical_item_id": "pnu-academic-bce-general-5012:1494398",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-bce-general-5012",
+        "pnu-academic-history-general-6500",
+        "pnu-academic-history-grad-6510",
+        "pnu-academic-stat-general-4227"
+      ],
+      "content_hash": "602c750a1a14c9c7a608f10d038308c12d3312182ab4691533bfb65edb5e0e90",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-stat-general-4227:1494427"
+    },
+    {
+      "event_id": "2026-12-17T20:17:27+09:00|added|pnu-academic-stat-general-4227:1494428|c322106b749b",
+      "event_type": "added",
+      "notice_id": "pnu-academic-stat-general-4227:1494428",
+      "source_id": "pnu-academic-stat-general-4227",
+      "source_name": "부산대 통계학과 학과공지사항",
+      "source_category": "academic_unit_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "general"
+      ],
+      "seen_at": "2026-12-17T20:17:27+09:00",
+      "published_at": "2026-12-17",
+      "title": "[국립대육성] 2027학년도 2학기 정규학기 SAM 해외파견 프로그램 선발 안내",
+      "url": "https://stat.pusan.ac.kr/bbs/stat/502/1494428/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": "same_notice:9a36b6980aa3ee88",
+      "canonical_item_id": "pnu-main-notice:1512903",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-academic-linguistics-general-8764",
+        "pnu-academic-math-undergrad-11218",
+        "pnu-academic-phys-undergrad-12920",
+        "pnu-academic-stat-general-4227",
+        "pnu-international-office-notices",
+        "pnu-main-notice"
+      ],
+      "content_hash": "c322106b749b3ff07be97cf49d906023e252266ce2466a902c48bea7082aa779",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-stat-general-4227:1494428"
+    },
+    {
+      "event_id": "2026-12-17T20:17:27+09:00|added|pnu-graduate-dent-grad-3456:1494426|0ed1c51c2cbd",
+      "event_type": "added",
+      "notice_id": "pnu-graduate-dent-grad-3456:1494426",
+      "source_id": "pnu-graduate-dent-grad-3456",
+      "source_name": "부산대 치의학전문대학원 공지",
+      "source_category": "graduate_school_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "graduate_school",
+        "graduate"
+      ],
+      "seen_at": "2026-12-17T20:17:27+09:00",
+      "published_at": "2026-12-17",
+      "title": "2026년 12월 23일(수) 퇴근 통근버스 결행 안내",
+      "url": "https://dent.pusan.ac.kr/bbs/newdent/616/1494426/artclView.do",
+      "topics": [
+        "graduate"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-graduate-dent-grad-3456:1494426",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-graduate-dent-grad-3456"
+      ],
+      "content_hash": "0ed1c51c2cbdf18771ae01c3c8c85d394dd408d0eae1401874e8a70456cf9daf",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-graduate-dent-grad-3456:1494426"
     }
   ],
-  "checked_at": "2026-12-17T19:47:19+09:00"
+  "checked_at": "2026-12-17T20:17:27+09:00"
 }
