@@ -1,79 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-17T17:48:28+09:00",
+  "generated_at": "2026-12-17T18:17:21+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25420,
+  "total_event_count": 25422,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-17T17:48:28+09:00|added|pnu-main-notice:1512917|2c53007abcda",
-  "oldest_event_id": "2026-12-12T14:32:20+09:00|added|pnu-library-notices:yuhmipu192gpsvi3|93a0e698c38d",
-  "oldest_seen_at": "2026-12-12T14:32:20+09:00",
-  "latest_seen_at": "2026-12-17T17:48:28+09:00",
+  "latest_event_id": "2026-12-17T18:17:21+09:00|added|pnu-main-faculty-staff-recruitment:1512921|c8473a29d406",
+  "oldest_event_id": "2026-12-12T14:36:55+09:00|added|pnu-academic-medicine-grad-14500:1454102|8ef4ad47f3a0",
+  "oldest_seen_at": "2026-12-12T14:36:55+09:00",
+  "latest_seen_at": "2026-12-17T18:17:21+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-12T14:32:20+09:00|added|pnu-library-notices:yuhmipu192gpsvi3|93a0e698c38d",
-      "event_type": "added",
-      "notice_id": "pnu-library-notices:yuhmipu192gpsvi3",
-      "source_id": "pnu-library-notices",
-      "source_name": "부산대 도서관 공지사항",
-      "source_category": "library_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "library"
-      ],
-      "seen_at": "2026-12-12T14:32:20+09:00",
-      "published_at": "2026-09-14",
-      "title": "[양산캠퍼스] 2026학년도 2학기 의생명과학도서관 이용교육 안내",
-      "url": "https://lib.pusan.ac.kr/guide/notice/yuhmipu192gpsvi3",
-      "topics": [
-        "library"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-library-notices:yuhmipu192gpsvi3",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-library-notices"
-      ],
-      "content_hash": "93a0e698c38d1639489c63fd831118664f2b33049575c76905a0e23a3887c140",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-09.json",
-      "archive_item_id": "pnu-library-notices:yuhmipu192gpsvi3"
-    },
-    {
-      "event_id": "2026-12-12T14:32:20+09:00|added|pnu-library-notices:z3vetehbu5suy3p8|0a2e5debe348",
-      "event_type": "added",
-      "notice_id": "pnu-library-notices:z3vetehbu5suy3p8",
-      "source_id": "pnu-library-notices",
-      "source_name": "부산대 도서관 공지사항",
-      "source_category": "library_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "library"
-      ],
-      "seen_at": "2026-12-12T14:32:20+09:00",
-      "published_at": "2026-09-08",
-      "title": "IOP Publishing 저널 추천 및 활용 경험 공유 이벤트 안내(~10/31)",
-      "url": "https://lib.pusan.ac.kr/guide/notice/z3vetehbu5suy3p8",
-      "topics": [
-        "library"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-library-notices:z3vetehbu5suy3p8",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-library-notices"
-      ],
-      "content_hash": "0a2e5debe3489856d7dc2327cd2762d105eea2726728db74f6366895593af420",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-09.json",
-      "archive_item_id": "pnu-library-notices:z3vetehbu5suy3p8"
-    },
     {
       "content_access": {
         "detail_url": "https://medicine.pusan.ac.kr/bbs/medicine/1951/1454102/artclView.do",
@@ -34731,14 +34671,6 @@
       "archive_item_id": "pnu-job-recruit-general:118822"
     },
     {
-      "content_access": {
-        "detail_url": null,
-        "requires_login": false,
-        "content_mirrored": false,
-        "attachments_mirrored": false,
-        "availability": "detail_unverified",
-        "fallback_url": "https://job.pusan.ac.kr/"
-      },
       "event_id": "2026-12-17T16:57:27+09:00|added|pnu-job-recruit-internship:118818|cd6f663b0996",
       "event_type": "added",
       "notice_id": "pnu-job-recruit-internship:118818",
@@ -34755,7 +34687,7 @@
       "seen_at": "2026-12-17T16:57:27+09:00",
       "published_at": null,
       "title": "이마트에브리데이 인턴사원 모집",
-      "url": "https://job.pusan.ac.kr/ko/recruit/Intern/view/118818",
+      "url": "https://job.pusan.ac.kr/ko/community/calendar/intern/view/118818",
       "topics": [
         "recruitment",
         "career"
@@ -35010,7 +34942,74 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-notice:1512917"
+    },
+    {
+      "event_id": "2026-12-17T18:17:21+09:00|added|pnu-main-faculty-staff-recruitment:1512919|22778d4ea7f5",
+      "event_type": "added",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1512919",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-17T18:17:21+09:00",
+      "published_at": "2026-12-17",
+      "title": "부산대학교 장영실AI연구원 계약직원 공개채용 최종 합격자 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1512919",
+      "topics": [
+        "recruitment",
+        "career",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1512919",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "22778d4ea7f546217eb2992b87304f2220e408ee5512e4b15fda8e3d61210394",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1512919"
+    },
+    {
+      "event_id": "2026-12-17T18:17:21+09:00|added|pnu-main-faculty-staff-recruitment:1512921|c8473a29d406",
+      "event_type": "added",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1512921",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-17T18:17:21+09:00",
+      "published_at": "2026-12-17",
+      "title": "부산대학교 학생성공개발원 사무원(육아휴직대체) 공개채용 최종합격자 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1512921",
+      "topics": [
+        "recruitment",
+        "career"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1512921",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "c8473a29d406e360946b5c2dec363be213df34d2ffe58ff3901c5e7dd3034e74",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1512921"
     }
   ],
-  "checked_at": "2026-12-17T17:48:28+09:00"
+  "checked_at": "2026-12-17T18:17:21+09:00"
 }
