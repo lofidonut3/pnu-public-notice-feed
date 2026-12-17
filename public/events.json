@@ -1,53 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-18T03:02:22+09:00",
+  "generated_at": "2026-12-18T03:32:22+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25488,
+  "total_event_count": 25489,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-18T03:02:22+09:00|updated|pnu-international-student-notices:1494281|ee1c23bbb482",
-  "oldest_event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-biz-scholarship-8961:1475002|2d320259a7e4",
+  "latest_event_id": "2026-12-18T03:32:22+09:00|updated|pnu-main-notice:1512908|7430d48b4fc7",
+  "oldest_event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-biz-scholarship-8961:1475147|907730770ac7",
   "oldest_seen_at": "2026-12-12T22:32:24+09:00",
-  "latest_seen_at": "2026-12-18T03:02:22+09:00",
+  "latest_seen_at": "2026-12-18T03:32:22+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-biz-scholarship-8961:1475002|2d320259a7e4",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-biz-scholarship-8961:1475002",
-      "source_id": "pnu-academic-biz-scholarship-8961",
-      "source_name": "부산대 경영대학/경영학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-12T22:32:24+09:00",
-      "published_at": "2026-11-25",
-      "title": "[장학] 2027 CFA Student Scholarship 신청 안내(~1/8, 10시)",
-      "url": "https://biz.pusan.ac.kr/bbs/biz/1092/1475002/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:72ca84334e3676e7",
-      "canonical_item_id": "pnu-academic-biz-undergrad-8941:1474990",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-biz-scholarship-8961",
-        "pnu-academic-biz-undergrad-8941"
-      ],
-      "content_hash": "2d320259a7e45c175bc48adc9bd9f6bc6f9e93b2d30eac148a592a829bf67842",
-      "previous_content_hash": "15b506a705c9bf5d5216fc799430850ed8c478ff02978773ec494ca12d8c3fa9",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-biz-scholarship-8961:1475002"
-    },
     {
       "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-biz-scholarship-8961:1475147|907730770ac7",
       "event_type": "updated",
@@ -35122,7 +35088,39 @@
       "previous_content_hash": "c89300013eb3105ccddde9fba1f2f8b7af7cf6b0f272f55dbbfd39abe9bbaf79",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-international-student-notices:1494281"
+    },
+    {
+      "event_id": "2026-12-18T03:32:22+09:00|updated|pnu-main-notice:1512908|7430d48b4fc7",
+      "event_type": "updated",
+      "notice_id": "pnu-main-notice:1512908",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-18T03:32:22+09:00",
+      "published_at": "2026-12-17",
+      "title": "[현장실습지원센터] 2027 KOTRA 해외무역관 현장실습제도 모집 안내",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512908",
+      "topics": [
+        "academic",
+        "career",
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512908",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "7430d48b4fc7f6d0d78117ede3a9e7d3912814cbce95f6b9d5166a08b23e650b",
+      "previous_content_hash": "2b03178b53b5d5326f7a917ea8cdd3127a2594e0060e05085cbddbc197848b0c",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512908"
     }
   ],
-  "checked_at": "2026-12-18T03:02:22+09:00"
+  "checked_at": "2026-12-18T03:32:22+09:00"
 }
