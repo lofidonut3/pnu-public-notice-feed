@@ -1,52 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-17T12:17:24+09:00",
+  "generated_at": "2026-12-17T12:47:41+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25364,
+  "total_event_count": 25365,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-17T12:17:24+09:00|updated|pnu-main-faculty-staff-recruitment:1512879|bc15f6d0c46a",
-  "oldest_event_id": "2026-12-12T06:20:51+09:00|updated|pnu-academic-chemeng-scholarship-6440:957794|0b07f6466190",
+  "latest_event_id": "2026-12-17T12:47:41+09:00|added|pnu-main-notice:1512907|28559e93b91a",
+  "oldest_event_id": "2026-12-12T06:20:51+09:00|updated|pnu-academic-china-scholarship-3084:1467851|d341ff4c0575",
   "oldest_seen_at": "2026-12-12T06:20:51+09:00",
-  "latest_seen_at": "2026-12-17T12:17:24+09:00",
+  "latest_seen_at": "2026-12-17T12:47:41+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-12T06:20:51+09:00|updated|pnu-academic-chemeng-scholarship-6440:957794|0b07f6466190",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-chemeng-scholarship-6440:957794",
-      "source_id": "pnu-academic-chemeng-scholarship-6440",
-      "source_name": "부산대 화공생명공학과 장학회 게시판",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-12T06:20:51+09:00",
-      "published_at": "2025-04-10",
-      "title": "2024문창화공장학회 기부금모금액 및 활용실적명세서",
-      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/1312/957794/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-chemeng-scholarship-6440:957794",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-chemeng-scholarship-6440"
-      ],
-      "content_hash": "0b07f646619040311187dfe200b264cdb56c4f27b3a06c0b064c591ffddece89",
-      "previous_content_hash": "99c3ef42c291051dedf0867ab3995f330cc6ea3d6fa9e1a7a7b88cb60de6f8e5",
-      "archive_file": "./archive/2025-04.json",
-      "archive_item_id": "pnu-academic-chemeng-scholarship-6440:957794"
-    },
     {
       "event_id": "2026-12-12T06:20:51+09:00|updated|pnu-academic-china-scholarship-3084:1467851|d341ff4c0575",
       "event_type": "updated",
@@ -35050,7 +35017,38 @@
       "previous_content_hash": "43249abc124113fccefd0c9cf4038e60162c00a80a8713ad0f1903b2c31edb69",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1512879"
+    },
+    {
+      "event_id": "2026-12-17T12:47:41+09:00|added|pnu-main-notice:1512907|28559e93b91a",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512907",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-17T12:47:41+09:00",
+      "published_at": "2026-12-17",
+      "title": "[글로컬대학] 2026년 의생명 산업 선도를 위한 산학협력 기업 지원 사업 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512907",
+      "topics": [
+        "academic",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512907",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "28559e93b91a9c4cdc8b34e7de46a7f8d65a1d75639e04154755f665487ce3d3",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512907"
     }
   ],
-  "checked_at": "2026-12-17T12:17:24+09:00"
+  "checked_at": "2026-12-17T12:47:41+09:00"
 }
