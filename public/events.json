@@ -1,49 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-17T11:12:33+09:00",
+  "generated_at": "2026-12-17T11:47:21+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25297,
+  "total_event_count": 25298,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-17T11:12:33+09:00|updated|pnu-international-student-notices:1494228|2c4bf8b1d7c6",
-  "oldest_event_id": "2026-12-12T06:20:51+09:00|added|pnu-library-notices:kj7suji1hhfrqx6o|ce8d5a820a71",
+  "latest_event_id": "2026-12-17T11:47:21+09:00|added|pnu-main-notice:1512903|a975f95490df",
+  "oldest_event_id": "2026-12-12T06:20:51+09:00|added|pnu-library-notices:l77gxrxycqbwphan|77556348182c",
   "oldest_seen_at": "2026-12-12T06:20:51+09:00",
-  "latest_seen_at": "2026-12-17T11:12:33+09:00",
+  "latest_seen_at": "2026-12-17T11:47:21+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-12T06:20:51+09:00|added|pnu-library-notices:kj7suji1hhfrqx6o|ce8d5a820a71",
-      "event_type": "added",
-      "notice_id": "pnu-library-notices:kj7suji1hhfrqx6o",
-      "source_id": "pnu-library-notices",
-      "source_name": "부산대 도서관 공지사항",
-      "source_category": "library_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "library"
-      ],
-      "seen_at": "2026-12-12T06:20:51+09:00",
-      "published_at": "2026-12-10",
-      "title": "[공고] 도서관 질서 위반자 최종 처분 공시송달",
-      "url": "https://lib.pusan.ac.kr/guide/notice/kj7suji1hhfrqx6o",
-      "topics": [
-        "library"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-library-notices:kj7suji1hhfrqx6o",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-library-notices"
-      ],
-      "content_hash": "ce8d5a820a713ccfb2af5b98be2da9ff729a0c2477c5c42179139a636f953f45",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-library-notices:kj7suji1hhfrqx6o"
-    },
     {
       "event_id": "2026-12-12T06:20:51+09:00|added|pnu-library-notices:l77gxrxycqbwphan|77556348182c",
       "event_type": "added",
@@ -34734,11 +34704,12 @@
       "topics": [
         "international"
       ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-international-office-notices:1494363",
-      "is_canonical": true,
+      "same_notice_group_id": "same_notice:9a36b6980aa3ee88",
+      "canonical_item_id": "pnu-main-notice:1512903",
+      "is_canonical": false,
       "same_notice_source_ids": [
-        "pnu-international-office-notices"
+        "pnu-international-office-notices",
+        "pnu-main-notice"
       ],
       "content_hash": "ec20e1545c352c2c98381e2d7df0490fa7f5765ce0d3b06362ab33ad0212c57e",
       "previous_content_hash": null,
@@ -34941,7 +34912,39 @@
       "previous_content_hash": "7e97790ffa18b073a380aa3d490eee2cb40d82b7590251bfa3f47743299e1096",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-international-student-notices:1494228"
+    },
+    {
+      "event_id": "2026-12-17T11:47:21+09:00|added|pnu-main-notice:1512903|a975f95490df",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512903",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-17T11:47:21+09:00",
+      "published_at": "2026-12-17",
+      "title": "[국제처][정규파견] 2027학년도 2학기 정규학기 SAM 해외파견 프로그램 선발 안내",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512903",
+      "topics": [
+        "academic",
+        "international"
+      ],
+      "same_notice_group_id": "same_notice:9a36b6980aa3ee88",
+      "canonical_item_id": "pnu-main-notice:1512903",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-office-notices",
+        "pnu-main-notice"
+      ],
+      "content_hash": "a975f95490dfc618766db5dbc74194c090529b319e70feebacc56dc13761bd51",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512903"
     }
   ],
-  "checked_at": "2026-12-17T11:16:15+09:00"
+  "checked_at": "2026-12-17T11:47:21+09:00"
 }
