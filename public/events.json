@@ -1,54 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-18T13:22:23+09:00",
+  "generated_at": "2026-12-18T14:37:30+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25521,
+  "total_event_count": 25522,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-18T12:52:31+09:00|added|pnu-graduate-law-grad-10741:1494443|080a8ca032c5",
-  "oldest_event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-nanomecha-scholarship-10850:1468604|7d2ae7a737bc",
+  "latest_event_id": "2026-12-18T14:37:30+09:00|added|pnu-main-faculty-staff-recruitment:1512930|4a79a733e244",
+  "oldest_event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-nanomecha-scholarship-10850:1471721|95e092236a52",
   "oldest_seen_at": "2026-12-12T22:32:24+09:00",
-  "latest_seen_at": "2026-12-18T12:52:31+09:00",
+  "latest_seen_at": "2026-12-18T14:37:30+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-nanomecha-scholarship-10850:1468604|7d2ae7a737bc",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-nanomecha-scholarship-10850:1468604",
-      "source_id": "pnu-academic-nanomecha-scholarship-10850",
-      "source_name": "부산대 나노메카트로닉스공학과/나노소자첨단제조전공 장학정보",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-12T22:32:24+09:00",
-      "published_at": "2026-10-28",
-      "title": "2027년도 한국지도자육성장학재단 장학생 선발 안내",
-      "url": "https://nanomecha.pusan.ac.kr/bbs/nanomecha/1326/1468604/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:3390fdd9f4fc4d92",
-      "canonical_item_id": "pnu-academic-atmos-general-4950:1468550",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-energy-scholarship-5110",
-        "pnu-academic-nanomecha-scholarship-10850"
-      ],
-      "content_hash": "7d2ae7a737bc8199809dd0c92e8b591a682b63ee30fb6acb28994bb240547ad4",
-      "previous_content_hash": "6fed6ff85c677ba3008f2eceb8d9f4e8aa829ab9061827337f012b1c3d346aa6",
-      "archive_file": "./archive/2026-10.json",
-      "archive_item_id": "pnu-academic-nanomecha-scholarship-10850:1468604"
-    },
     {
       "event_id": "2026-12-12T22:32:24+09:00|updated|pnu-academic-nanomecha-scholarship-10850:1471721|95e092236a52",
       "event_type": "updated",
@@ -35069,7 +35034,42 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-graduate-law-grad-10741:1494443"
+    },
+    {
+      "event_id": "2026-12-18T14:37:30+09:00|added|pnu-main-faculty-staff-recruitment:1512930|4a79a733e244",
+      "event_type": "added",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1512930",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-18T14:37:30+09:00",
+      "published_at": "2026-12-18",
+      "title": "[접수기간 연장][동남권AI혁신연구센터] 전임연구원(박사급) 공개채용 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1512930",
+      "topics": [
+        "recruitment",
+        "career",
+        "graduate",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1512930",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "4a79a733e244e371cceae24163f67c3df48f8f3ce4d6544715d2f10ac801475c",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1512930"
     }
   ],
-  "checked_at": "2026-12-18T14:06:24+09:00"
+  "checked_at": "2026-12-18T14:37:30+09:00"
 }
