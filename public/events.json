@@ -1,52 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-19T11:27:25+09:00",
+  "generated_at": "2026-12-19T13:32:28+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25687,
+  "total_event_count": 25688,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-19T11:27:25+09:00|added|pnu-main-faculty-staff-recruitment:1512941|4d44efe591b8",
-  "oldest_event_id": "2026-12-14T10:52:25+09:00|added|pnu-job-recruit-general:118805|ab25200d45fc",
+  "latest_event_id": "2026-12-19T13:32:28+09:00|updated|pnu-international-student-notices:1494228|3d400ca38a1a",
+  "oldest_event_id": "2026-12-14T10:52:25+09:00|added|pnu-job-recruit-internship:118790|116290d876e9",
   "oldest_seen_at": "2026-12-14T10:52:25+09:00",
-  "latest_seen_at": "2026-12-19T11:27:25+09:00",
+  "latest_seen_at": "2026-12-19T13:32:28+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-14T10:52:25+09:00|added|pnu-job-recruit-general:118805|ab25200d45fc",
-      "event_type": "added",
-      "notice_id": "pnu-job-recruit-general:118805",
-      "source_id": "pnu-job-recruit-general",
-      "source_name": "부산대 취업전략과 일반채용",
-      "source_category": "recruitment_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "career",
-        "recruitment",
-        "general_recruitment"
-      ],
-      "seen_at": "2026-12-14T10:52:25+09:00",
-      "published_at": null,
-      "title": "에이치앤이루자 소프트웨어(신입, 경력) 담당 채용",
-      "url": "https://job.pusan.ac.kr/ko/recruit/board/view/118805",
-      "topics": [
-        "recruitment",
-        "career"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-job-recruit-general:118805",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-job-recruit-general"
-      ],
-      "content_hash": "ab25200d45fc19c1e10391277ed363441d8b862fbbc0e1520bb1388c00c44404",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-job-recruit-general:118805"
-    },
     {
       "event_id": "2026-12-14T10:52:25+09:00|added|pnu-job-recruit-internship:118790|116290d876e9",
       "event_type": "added",
@@ -34969,7 +34936,38 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1512941"
+    },
+    {
+      "event_id": "2026-12-19T13:32:28+09:00|updated|pnu-international-student-notices:1494228|3d400ca38a1a",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494228",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-19T13:32:28+09:00",
+      "published_at": "2026-12-15",
+      "title": "[홍보] [12/19·20] 커넥트현대 부산 신년 사주 나전칠기 체험 「2027, 나의 결」 및 가야금 무료체험 안내",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494228/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494228",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "3d400ca38a1a2572ebf5940581be53df8b47021d2db84e3243cf592a613261b5",
+      "previous_content_hash": "782fbb74f2362fffd58b217d523f9d4e6104a0335ce2ec165c3abd5b0e772e40",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494228"
     }
   ],
-  "checked_at": "2026-12-19T11:27:25+09:00"
+  "checked_at": "2026-12-19T13:32:28+09:00"
 }
