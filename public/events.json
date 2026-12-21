@@ -1,133 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-21T15:57:27+09:00",
+  "generated_at": "2026-12-21T17:27:28+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26008,
+  "total_event_count": 26011,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-21T15:57:27+09:00|updated|pnu-academic-cse-general-14227:1494490|5b8a7a437fe6",
-  "oldest_event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-nanomecha-scholarship-10850:1471721|64766ba2abac",
+  "latest_event_id": "2026-12-21T17:27:28+09:00|added|pnu-main-faculty-staff-recruitment:1512965|76ce6fd68e6e",
+  "oldest_event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-ocean-scholarship-12797:1475656|24d38f5b9172",
   "oldest_seen_at": "2026-12-15T14:22:29+09:00",
-  "latest_seen_at": "2026-12-21T15:57:27+09:00",
+  "latest_seen_at": "2026-12-21T17:27:28+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-nanomecha-scholarship-10850:1471721|64766ba2abac",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-nanomecha-scholarship-10850:1471721",
-      "source_id": "pnu-academic-nanomecha-scholarship-10850",
-      "source_name": "부산대 나노메카트로닉스공학과/나노소자첨단제조전공 장학정보",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-15T14:22:29+09:00",
-      "published_at": "2026-11-06",
-      "title": "2026년도 발전기금회계 목적사업「산학협력단 창업장학금」안내",
-      "url": "https://nanomecha.pusan.ac.kr/bbs/nanomecha/1326/1471721/artclView.do",
-      "topics": [
-        "scholarship",
-        "research",
-        "startup"
-      ],
-      "same_notice_group_id": "same_notice:0830896057e2ebb9",
-      "canonical_item_id": "pnu-academic-humanities-general-11352:1471681",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-humanities-general-11352",
-        "pnu-academic-nanomecha-scholarship-10850",
-        "pnu-academic-stat-career-4807"
-      ],
-      "content_hash": "64766ba2abac2ff1a8e423d95fff37a4d6bfba72b235924f0946fbae97f5b722",
-      "previous_content_hash": "40957df9b02258487fb8112718a677d1d41ee5e6c5ad8a46d49d9a5a8bc65136",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-nanomecha-scholarship-10850:1471721"
-    },
-    {
-      "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-nanomecha-scholarship-10850:1475377|2102a48a4226",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-nanomecha-scholarship-10850:1475377",
-      "source_id": "pnu-academic-nanomecha-scholarship-10850",
-      "source_name": "부산대 나노메카트로닉스공학과/나노소자첨단제조전공 장학정보",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-15T14:22:29+09:00",
-      "published_at": "2026-11-27",
-      "title": "2027학년도 1학기 국가근로장학금 1차 신청기간 안내",
-      "url": "https://nanomecha.pusan.ac.kr/bbs/nanomecha/1326/1475377/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-nanomecha-scholarship-10850:1475377",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-nanomecha-scholarship-10850"
-      ],
-      "content_hash": "2102a48a4226b787497fc81ac9fc74e9fd3a8ce9349b93886dbe3d4d5628fd12",
-      "previous_content_hash": "eb2496ad7e136a71a5af882ad74f91fb2c4c42d6a3a7eb017afbf31695962fd4",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-nanomecha-scholarship-10850:1475377"
-    },
-    {
-      "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-ocean-scholarship-12797:1474050|4ee796e90511",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-ocean-scholarship-12797:1474050",
-      "source_id": "pnu-academic-ocean-scholarship-12797",
-      "source_name": "부산대 해양학과 장학 공지사항",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-15T14:22:29+09:00",
-      "published_at": "2026-11-19",
-      "title": "2027년 1학기 국가장학금 1차 신청 안내",
-      "url": "https://ocean.pusan.ac.kr/bbs/ocean/1602/1474050/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:1a227dd78c606f94",
-      "canonical_item_id": "pnu-graduate-dent-grad-3456:1474272",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-aerospace-scholarship-1449",
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-cdfs-general-1556",
-        "pnu-academic-ee-general-5204",
-        "pnu-academic-fashion-general-8612",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-ocean-scholarship-12797",
-        "pnu-academic-pnuenv-general-5930",
-        "pnu-academic-semi-general-2869",
-        "pnu-graduate-dent-grad-3456"
-      ],
-      "content_hash": "4ee796e9051137280f00b305d524a269fef73085bb419ae2c3dca89730b6f58b",
-      "previous_content_hash": "d4007b9c23b9309366728443ba48ec1b00c1681845e0e47b60af3892baa9b7ea",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-ocean-scholarship-12797:1474050"
-    },
     {
       "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-ocean-scholarship-12797:1475656|24d38f5b9172",
       "event_type": "updated",
@@ -34506,7 +34392,107 @@
       "previous_content_hash": "a417950110aeffd8c00c93537b5cdb17e477e02386386f7d0b62f68a9145e873",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-academic-cse-general-14227:1494490"
+    },
+    {
+      "event_id": "2026-12-21T17:27:28+09:00|added|pnu-international-student-notices:1494589|0dffd3d9974c",
+      "event_type": "added",
+      "notice_id": "pnu-international-student-notices:1494589",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-21T17:27:28+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027학년도 1학기 비자(연장 및 변경) 단체접수 안내 / Spring 2027 Group Visa App",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494589/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494589",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "0dffd3d9974c97815e90049091f95cd4161bbc23c3586067b374e782e85bf706",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494589"
+    },
+    {
+      "event_id": "2026-12-21T17:27:28+09:00|added|pnu-main-faculty-staff-recruitment:1512964|0d45349aa1ee",
+      "event_type": "added",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1512964",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-21T17:27:28+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027학년도 상반기 부산대학교 일반대학원 융합학부 과학기술혁신전공 겸임교원 초빙 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1512964",
+      "topics": [
+        "recruitment",
+        "career",
+        "graduate",
+        "undergraduate"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1512964",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "0d45349aa1eea7ecc6dc4d86f809b1b45e51cdf540dbd5bd727c0f9371102ba7",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1512964"
+    },
+    {
+      "event_id": "2026-12-21T17:27:28+09:00|added|pnu-main-faculty-staff-recruitment:1512965|76ce6fd68e6e",
+      "event_type": "added",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1512965",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-21T17:27:28+09:00",
+      "published_at": "2026-12-21",
+      "title": "부산대학교 장영실AI연구원 계약직원 공개경쟁 서류전형 합격자 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1512965",
+      "topics": [
+        "recruitment",
+        "career",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1512965",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "76ce6fd68e6eb83e5388bc5e524abf10480e44e24f26e04397c9d8b65c6a3736",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1512965"
     }
   ],
-  "checked_at": "2026-12-21T16:57:26+09:00"
+  "checked_at": "2026-12-21T17:27:28+09:00"
 }
