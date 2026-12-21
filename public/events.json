@@ -1,87 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-21T14:57:25+09:00",
+  "generated_at": "2026-12-21T15:27:25+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25977,
+  "total_event_count": 25979,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-21T14:57:25+09:00|added|pnu-ppes-employment:557|b16e1d100f60",
-  "oldest_event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-biz-scholarship-8961:1475665|9df7150466cb",
+  "latest_event_id": "2026-12-21T15:27:25+09:00|added|pnu-main-notice:1512963|5288319c9993",
+  "oldest_event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-chemeng-scholarship-6433:1490240|333b1a2f28d0",
   "oldest_seen_at": "2026-12-15T14:22:29+09:00",
-  "latest_seen_at": "2026-12-21T14:57:25+09:00",
+  "latest_seen_at": "2026-12-21T15:27:25+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-biz-scholarship-8961:1475665|9df7150466cb",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-biz-scholarship-8961:1475665",
-      "source_id": "pnu-academic-biz-scholarship-8961",
-      "source_name": "부산대 경영대학/경영학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-15T14:22:29+09:00",
-      "published_at": "2026-11-30",
-      "title": "2026학년도 발전기금(일반기금-에스원, NH농협) 장학생 추천 안내(~12/6)",
-      "url": "https://biz.pusan.ac.kr/bbs/biz/1092/1475665/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-biz-scholarship-8961:1475665",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-biz-scholarship-8961"
-      ],
-      "content_hash": "9df7150466cbb059c3aa18ae65e24679fb7651e0ccb6afdfd3a543790a1e8087",
-      "previous_content_hash": "73dc53871f83110ffef614a959cb15d92afcc3243caecd1721c381c69e5acda7",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-biz-scholarship-8961:1475665"
-    },
-    {
-      "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-chemeng-scholarship-6433:1474986|89feb3c0823f",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-chemeng-scholarship-6433:1474986",
-      "source_id": "pnu-academic-chemeng-scholarship-6433",
-      "source_name": "부산대 화공생명공학과 취업 및 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-15T14:22:29+09:00",
-      "published_at": "2026-11-25",
-      "title": "[취업] 하이록코리아 경력직 추천채용",
-      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/778/1474986/artclView.do",
-      "topics": [
-        "scholarship",
-        "recruitment",
-        "career"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-chemeng-scholarship-6433:1474986",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-chemeng-scholarship-6433"
-      ],
-      "content_hash": "89feb3c0823f17ffaa9840b1c682fb28f77d4303799001e5107f623b8dd5e86c",
-      "previous_content_hash": "40fc381968cf9d3fa5cd3911bb8baa040fc2cce28eeb9efe85bcb04a40c4a92c",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-chemeng-scholarship-6433:1474986"
-    },
     {
       "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-chemeng-scholarship-6433:1490240|333b1a2f28d0",
       "event_type": "updated",
@@ -34495,7 +34427,68 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-ppes-employment:557"
+    },
+    {
+      "event_id": "2026-12-21T15:27:25+09:00|added|pnu-library-notices:bj28q517k276n1qy|f2048b697787",
+      "event_type": "added",
+      "notice_id": "pnu-library-notices:bj28q517k276n1qy",
+      "source_id": "pnu-library-notices",
+      "source_name": "부산대 도서관 공지사항",
+      "source_category": "library_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "library"
+      ],
+      "seen_at": "2026-12-21T15:27:25+09:00",
+      "published_at": "2026-09-28",
+      "title": "2026학년도 2학기 중간고사 기간 새벽벌도서관 개관시간 변경 공고",
+      "url": "https://lib.pusan.ac.kr/guide/notice/bj28q517k276n1qy",
+      "topics": [
+        "library"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-library-notices:bj28q517k276n1qy",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-library-notices"
+      ],
+      "content_hash": "f2048b697787ddcf43d26bd79b3f987c9dec09a1582d60a871f20ee01ab62319",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-09.json",
+      "archive_item_id": "pnu-library-notices:bj28q517k276n1qy"
+    },
+    {
+      "event_id": "2026-12-21T15:27:25+09:00|added|pnu-main-notice:1512963|5288319c9993",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512963",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-21T15:27:25+09:00",
+      "published_at": "2026-12-21",
+      "title": "[교양교육원] 제4회 효원 글쓰기 대회 개최 안내",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512963",
+      "topics": [
+        "academic",
+        "contest"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512963",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "5288319c9993168db3ae5064eec273238004cab9604f55393eb461b30b8950a7",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512963"
     }
   ],
-  "checked_at": "2026-12-21T14:57:25+09:00"
+  "checked_at": "2026-12-21T15:27:25+09:00"
 }
