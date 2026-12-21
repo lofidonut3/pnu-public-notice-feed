@@ -1,117 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-21T10:47:48+09:00",
+  "generated_at": "2026-12-21T11:27:30+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25945,
+  "total_event_count": 25948,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-21T10:47:48+09:00|added|pnu-main-notice:1512950|a9d4cd9bccfb",
-  "oldest_event_id": "2026-12-15T11:22:25+09:00|added|pnu-academic-ocean-general-12798:1494165|a30a182ea56a",
+  "latest_event_id": "2026-12-21T11:27:30+09:00|updated|pnu-main-notice:1512950|1e8f99bf643a",
+  "oldest_event_id": "2026-12-15T11:22:25+09:00|added|pnu-academic-semi-general-2869:1494177|3029dcabd64c",
   "oldest_seen_at": "2026-12-15T11:22:25+09:00",
-  "latest_seen_at": "2026-12-21T10:47:48+09:00",
+  "latest_seen_at": "2026-12-21T11:27:30+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-15T11:22:25+09:00|added|pnu-academic-ocean-general-12798:1494165|a30a182ea56a",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ocean-general-12798:1494165",
-      "source_id": "pnu-academic-ocean-general-12798",
-      "source_name": "부산대 해양학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-15T11:22:25+09:00",
-      "published_at": "2026-12-15",
-      "title": "2027학년도 부산대학교 예비 신입생 캠퍼스 투어 신청 안내",
-      "url": "https://ocean.pusan.ac.kr/bbs/ocean/2001/1494165/artclView.do",
-      "topics": [],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-ocean-general-12798:1494165",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-ocean-general-12798"
-      ],
-      "content_hash": "a30a182ea56a818cce3ad71e995ae0d35ac4d04900c66c023a03c37ab5c1d07f",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-ocean-general-12798:1494165"
-    },
-    {
-      "event_id": "2026-12-15T11:22:25+09:00|added|pnu-academic-ocean-general-12798:1494166|c8a356593218",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ocean-general-12798:1494166",
-      "source_id": "pnu-academic-ocean-general-12798",
-      "source_name": "부산대 해양학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-15T11:22:25+09:00",
-      "published_at": "2026-12-15",
-      "title": "[경상국립대학교]「2026 GNI-SNU BRIDGE 프로그램」참여학생 모집",
-      "url": "https://ocean.pusan.ac.kr/bbs/ocean/2001/1494166/artclView.do",
-      "topics": [],
-      "same_notice_group_id": "same_notice:a87067c6e69c4904",
-      "canonical_item_id": "pnu-graduate-ds-grad-7710:1494224",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-humanities-general-11352",
-        "pnu-academic-ocean-general-12798",
-        "pnu-graduate-ds-grad-7710"
-      ],
-      "content_hash": "c8a356593218b07a40bd61de5997ee3fa7e4b84c4698e7091ced54ef01543ea5",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-ocean-general-12798:1494166"
-    },
-    {
-      "event_id": "2026-12-15T11:22:25+09:00|added|pnu-academic-polsci-grad-7499:1494184|02d21feb838d",
-      "event_type": "added",
-      "notice_id": "pnu-academic-polsci-grad-7499:1494184",
-      "source_id": "pnu-academic-polsci-grad-7499",
-      "source_name": "부산대 정치외교학과 대학원 공지사항",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "grad"
-      ],
-      "seen_at": "2026-12-15T11:22:25+09:00",
-      "published_at": "2026-12-15",
-      "title": "[수정 안내] 장학생 신청 자격요건 변경 및 신청기간 연장 안내",
-      "url": "https://polsci.pusan.ac.kr/bbs/polsci/1080/1494184/artclView.do",
-      "topics": [
-        "graduate",
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-polsci-grad-7499:1494184",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-polsci-grad-7499"
-      ],
-      "content_hash": "02d21feb838d0e017044d8cf324d814208f827fe9c712f77f5dc4ef4a4cb461e",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-polsci-grad-7499:1494184"
-    },
     {
       "event_id": "2026-12-15T11:22:25+09:00|added|pnu-academic-semi-general-2869:1494177|3029dcabd64c",
       "event_type": "added",
@@ -34550,7 +34452,100 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-notice:1512950"
+    },
+    {
+      "event_id": "2026-12-21T11:27:30+09:00|added|pnu-main-notice:1512953|97dfadeddfc3",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512953",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-21T11:27:30+09:00",
+      "published_at": "2026-12-21",
+      "title": "[앵커사업단] 2026학년도 하반기 파워반도체 공유대학 교육생 모집 안내",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512953",
+      "topics": [
+        "academic"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512953",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "97dfadeddfc3c99f493646a2767d5bf0c19ed96b236476002cb20e9a185a3247",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512953"
+    },
+    {
+      "event_id": "2026-12-21T11:27:30+09:00|added|pnu-plato-public-notices:98874|14927a67d992",
+      "event_type": "added",
+      "notice_id": "pnu-plato-public-notices:98874",
+      "source_id": "pnu-plato-public-notices",
+      "source_name": "부산대 PLATO 공개 공지사항",
+      "source_category": "learning_platform_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "plato",
+        "learning_platform"
+      ],
+      "seen_at": "2026-12-21T11:27:30+09:00",
+      "published_at": "2026-12-21",
+      "title": "[교수학습지원센터] 2026학년도 온라인 학습컨텐츠 '학습 ON' 안내(AI 특강 등)",
+      "url": "https://plato.pusan.ac.kr/mod/ubboard/article.php?bwid=98874&id=2624",
+      "topics": [
+        "learning_platform",
+        "event"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-plato-public-notices:98874",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-plato-public-notices"
+      ],
+      "content_hash": "14927a67d9928beb76f9482c774994edb6b7e80a0c18fc056ee4e192165844aa",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-plato-public-notices:98874"
+    },
+    {
+      "event_id": "2026-12-21T11:27:30+09:00|updated|pnu-main-notice:1512950|1e8f99bf643a",
+      "event_type": "updated",
+      "notice_id": "pnu-main-notice:1512950",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-21T11:27:30+09:00",
+      "published_at": "2026-12-21",
+      "title": "[교수학습지원센터] 2026학년도 '학습 ON' 안내(AI 특강 등)",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512950",
+      "topics": [
+        "academic",
+        "event"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512950",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "1e8f99bf643af777ed4175444f41fa8a01d6d4773948cd848a602f10839357cf",
+      "previous_content_hash": "a9d4cd9bccfbf0628143c43220074b45e07b9a56cc835f7b5d1ce71061188e85",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512950"
     }
   ],
-  "checked_at": "2026-12-21T10:58:22+09:00"
+  "checked_at": "2026-12-21T11:27:30+09:00"
 }
