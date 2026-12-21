@@ -1,123 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-21T23:17:25+09:00",
+  "generated_at": "2026-12-22T00:17:31+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26082,
+  "total_event_count": 26085,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-21T22:47:40+09:00|updated|pnu-academic-uni-scholarship-8190:1468693|041725dd0523",
-  "oldest_event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-ed-general-2957:1494260|4ffff031b5bd",
+  "latest_event_id": "2026-12-22T00:17:31+09:00|updated|pnu-international-student-notices:1494534|cc9432722992",
+  "oldest_event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-history-grad-6510:1494259|c43ef8abb632",
   "oldest_seen_at": "2026-12-16T10:02:21+09:00",
-  "latest_seen_at": "2026-12-21T22:47:40+09:00",
+  "latest_seen_at": "2026-12-22T00:17:31+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-ed-general-2957:1494260|4ffff031b5bd",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ed-general-2957:1494260",
-      "source_id": "pnu-academic-ed-general-2957",
-      "source_name": "부산대 교육학과 전체공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-16T10:02:21+09:00",
-      "published_at": "2026-12-16",
-      "title": "교대원] 2027학년도 1학기 교육대학원 수료자의 무논문 학위취득 신청 안내(1/4 10:00 ~ 1/18 15:00)",
-      "url": "https://ed.pusan.ac.kr/bbs/ed/282/1494260/artclView.do",
-      "topics": [
-        "graduation",
-        "graduate"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-ed-general-2957:1494260",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-ed-general-2957"
-      ],
-      "content_hash": "4ffff031b5bd7e374e0775c17065d60a8213c6d9adffff874c549544d79f9178",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-ed-general-2957:1494260"
-    },
-    {
-      "event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-history-general-6500:1494256|f20a7467dd77",
-      "event_type": "added",
-      "notice_id": "pnu-academic-history-general-6500:1494256",
-      "source_id": "pnu-academic-history-general-6500",
-      "source_name": "부산대 사학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-16T10:02:21+09:00",
-      "published_at": "2026-12-16",
-      "title": "[기타] 2027 유스(Youth) 조선통신사 한일 대학생 교류사업 참가자 모집 안내",
-      "url": "https://history.pusan.ac.kr/bbs/history/174/1494256/artclView.do",
-      "topics": [],
-      "same_notice_group_id": "same_notice:de69c23df79cc2ec",
-      "canonical_item_id": "pnu-academic-china-general-2652:1494267",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-china-general-2652",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-history-grad-6510",
-        "pnu-academic-japan-undergrad-8796"
-      ],
-      "content_hash": "f20a7467dd776a3e78325889c15912a2fb2a7d20018ca8d8ec984dc2a8f9deee",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-history-general-6500:1494256"
-    },
-    {
-      "event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-history-grad-6510:1494257|115835c727a5",
-      "event_type": "added",
-      "notice_id": "pnu-academic-history-grad-6510:1494257",
-      "source_id": "pnu-academic-history-grad-6510",
-      "source_name": "부산대 사학과 대학원소식",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-16T10:02:21+09:00",
-      "published_at": "2026-12-16",
-      "title": "2027 유스(Youth) 조선통신사 한일 대학생 교류사업 참가자 모집 안내",
-      "url": "https://history.pusan.ac.kr/bbs/history/717/1494257/artclView.do",
-      "topics": [
-        "graduate"
-      ],
-      "same_notice_group_id": "same_notice:de69c23df79cc2ec",
-      "canonical_item_id": "pnu-academic-china-general-2652:1494267",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-china-general-2652",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-history-grad-6510",
-        "pnu-academic-japan-undergrad-8796"
-      ],
-      "content_hash": "115835c727a515e7f2840e854d8a1531f87374bc8a5877314d97b19657249dd6",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-history-grad-6510:1494257"
-    },
     {
       "event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-history-grad-6510:1494259|c43ef8abb632",
       "event_type": "added",
@@ -34564,7 +34460,101 @@
       "previous_content_hash": "1dc306129e08fc3e3b4b9b0b589187739a7e63affe6532467f195e977a2e0fb2",
       "archive_file": "./archive/2026-10.json",
       "archive_item_id": "pnu-academic-uni-scholarship-8190:1468693"
+    },
+    {
+      "event_id": "2026-12-22T00:17:31+09:00|added|pnu-library-notices:mmnxdksi0crjl921|6f42d1222fe8",
+      "event_type": "added",
+      "notice_id": "pnu-library-notices:mmnxdksi0crjl921",
+      "source_id": "pnu-library-notices",
+      "source_name": "부산대 도서관 공지사항",
+      "source_category": "library_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "library"
+      ],
+      "seen_at": "2026-12-22T00:17:31+09:00",
+      "published_at": "2026-09-29",
+      "title": "[KSDC] ICPSR 해외 양적자료 활용법 교육",
+      "url": "https://lib.pusan.ac.kr/guide/notice/mmnxdksi0crjl921",
+      "topics": [
+        "library",
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-library-notices:mmnxdksi0crjl921",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-library-notices"
+      ],
+      "content_hash": "6f42d1222fe895ac8acb703eef408002419d9ce64ca8fe550296f503b914bf01",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-09.json",
+      "archive_item_id": "pnu-library-notices:mmnxdksi0crjl921"
+    },
+    {
+      "event_id": "2026-12-22T00:17:31+09:00|updated|pnu-international-student-notices:1494524|823217038038",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494524",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-22T00:17:31+09:00",
+      "published_at": "2026-12-21",
+      "title": "[대외활동] 2026 법무법인(유한)대륜 서포터즈 모집",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494524/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494524",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "82321703803865c58698d0aa14f66d1dee66a527da89bca8fedf6877ce38f948",
+      "previous_content_hash": "864d2191733053ab54ac7ee36ff0d818f448d00f9e2883ddb973c71267e4a9ba",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494524"
+    },
+    {
+      "event_id": "2026-12-22T00:17:31+09:00|updated|pnu-international-student-notices:1494534|cc9432722992",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494534",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-22T00:17:31+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027학년도 1학기 기숙사 신청 안내 / Notice of Application for Dormitory,",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494534/artclView.do",
+      "topics": [
+        "international",
+        "dormitory"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494534",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "cc9432722992c890b807f177a3ca4d02c8de1e45517bcd5f1eb4b2364c81ccf3",
+      "previous_content_hash": "819e8490c6b18453fdeea3a00fdf7764b74510e8a97096404ad90a424e7f92da",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494534"
     }
   ],
-  "checked_at": "2026-12-21T23:47:37+09:00"
+  "checked_at": "2026-12-22T00:17:31+09:00"
 }
