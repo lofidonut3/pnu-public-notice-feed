@@ -1,62 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-21T13:27:27+09:00",
+  "generated_at": "2026-12-21T13:57:36+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25972,
+  "total_event_count": 25973,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-21T13:27:27+09:00|added|pnu-onestop-notices:2253|a3b8afaae893",
-  "oldest_event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-aerospace-scholarship-1449:1474368|36a0825c5570",
+  "latest_event_id": "2026-12-21T13:57:36+09:00|added|pnu-main-notice:1512958|52e51d33b2bd",
+  "oldest_event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-aerospace-scholarship-1449:1475300|db765280c015",
   "oldest_seen_at": "2026-12-15T14:22:29+09:00",
-  "latest_seen_at": "2026-12-21T13:27:27+09:00",
+  "latest_seen_at": "2026-12-21T13:57:36+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-aerospace-scholarship-1449:1474368|36a0825c5570",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-aerospace-scholarship-1449:1474368",
-      "source_id": "pnu-academic-aerospace-scholarship-1449",
-      "source_name": "부산대 항공우주공학과 장학금 안내",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-15T14:22:29+09:00",
-      "published_at": "2026-11-19",
-      "title": "2027년 1학기 국가장학금 1차 신청 안내",
-      "url": "https://aerospace.pusan.ac.kr/bbs/aerospace/237/1474368/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:1a227dd78c606f94",
-      "canonical_item_id": "pnu-graduate-dent-grad-3456:1474272",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-aerospace-scholarship-1449",
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-cdfs-general-1556",
-        "pnu-academic-ee-general-5204",
-        "pnu-academic-fashion-general-8612",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-ocean-scholarship-12797",
-        "pnu-academic-pnuenv-general-5930",
-        "pnu-academic-semi-general-2869",
-        "pnu-graduate-dent-grad-3456"
-      ],
-      "content_hash": "36a0825c55705c49b0cf2e5822ea54f5b570cab06859bfe3d5837c5c52362346",
-      "previous_content_hash": "d98a9beebb372bc81a137d0967a7f394ec1544d6ac08516716179d7f97dedc7f",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-aerospace-scholarship-1449:1474368"
-    },
     {
       "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-aerospace-scholarship-1449:1475300|db765280c015",
       "event_type": "updated",
@@ -34522,7 +34479,38 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-onestop-notices:2253"
+    },
+    {
+      "event_id": "2026-12-21T13:57:36+09:00|added|pnu-main-notice:1512958|52e51d33b2bd",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512958",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-21T13:57:36+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027학년도 1학기(제1차) 부산대학교 강사 신규채용 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512958",
+      "topics": [
+        "academic",
+        "recruitment"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512958",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "52e51d33b2bd3241e712db1e191c803543f5160faf36851d1e0b81cbff38b6a8",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512958"
     }
   ],
-  "checked_at": "2026-12-21T13:27:27+09:00"
+  "checked_at": "2026-12-21T13:57:36+09:00"
 }
