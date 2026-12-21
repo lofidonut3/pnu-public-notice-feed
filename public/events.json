@@ -1,55 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-22T02:17:48+09:00",
+  "generated_at": "2026-12-22T02:47:27+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26085,
+  "total_event_count": 26086,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-22T00:17:31+09:00|updated|pnu-international-student-notices:1494534|cc9432722992",
-  "oldest_event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-history-grad-6510:1494259|c43ef8abb632",
+  "latest_event_id": "2026-12-22T02:47:27+09:00|added|pnu-library-notices:di8vqynxb99klgef|d06595a52d11",
+  "oldest_event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-history-grad-6510:1494261|279d54517a8e",
   "oldest_seen_at": "2026-12-16T10:02:21+09:00",
-  "latest_seen_at": "2026-12-22T00:17:31+09:00",
+  "latest_seen_at": "2026-12-22T02:47:27+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-history-grad-6510:1494259|c43ef8abb632",
-      "event_type": "added",
-      "notice_id": "pnu-academic-history-grad-6510:1494259",
-      "source_id": "pnu-academic-history-grad-6510",
-      "source_name": "부산대 사학과 대학원소식",
-      "source_category": "academic_unit_graduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "graduate"
-      ],
-      "seen_at": "2026-12-16T10:02:21+09:00",
-      "published_at": "2026-12-16",
-      "title": "[경남 앵커] 경남앵커사업단 자체직원(전임연구원, 사무원) 채용 안내",
-      "url": "https://history.pusan.ac.kr/bbs/history/717/1494259/artclView.do",
-      "topics": [
-        "graduate",
-        "recruitment",
-        "research"
-      ],
-      "same_notice_group_id": "same_notice:fd356c02389194c7",
-      "canonical_item_id": "pnu-academic-history-grad-6510:1494259",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-history-grad-6510",
-        "pnu-academic-linguistics-career-8765"
-      ],
-      "content_hash": "c43ef8abb6326e19f282bb8a1260ffc9038a7d648fedc4c62b7775de1fbdc633",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-history-grad-6510:1494259"
-    },
     {
       "event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-history-grad-6510:1494261|279d54517a8e",
       "event_type": "added",
@@ -34554,7 +34518,37 @@
       "previous_content_hash": "819e8490c6b18453fdeea3a00fdf7764b74510e8a97096404ad90a424e7f92da",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-international-student-notices:1494534"
+    },
+    {
+      "event_id": "2026-12-22T02:47:27+09:00|added|pnu-library-notices:di8vqynxb99klgef|d06595a52d11",
+      "event_type": "added",
+      "notice_id": "pnu-library-notices:di8vqynxb99klgef",
+      "source_id": "pnu-library-notices",
+      "source_name": "부산대 도서관 공지사항",
+      "source_category": "library_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "library"
+      ],
+      "seen_at": "2026-12-22T02:47:27+09:00",
+      "published_at": "2026-09-29",
+      "title": "[교보문고] 2026년 교보문고 스콜라 온라인 이용자 교육 안내",
+      "url": "https://lib.pusan.ac.kr/guide/notice/di8vqynxb99klgef",
+      "topics": [
+        "library"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-library-notices:di8vqynxb99klgef",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-library-notices"
+      ],
+      "content_hash": "d06595a52d11e85f916beb92affe2247fb931cf55e7daa14dbb0d2b3ae9dcb7e",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-09.json",
+      "archive_item_id": "pnu-library-notices:di8vqynxb99klgef"
     }
   ],
-  "checked_at": "2026-12-22T02:17:48+09:00"
+  "checked_at": "2026-12-22T02:47:27+09:00"
 }
