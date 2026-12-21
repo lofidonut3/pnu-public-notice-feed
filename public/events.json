@@ -1,53 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-21T19:47:40+09:00",
+  "generated_at": "2026-12-21T22:17:23+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26028,
+  "total_event_count": 26029,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-21T19:47:40+09:00|added|pnu-main-faculty-staff-recruitment:1512968|23490e4ed8a2",
-  "oldest_event_id": "2026-12-15T14:36:34+09:00|added|pnu-job-recruit-general:118810|48a7336d3ed0",
+  "latest_event_id": "2026-12-21T22:17:23+09:00|added|pnu-library-notices:jvkewi1848h1hagf|2cb0d0d3dd79",
+  "oldest_event_id": "2026-12-15T14:36:34+09:00|added|pnu-job-recruit-internship:118811|c110b5255b5b",
   "oldest_seen_at": "2026-12-15T14:36:34+09:00",
-  "latest_seen_at": "2026-12-21T19:47:40+09:00",
+  "latest_seen_at": "2026-12-21T22:17:23+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-15T14:36:34+09:00|added|pnu-job-recruit-general:118810|48a7336d3ed0",
-      "event_type": "added",
-      "notice_id": "pnu-job-recruit-general:118810",
-      "source_id": "pnu-job-recruit-general",
-      "source_name": "부산대 취업전략과 일반채용",
-      "source_category": "recruitment_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "career",
-        "recruitment",
-        "general_recruitment"
-      ],
-      "seen_at": "2026-12-15T14:36:34+09:00",
-      "published_at": null,
-      "title": "(재)한국해사협력센터 2026년 제3차 직원(연구직) 채용 공고",
-      "url": "https://job.pusan.ac.kr/ko/recruit/board/view/118810",
-      "topics": [
-        "recruitment",
-        "career",
-        "research"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-job-recruit-general:118810",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-job-recruit-general"
-      ],
-      "content_hash": "48a7336d3ed0b7776d979c0da8c922aac864262fc82dccc04c2ace3004b9cb23",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-job-recruit-general:118810"
-    },
     {
       "event_id": "2026-12-15T14:36:34+09:00|added|pnu-job-recruit-internship:118811|c110b5255b5b",
       "event_type": "added",
@@ -34491,7 +34457,38 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1512968"
+    },
+    {
+      "event_id": "2026-12-21T22:17:23+09:00|added|pnu-library-notices:jvkewi1848h1hagf|2cb0d0d3dd79",
+      "event_type": "added",
+      "notice_id": "pnu-library-notices:jvkewi1848h1hagf",
+      "source_id": "pnu-library-notices",
+      "source_name": "부산대 도서관 공지사항",
+      "source_category": "library_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "library"
+      ],
+      "seen_at": "2026-12-21T22:17:23+09:00",
+      "published_at": "2026-09-29",
+      "title": "26년 10월 학술 DB 이용교육 일정 안내",
+      "url": "https://lib.pusan.ac.kr/guide/notice/jvkewi1848h1hagf",
+      "topics": [
+        "library",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-library-notices:jvkewi1848h1hagf",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-library-notices"
+      ],
+      "content_hash": "2cb0d0d3dd797d10ad3007c41f8e4d98eb9af9913c075f859c2df331d03b22e2",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-09.json",
+      "archive_item_id": "pnu-library-notices:jvkewi1848h1hagf"
     }
   ],
-  "checked_at": "2026-12-21T21:47:34+09:00"
+  "checked_at": "2026-12-21T22:17:23+09:00"
 }
