@@ -1,53 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-22T05:22:24+09:00",
+  "generated_at": "2026-12-22T06:22:26+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26093,
+  "total_event_count": 26094,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-22T05:22:24+09:00|updated|pnu-academic-cse-general-14227:1494576|371bdcc6bd43",
-  "oldest_event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-nursing-career-10429:1494258|b98bd758c8cb",
+  "latest_event_id": "2026-12-22T06:22:26+09:00|updated|pnu-international-student-notices:1494589|2f927e6f5b0f",
+  "oldest_event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-ocean-general-12787:1494253|0d64ca3b095f",
   "oldest_seen_at": "2026-12-16T10:02:21+09:00",
-  "latest_seen_at": "2026-12-22T05:22:24+09:00",
+  "latest_seen_at": "2026-12-22T06:22:26+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-nursing-career-10429:1494258|b98bd758c8cb",
-      "event_type": "added",
-      "notice_id": "pnu-academic-nursing-career-10429:1494258",
-      "source_id": "pnu-academic-nursing-career-10429",
-      "source_name": "부산대 간호대학/간호학과 채용공고",
-      "source_category": "academic_unit_career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "career"
-      ],
-      "seen_at": "2026-12-16T10:02:21+09:00",
-      "published_at": "2026-12-16",
-      "title": "2027학년도 상반기 부산대학교 간호대학 겸임교원 초빙 공고",
-      "url": "https://nursing.pusan.ac.kr/bbs/nursing/1344/1494258/artclView.do",
-      "topics": [
-        "career"
-      ],
-      "same_notice_group_id": "same_notice:5a353f02c1d2ae49",
-      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1512851",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-nursing-career-10429",
-        "pnu-main-faculty-staff-recruitment"
-      ],
-      "content_hash": "b98bd758c8cbadbc2369ca3f6f7a8c3c34c68e71054a7c656fcea5322abb5abd",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-nursing-career-10429:1494258"
-    },
     {
       "event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-ocean-general-12787:1494253|0d64ca3b095f",
       "event_type": "added",
@@ -34541,7 +34507,38 @@
       "previous_content_hash": "1631d083b9a7189afce4e61213ca3984b49e193bf615c0bc584596463701e840",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-academic-cse-general-14227:1494576"
+    },
+    {
+      "event_id": "2026-12-22T06:22:26+09:00|updated|pnu-international-student-notices:1494589|2f927e6f5b0f",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494589",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-22T06:22:26+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027학년도 1학기 비자(연장 및 변경) 단체접수 안내 / Spring 2027 Group Visa App",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494589/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494589",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "2f927e6f5b0f041887042774649371b88e724d3c987ebf8f32736ccd2f06402a",
+      "previous_content_hash": "0dffd3d9974c97815e90049091f95cd4161bbc23c3586067b374e782e85bf706",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494589"
     }
   ],
-  "checked_at": "2026-12-22T05:52:27+09:00"
+  "checked_at": "2026-12-22T06:22:26+09:00"
 }
