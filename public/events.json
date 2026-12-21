@@ -1,89 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-21T19:17:46+09:00",
+  "generated_at": "2026-12-21T19:47:40+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26026,
+  "total_event_count": 26028,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-21T19:17:46+09:00|added|pnu-main-notice:1512967|1be7c655554f",
-  "oldest_event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-uni-scholarship-8190:1463686|92927336541d",
-  "oldest_seen_at": "2026-12-15T14:22:29+09:00",
-  "latest_seen_at": "2026-12-21T19:17:46+09:00",
+  "latest_event_id": "2026-12-21T19:47:40+09:00|added|pnu-main-faculty-staff-recruitment:1512968|23490e4ed8a2",
+  "oldest_event_id": "2026-12-15T14:36:34+09:00|added|pnu-job-recruit-general:118810|48a7336d3ed0",
+  "oldest_seen_at": "2026-12-15T14:36:34+09:00",
+  "latest_seen_at": "2026-12-21T19:47:40+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-uni-scholarship-8190:1463686|92927336541d",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-uni-scholarship-8190:1463686",
-      "source_id": "pnu-academic-uni-scholarship-8190",
-      "source_name": "부산대 학부대학 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-15T14:22:29+09:00",
-      "published_at": "2026-09-21",
-      "title": "[BK21 대학원혁신] 2026학년도 이공 우수인재 성장경로 지원 시범사업 장학생 공모 안",
-      "url": "https://uni.pusan.ac.kr/bbs/uni/927/1463686/artclView.do",
-      "topics": [
-        "scholarship",
-        "contest",
-        "graduate"
-      ],
-      "same_notice_group_id": "same_notice:4614cbe9ed7884d6",
-      "canonical_item_id": "pnu-academic-aerospace-general-1455:1463630",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-aerospace-general-1455",
-        "pnu-academic-archi-undergrad-6175",
-        "pnu-academic-uni-scholarship-8190"
-      ],
-      "content_hash": "92927336541df6b9b234e4d21fb11a09a983583ac954557fcacd1cb989d5033a",
-      "previous_content_hash": "7f99ac2fe0d21f14dd00ce6f6dae2dd6cacec1cae6e856b292194ce36ba825dc",
-      "archive_file": "./archive/2026-09.json",
-      "archive_item_id": "pnu-academic-uni-scholarship-8190:1463686"
-    },
-    {
-      "event_id": "2026-12-15T14:22:29+09:00|updated|pnu-academic-uni-scholarship-8190:1468693|1275ca02dab3",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-uni-scholarship-8190:1468693",
-      "source_id": "pnu-academic-uni-scholarship-8190",
-      "source_name": "부산대 학부대학 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-15T14:22:29+09:00",
-      "published_at": "2026-10-29",
-      "title": "2027년도 한국지도자육성장학재단 장학생 추천 관련",
-      "url": "https://uni.pusan.ac.kr/bbs/uni/927/1468693/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-uni-scholarship-8190:1468693",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-uni-scholarship-8190"
-      ],
-      "content_hash": "1275ca02dab3575ef6b149eaefb088082388d81d741c204f811240ff4efb0e33",
-      "previous_content_hash": "c4ee55d85f94f9681fc8e53fb4f9d513768a3cf101d8ca29713eec844596e200",
-      "archive_file": "./archive/2026-10.json",
-      "archive_item_id": "pnu-academic-uni-scholarship-8190:1468693"
-    },
     {
       "event_id": "2026-12-15T14:36:34+09:00|added|pnu-job-recruit-general:118810|48a7336d3ed0",
       "event_type": "added",
@@ -34496,7 +34426,72 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-notice:1512967"
+    },
+    {
+      "event_id": "2026-12-21T19:47:40+09:00|added|pnu-library-notices:r373mf4pcpgx1yiy|800df8258f1e",
+      "event_type": "added",
+      "notice_id": "pnu-library-notices:r373mf4pcpgx1yiy",
+      "source_id": "pnu-library-notices",
+      "source_name": "부산대 도서관 공지사항",
+      "source_category": "library_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "library"
+      ],
+      "seen_at": "2026-12-21T19:47:40+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027년 제16회 변호사시험 대비 법학도서관 연장 개관 공지",
+      "url": "https://lib.pusan.ac.kr/guide/notice/r373mf4pcpgx1yiy",
+      "topics": [
+        "library",
+        "course"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-library-notices:r373mf4pcpgx1yiy",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-library-notices"
+      ],
+      "content_hash": "800df8258f1e38cc6c0b88e237af1d0d6a26b0fa53fc8c5a346a52d63a750ada",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-library-notices:r373mf4pcpgx1yiy"
+    },
+    {
+      "event_id": "2026-12-21T19:47:40+09:00|added|pnu-main-faculty-staff-recruitment:1512968|23490e4ed8a2",
+      "event_type": "added",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1512968",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-21T19:47:40+09:00",
+      "published_at": "2026-12-21",
+      "title": "[AI융합교육원] AI거점대학 전담 전임연구원 채용 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1512968",
+      "topics": [
+        "recruitment",
+        "career",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1512968",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "23490e4ed8a29495d1a29b572cec88a526e0ace7afb7381bd3be04d1ae3e45ce",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1512968"
     }
   ],
-  "checked_at": "2026-12-21T19:17:46+09:00"
+  "checked_at": "2026-12-21T19:47:40+09:00"
 }
