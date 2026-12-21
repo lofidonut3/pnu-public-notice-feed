@@ -1,117 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-21T11:57:25+09:00",
+  "generated_at": "2026-12-21T12:27:30+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 25950,
+  "total_event_count": 25953,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-21T11:57:25+09:00|added|pnu-international-student-notices:1494534|819e8490c6b1",
-  "oldest_event_id": "2026-12-15T11:22:25+09:00|added|pnu-graduate-gsis-grad-11587:1494185|0407d9d2f7a3",
+  "latest_event_id": "2026-12-21T12:27:30+09:00|added|pnu-onestop-notices:2252|1b77d18a8cd3",
+  "oldest_event_id": "2026-12-15T11:22:25+09:00|added|pnu-graduate-law-grad-10741:1494168|d8a9dc542e6e",
   "oldest_seen_at": "2026-12-15T11:22:25+09:00",
-  "latest_seen_at": "2026-12-21T11:57:25+09:00",
+  "latest_seen_at": "2026-12-21T12:27:30+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-15T11:22:25+09:00|added|pnu-graduate-gsis-grad-11587:1494185|0407d9d2f7a3",
-      "event_type": "added",
-      "notice_id": "pnu-graduate-gsis-grad-11587:1494185",
-      "source_id": "pnu-graduate-gsis-grad-11587",
-      "source_name": "부산대 국제전문대학원 공지사항",
-      "source_category": "graduate_school_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "graduate_school",
-        "graduate"
-      ],
-      "seen_at": "2026-12-15T11:22:25+09:00",
-      "published_at": "2026-12-15",
-      "title": "[2027-1] 휴·복학 신청 Leave of Absence or Return to School",
-      "url": "https://gsis.pusan.ac.kr/bbs/gsis/232/1494185/artclView.do",
-      "topics": [
-        "graduate",
-        "academic_records"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-graduate-gsis-grad-11587:1494185",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-graduate-gsis-grad-11587"
-      ],
-      "content_hash": "0407d9d2f7a3cd25f8ca5684844f92872cf48e8f51e42e9ee4a16a8e18705ba8",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-graduate-gsis-grad-11587:1494185"
-    },
-    {
-      "event_id": "2026-12-15T11:22:25+09:00|added|pnu-graduate-kmed-grad-11930:1494169|d39106de192c",
-      "event_type": "added",
-      "notice_id": "pnu-graduate-kmed-grad-11930:1494169",
-      "source_id": "pnu-graduate-kmed-grad-11930",
-      "source_name": "부산대 한의학전문대학원 공지사항",
-      "source_category": "graduate_school_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "graduate_school",
-        "graduate"
-      ],
-      "seen_at": "2026-12-15T11:22:25+09:00",
-      "published_at": "2026-12-15",
-      "title": "2027학년도 상반기 부산대학교 한의학전문대학원 겸임교원 채용 공고",
-      "url": "https://kmed.pusan.ac.kr/bbs/kmed/1514/1494169/artclView.do",
-      "topics": [
-        "graduate",
-        "recruitment"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-graduate-kmed-grad-11930:1494169",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-graduate-kmed-grad-11930"
-      ],
-      "content_hash": "d39106de192c7715c9657a806bf443db887a97df218181930cbfb59e326813b1",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-graduate-kmed-grad-11930:1494169"
-    },
-    {
-      "event_id": "2026-12-15T11:22:25+09:00|added|pnu-graduate-law-career-10745:1494182|8e407335ca40",
-      "event_type": "added",
-      "notice_id": "pnu-graduate-law-career-10745:1494182",
-      "source_id": "pnu-graduate-law-career-10745",
-      "source_name": "부산대 법학전문대학원 취업공고",
-      "source_category": "graduate_school_career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "graduate_school",
-        "career"
-      ],
-      "seen_at": "2026-12-15T11:22:25+09:00",
-      "published_at": "2026-12-15",
-      "title": "[취업-1472] 2026년도 제3차 한국법제연구원 정규직(부연구위원) 제한경쟁 채용 공고",
-      "url": "https://law.pusan.ac.kr/bbs/law/1305/1494182/artclView.do",
-      "topics": [
-        "graduate",
-        "career",
-        "recruitment",
-        "research"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-graduate-law-career-10745:1494182",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-graduate-law-career-10745"
-      ],
-      "content_hash": "8e407335ca40995f4039e32a07cc06cecfe8f621462e3e2bd9cd5f78bea48cfd",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-graduate-law-career-10745:1494182"
-    },
     {
       "event_id": "2026-12-15T11:22:25+09:00|added|pnu-graduate-law-grad-10741:1494168|d8a9dc542e6e",
       "event_type": "added",
@@ -34537,7 +34439,100 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-international-student-notices:1494534"
+    },
+    {
+      "event_id": "2026-12-21T12:27:30+09:00|added|pnu-main-notice:1512954|11921bde9705",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512954",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-21T12:27:30+09:00",
+      "published_at": "2026-12-21",
+      "title": "[교수학습지원센터] 1:1 학습컨설팅은 방학중에도 계속됩니다! ('27.1.15까지 신청)",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512954",
+      "topics": [
+        "academic"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512954",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "11921bde9705fdfd07bd3198b37db91e55e6aa5617265eb7afe332acd00e493b",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512954"
+    },
+    {
+      "event_id": "2026-12-21T12:27:30+09:00|added|pnu-main-notice:1512955|c6afaa1abfe6",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512955",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-21T12:27:30+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027학년도 1학기 학.석(박)사 (통합)연계과정 학생 및 전환 희망학생 모집 안내",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512955",
+      "topics": [
+        "academic"
+      ],
+      "same_notice_group_id": "same_notice:c8817e000a252a50",
+      "canonical_item_id": "pnu-main-notice:1512955",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice",
+        "pnu-onestop-notices"
+      ],
+      "content_hash": "c6afaa1abfe695d1451ca816726786c94e1c09824ae744198449e04bef576bd3",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512955"
+    },
+    {
+      "event_id": "2026-12-21T12:27:30+09:00|added|pnu-onestop-notices:2252|1b77d18a8cd3",
+      "event_type": "added",
+      "notice_id": "pnu-onestop-notices:2252",
+      "source_id": "pnu-onestop-notices",
+      "source_name": "부산대 학지시 공지",
+      "source_category": "academic_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "onestop",
+        "academic"
+      ],
+      "seen_at": "2026-12-21T12:27:30+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027학년도 1학기 학.석(박)사 (통합)연계과정 학생 및 전환 희망학생 모집 안내",
+      "url": "https://onestop.pusan.ac.kr/page?menuCD=000000000000386&mode=DETAIL&seq=2252",
+      "topics": [
+        "academic"
+      ],
+      "same_notice_group_id": "same_notice:c8817e000a252a50",
+      "canonical_item_id": "pnu-main-notice:1512955",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-main-notice",
+        "pnu-onestop-notices"
+      ],
+      "content_hash": "1b77d18a8cd3c3f7706f1d4859ff8394bea5016390a94b5209dfc09bd45e7d86",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-onestop-notices:2252"
     }
   ],
-  "checked_at": "2026-12-21T11:57:25+09:00"
+  "checked_at": "2026-12-21T12:27:30+09:00"
 }
