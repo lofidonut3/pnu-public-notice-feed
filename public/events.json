@@ -1,53 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-22T17:27:29+09:00",
+  "generated_at": "2026-12-22T17:57:48+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26220,
+  "total_event_count": 26221,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-22T17:27:29+09:00|added|pnu-main-notice:1512992|fd3eeb733703",
-  "oldest_event_id": "2026-12-16T21:07:26+09:00|added|pnu-main-faculty-staff-recruitment:1512886|7d5b49381390",
-  "oldest_seen_at": "2026-12-16T21:07:26+09:00",
-  "latest_seen_at": "2026-12-22T17:27:29+09:00",
+  "latest_event_id": "2026-12-22T17:57:48+09:00|added|pnu-main-notice:1512994|a1d6a801a5ff",
+  "oldest_event_id": "2026-12-16T22:22:23+09:00|updated|pnu-international-student-notices:1494228|7e97790ffa18",
+  "oldest_seen_at": "2026-12-16T22:22:23+09:00",
+  "latest_seen_at": "2026-12-22T17:57:48+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-16T21:07:26+09:00|added|pnu-main-faculty-staff-recruitment:1512886|7d5b49381390",
-      "event_type": "added",
-      "notice_id": "pnu-main-faculty-staff-recruitment:1512886",
-      "source_id": "pnu-main-faculty-staff-recruitment",
-      "source_name": "부산대 교수초빙/직원채용",
-      "source_category": "recruitment_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "recruitment",
-        "faculty",
-        "staff"
-      ],
-      "seen_at": "2026-12-16T21:07:26+09:00",
-      "published_at": "2026-12-16",
-      "title": "부산대학교 교무처 교수학습지원센터 전임연구원 채용 공고",
-      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1512886",
-      "topics": [
-        "recruitment",
-        "career",
-        "research"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1512886",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-main-faculty-staff-recruitment"
-      ],
-      "content_hash": "7d5b493813909d5e2bf0a03aea74984f903344f64c6f329a49ee32a1add46066",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-main-faculty-staff-recruitment:1512886"
-    },
     {
       "event_id": "2026-12-16T22:22:23+09:00|updated|pnu-international-student-notices:1494228|7e97790ffa18",
       "event_type": "updated",
@@ -34609,7 +34575,38 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-notice:1512992"
+    },
+    {
+      "event_id": "2026-12-22T17:57:48+09:00|added|pnu-main-notice:1512994|a1d6a801a5ff",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512994",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-22T17:57:48+09:00",
+      "published_at": "2026-12-22",
+      "title": "[입학과] 2027학년도 정시모집 입시 관련 아르바이트생 모집 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512994",
+      "topics": [
+        "academic",
+        "admissions"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512994",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "a1d6a801a5ffecbe3d8a3a97c3894e2e174f693dd815f94c1420cbc4d5b3ae90",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512994"
     }
   ],
-  "checked_at": "2026-12-22T17:27:29+09:00"
+  "checked_at": "2026-12-22T17:57:48+09:00"
 }
