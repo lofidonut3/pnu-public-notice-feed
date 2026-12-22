@@ -1,54 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-22T08:22:27+09:00",
+  "generated_at": "2026-12-22T10:19:28+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26094,
+  "total_event_count": 26095,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-22T06:22:26+09:00|updated|pnu-international-student-notices:1494589|2f927e6f5b0f",
-  "oldest_event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-ocean-general-12787:1494253|0d64ca3b095f",
+  "latest_event_id": "2026-12-22T10:19:28+09:00|added|pnu-main-notice:1512969|dcc3769b417a",
+  "oldest_event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-ocean-general-12798:1494255|91d7a346175e",
   "oldest_seen_at": "2026-12-16T10:02:21+09:00",
-  "latest_seen_at": "2026-12-22T06:22:26+09:00",
+  "latest_seen_at": "2026-12-22T10:19:28+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-ocean-general-12787:1494253|0d64ca3b095f",
-      "event_type": "added",
-      "notice_id": "pnu-academic-ocean-general-12787:1494253",
-      "source_id": "pnu-academic-ocean-general-12787",
-      "source_name": "부산대 해양학과 학사 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-16T10:02:21+09:00",
-      "published_at": "2026-12-16",
-      "title": "2027학년도 1학기 휴ㆍ복학 신청 기간 안내",
-      "url": "https://ocean.pusan.ac.kr/bbs/ocean/1596/1494253/artclView.do",
-      "topics": [
-        "academic_records"
-      ],
-      "same_notice_group_id": "same_notice:85aca5fd4cd4f0cd",
-      "canonical_item_id": "pnu-academic-fashion-general-8612:1494323",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-fashion-general-8612",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-ocean-general-12787"
-      ],
-      "content_hash": "0d64ca3b095ffa2384e2a1f3e02ede49985be925badd1a1a650bda0872ccb24c",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-ocean-general-12787:1494253"
-    },
     {
       "event_id": "2026-12-16T10:02:21+09:00|added|pnu-academic-ocean-general-12798:1494255|91d7a346175e",
       "event_type": "added",
@@ -34538,7 +34503,38 @@
       "previous_content_hash": "0dffd3d9974c97815e90049091f95cd4161bbc23c3586067b374e782e85bf706",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-international-student-notices:1494589"
+    },
+    {
+      "event_id": "2026-12-22T10:19:28+09:00|added|pnu-main-notice:1512969|dcc3769b417a",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512969",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-22T10:19:28+09:00",
+      "published_at": "2026-12-22",
+      "title": "[효원상담원] 27년도를 준비하며, 주제별 집단상담 안내드립니다.",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512969",
+      "topics": [
+        "academic",
+        "student_support"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1512969",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "dcc3769b417ae89a6086688766ab115d65ec75029028c6c8e158be54fc9a71e9",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512969"
     }
   ],
-  "checked_at": "2026-12-22T09:52:28+09:00"
+  "checked_at": "2026-12-22T10:19:28+09:00"
 }
