@@ -1,84 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-22T16:17:49+09:00",
+  "generated_at": "2026-12-22T17:27:29+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26218,
+  "total_event_count": 26220,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-22T16:17:49+09:00|added|pnu-main-faculty-staff-recruitment:1512991|2a81ff1c1ce6",
-  "oldest_event_id": "2026-12-16T20:37:28+09:00|added|pnu-academic-humanities-general-11352:1494341|c5336bdc8ac9",
-  "oldest_seen_at": "2026-12-16T20:37:28+09:00",
-  "latest_seen_at": "2026-12-22T16:17:49+09:00",
+  "latest_event_id": "2026-12-22T17:27:29+09:00|added|pnu-main-notice:1512992|fd3eeb733703",
+  "oldest_event_id": "2026-12-16T21:07:26+09:00|added|pnu-main-faculty-staff-recruitment:1512886|7d5b49381390",
+  "oldest_seen_at": "2026-12-16T21:07:26+09:00",
+  "latest_seen_at": "2026-12-22T17:27:29+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-16T20:37:28+09:00|added|pnu-academic-humanities-general-11352:1494341|c5336bdc8ac9",
-      "event_type": "added",
-      "notice_id": "pnu-academic-humanities-general-11352:1494341",
-      "source_id": "pnu-academic-humanities-general-11352",
-      "source_name": "부산대 인문대학 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "college_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-16T20:37:28+09:00",
-      "published_at": "2026-12-16",
-      "title": "[행정실] AX 내러티브 아키텍트 양성 프로그램 학생트랙 심사 안내",
-      "url": "https://humanities.pusan.ac.kr/bbs/humanities/178/1494341/artclView.do",
-      "topics": [],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-humanities-general-11352:1494341",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-humanities-general-11352"
-      ],
-      "content_hash": "c5336bdc8ac97083fbe5d70e1820017c0592a4a83127495446ddcee532b61bff",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-humanities-general-11352:1494341"
-    },
-    {
-      "event_id": "2026-12-16T20:37:28+09:00|added|pnu-academic-philosophy-undergrad-11291:1494342|a8905d9a3387",
-      "event_type": "added",
-      "notice_id": "pnu-academic-philosophy-undergrad-11291:1494342",
-      "source_id": "pnu-academic-philosophy-undergrad-11291",
-      "source_name": "부산대 철학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-16T20:37:28+09:00",
-      "published_at": "2026-12-16",
-      "title": "[국립대육성] 2027학년도 2학기 정규학기 SAM 해외파견 프로그램 선발 안내(~12.3",
-      "url": "https://philosophy.pusan.ac.kr/bbs/philosophy/1450/1494342/artclView.do",
-      "topics": [
-        "undergraduate",
-        "international"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-philosophy-undergrad-11291:1494342",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-philosophy-undergrad-11291"
-      ],
-      "content_hash": "a8905d9a3387491ffeb185ddcda64ac9069c192bedbeb6c101d4cbbfc082e405",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-philosophy-undergrad-11291:1494342"
-    },
     {
       "event_id": "2026-12-16T21:07:26+09:00|added|pnu-main-faculty-staff-recruitment:1512886|7d5b49381390",
       "event_type": "added",
@@ -34610,7 +34545,71 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1512991"
+    },
+    {
+      "event_id": "2026-12-22T17:27:29+09:00|added|pnu-international-office-notices:1494853|766691ce5dc0",
+      "event_type": "added",
+      "notice_id": "pnu-international-office-notices:1494853",
+      "source_id": "pnu-international-office-notices",
+      "source_name": "부산대 국제처 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "outbound_exchange"
+      ],
+      "seen_at": "2026-12-22T17:27:29+09:00",
+      "published_at": "2026-12-22",
+      "title": "[정규파견] 2027학년도 1학기 정규학기 해외파견 자비 프로그램 선발 안내",
+      "url": "https://international.pusan.ac.kr/bbs/international/2080/1494853/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": "same_notice:e56137aca8d704cb",
+      "canonical_item_id": "pnu-main-notice:1512992",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-international-office-notices",
+        "pnu-main-notice"
+      ],
+      "content_hash": "766691ce5dc01ea88318fb3361fec0dfbb3e97ab168b33616057cde9df313d1b",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-office-notices:1494853"
+    },
+    {
+      "event_id": "2026-12-22T17:27:29+09:00|added|pnu-main-notice:1512992|fd3eeb733703",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1512992",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-22T17:27:29+09:00",
+      "published_at": "2026-12-22",
+      "title": "[국제처][정규파견] 2027학년도 1학기 정규학기 해외파견 자비 프로그램 선발 안내",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1512992",
+      "topics": [
+        "academic",
+        "international"
+      ],
+      "same_notice_group_id": "same_notice:e56137aca8d704cb",
+      "canonical_item_id": "pnu-main-notice:1512992",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-office-notices",
+        "pnu-main-notice"
+      ],
+      "content_hash": "fd3eeb7337035bb16dbd1728e4447978b0001c4f2d2c5546fe714927109416ea",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1512992"
     }
   ],
-  "checked_at": "2026-12-22T16:54:41+09:00"
+  "checked_at": "2026-12-22T17:27:29+09:00"
 }
