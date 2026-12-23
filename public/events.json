@@ -1,85 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-23T17:41:29+09:00",
+  "generated_at": "2026-12-23T19:42:22+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26442,
+  "total_event_count": 26444,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-23T17:41:29+09:00|updated|pnu-main-faculty-staff-recruitment:1513037|c91d4fddd32f",
-  "oldest_event_id": "2026-12-18T03:02:22+09:00|updated|pnu-academic-chemeng-scholarship-6440:1433591|ca3641e536f8",
+  "latest_event_id": "2026-12-23T19:42:22+09:00|updated|pnu-international-student-notices:1494589|1fe5bf36222e",
+  "oldest_event_id": "2026-12-18T03:02:22+09:00|updated|pnu-academic-china-scholarship-3084:1467851|ea3354bf58d7",
   "oldest_seen_at": "2026-12-18T03:02:22+09:00",
-  "latest_seen_at": "2026-12-23T17:41:29+09:00",
+  "latest_seen_at": "2026-12-23T19:42:22+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-18T03:02:22+09:00|updated|pnu-academic-chemeng-scholarship-6440:1433591|ca3641e536f8",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-chemeng-scholarship-6440:1433591",
-      "source_id": "pnu-academic-chemeng-scholarship-6440",
-      "source_name": "부산대 화공생명공학과 장학회 게시판",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-18T03:02:22+09:00",
-      "published_at": "2026-04-06",
-      "title": "2025문창화공장학회 기부금모금액 및 활용실적명세서",
-      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/1312/1433591/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-chemeng-scholarship-6440:1433591",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-chemeng-scholarship-6440"
-      ],
-      "content_hash": "ca3641e536f89b529f6e1a21b7b93c9c27671757617156365c9e0a0356615a6a",
-      "previous_content_hash": "5ef78cfafe8aa07b5861d64d3b2f4b748d9b4a611518f974a462435d7eb0ec87",
-      "archive_file": "./archive/2026-04.json",
-      "archive_item_id": "pnu-academic-chemeng-scholarship-6440:1433591"
-    },
-    {
-      "event_id": "2026-12-18T03:02:22+09:00|updated|pnu-academic-chemeng-scholarship-6440:957794|28dcc5e86c47",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-chemeng-scholarship-6440:957794",
-      "source_id": "pnu-academic-chemeng-scholarship-6440",
-      "source_name": "부산대 화공생명공학과 장학회 게시판",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-18T03:02:22+09:00",
-      "published_at": "2025-04-10",
-      "title": "2024문창화공장학회 기부금모금액 및 활용실적명세서",
-      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/1312/957794/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-chemeng-scholarship-6440:957794",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-chemeng-scholarship-6440"
-      ],
-      "content_hash": "28dcc5e86c470b6c4c788af3670a966326e6825d7fca934cbeabb1877fc4bb47",
-      "previous_content_hash": "5c85ace7a8983ca59bb395931ed1f3a0bbbe95ee173f5708ff55926cf90e7a1d",
-      "archive_file": "./archive/2025-04.json",
-      "archive_item_id": "pnu-academic-chemeng-scholarship-6440:957794"
-    },
     {
       "event_id": "2026-12-18T03:02:22+09:00|updated|pnu-academic-china-scholarship-3084:1467851|ea3354bf58d7",
       "event_type": "updated",
@@ -34732,7 +34666,70 @@
       "previous_content_hash": "386dfd18a023a95e8771d1e854e0a41f90d6de24c19787e3bb8fc9ede389ad9a",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1513037"
+    },
+    {
+      "event_id": "2026-12-23T19:42:22+09:00|added|pnu-main-notice:1513044|a25ce51eff1f",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1513044",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-23T19:42:22+09:00",
+      "published_at": "2026-12-23",
+      "title": "[창업지원부] 제2회 Boost-Up 창업캠프 참가 팀 모집",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1513044",
+      "topics": [
+        "academic",
+        "event",
+        "startup"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1513044",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "a25ce51eff1f1026576255d6fd9f7a09766f1d78041c17eb1d8e99c17edacc38",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1513044"
+    },
+    {
+      "event_id": "2026-12-23T19:42:22+09:00|updated|pnu-international-student-notices:1494589|1fe5bf36222e",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494589",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-23T19:42:22+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027학년도 1학기 비자(연장 및 변경) 단체접수 안내 / Spring 2027 Group Visa App",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494589/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494589",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "1fe5bf36222ead2d8d1de22d53ec3b63646c879d5c99bb8316539b2da788cd6e",
+      "previous_content_hash": "b9ac55b1f245230ac613afa72fd40015bc5011a5ab8ba7dddb3d1d49c2fea692",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494589"
     }
   ],
-  "checked_at": "2026-12-23T17:41:29+09:00"
+  "checked_at": "2026-12-23T19:42:22+09:00"
 }
