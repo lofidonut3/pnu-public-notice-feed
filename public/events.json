@@ -1,49 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-24T07:02:33+09:00",
+  "generated_at": "2026-12-24T08:02:35+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26511,
+  "total_event_count": 26512,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-24T07:02:33+09:00|updated|pnu-academic-cse-general-14221:1494673|c3a02747c49c",
-  "oldest_event_id": "2026-12-18T12:22:23+09:00|updated|pnu-library-notices:l77gxrxycqbwphan|421ee1e94559",
-  "oldest_seen_at": "2026-12-18T12:22:23+09:00",
-  "latest_seen_at": "2026-12-24T07:02:33+09:00",
+  "latest_event_id": "2026-12-24T08:02:35+09:00|updated|pnu-international-student-notices:1494589|2565e1f2124f",
+  "oldest_event_id": "2026-12-18T12:52:31+09:00|added|pnu-academic-eehome-undergrad-3028:1494446|b7bae32195bd",
+  "oldest_seen_at": "2026-12-18T12:52:31+09:00",
+  "latest_seen_at": "2026-12-24T08:02:35+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-18T12:22:23+09:00|updated|pnu-library-notices:l77gxrxycqbwphan|421ee1e94559",
-      "event_type": "updated",
-      "notice_id": "pnu-library-notices:l77gxrxycqbwphan",
-      "source_id": "pnu-library-notices",
-      "source_name": "부산대 도서관 공지사항",
-      "source_category": "library_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "library"
-      ],
-      "seen_at": "2026-12-18T12:22:23+09:00",
-      "published_at": "2026-12-11",
-      "title": "[휴실] 새벽벌도서관 3층 2열람실 휴실 안내(2026. 12. 21. ~ 2027. 3. 31.)",
-      "url": "https://lib.pusan.ac.kr/guide/notice/l77gxrxycqbwphan",
-      "topics": [
-        "library"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-library-notices:l77gxrxycqbwphan",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-library-notices"
-      ],
-      "content_hash": "421ee1e945599467b78875bc60f11833cbffc23c526bc41e5034e6c1a7616354",
-      "previous_content_hash": "77556348182cb987abf243e063ddd6778368d210250cc2c59671cd11f39d743e",
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-library-notices:l77gxrxycqbwphan"
-    },
     {
       "event_id": "2026-12-18T12:52:31+09:00|added|pnu-academic-eehome-undergrad-3028:1494446|b7bae32195bd",
       "event_type": "added",
@@ -34789,7 +34759,38 @@
       "previous_content_hash": "dbbbf4abe71d46cb641eb11362d7f306005b3db54071883df4db3f14a558efe7",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-academic-cse-general-14221:1494673"
+    },
+    {
+      "event_id": "2026-12-24T08:02:35+09:00|updated|pnu-international-student-notices:1494589|2565e1f2124f",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494589",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-24T08:02:35+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027학년도 1학기 비자(연장 및 변경) 단체접수 안내 / Spring 2027 Group Visa App",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494589/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494589",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "2565e1f2124f5b3ebbe60ce4cf1c68cc07b6063afae17e38270a0fae21c9dc33",
+      "previous_content_hash": "1fe5bf36222ead2d8d1de22d53ec3b63646c879d5c99bb8316539b2da788cd6e",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494589"
     }
   ],
-  "checked_at": "2026-12-24T07:32:56+09:00"
+  "checked_at": "2026-12-24T08:02:35+09:00"
 }
