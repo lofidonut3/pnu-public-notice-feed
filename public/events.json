@@ -1,54 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-24T13:52:28+09:00",
+  "generated_at": "2026-12-24T14:22:24+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26557,
+  "total_event_count": 26558,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-24T13:52:28+09:00|updated|pnu-academic-biz-scholarship-8961:1495002|cf966de41232",
-  "oldest_event_id": "2026-12-18T16:07:21+09:00|updated|pnu-academic-china-scholarship-3084:1468730|087ef407d2c9",
+  "latest_event_id": "2026-12-24T14:22:24+09:00|added|pnu-main-faculty-staff-recruitment:1513057|1255fcb81125",
+  "oldest_event_id": "2026-12-18T16:07:21+09:00|updated|pnu-academic-china-scholarship-3084:1471569|b4bced232ed2",
   "oldest_seen_at": "2026-12-18T16:07:21+09:00",
-  "latest_seen_at": "2026-12-24T13:52:28+09:00",
+  "latest_seen_at": "2026-12-24T14:22:24+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-18T16:07:21+09:00|updated|pnu-academic-china-scholarship-3084:1468730|087ef407d2c9",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-china-scholarship-3084:1468730",
-      "source_id": "pnu-academic-china-scholarship-3084",
-      "source_name": "부산대 중어중문학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-18T16:07:21+09:00",
-      "published_at": "2026-10-29",
-      "title": "2027년도 한국지도자육성장학재단 장학생 선발 안내",
-      "url": "https://china.pusan.ac.kr/bbs/china/332/1468730/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:dbbc51608afe830f",
-      "canonical_item_id": "pnu-academic-archaeology-undergrad-3497:1468716",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-archaeology-undergrad-3497",
-        "pnu-academic-bkorea-undergrad-3346",
-        "pnu-academic-china-scholarship-3084"
-      ],
-      "content_hash": "087ef407d2c9b1a2430711c8989747e512e7cd661e8b46b710560d42f91ddea2",
-      "previous_content_hash": "d38f328e26a8a94940a6dd7b60e55298d2a9156890074c25ba9e4cc41576b316",
-      "archive_file": "./archive/2026-10.json",
-      "archive_item_id": "pnu-academic-china-scholarship-3084:1468730"
-    },
     {
       "event_id": "2026-12-18T16:07:21+09:00|updated|pnu-academic-china-scholarship-3084:1471569|b4bced232ed2",
       "event_type": "updated",
@@ -34867,7 +34832,40 @@
       "previous_content_hash": "1a30b65556590b2c7585ab19c66882937d910a1188a65d7b9ac8b20104241fbe",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-academic-biz-scholarship-8961:1495002"
+    },
+    {
+      "event_id": "2026-12-24T14:22:24+09:00|added|pnu-main-faculty-staff-recruitment:1513057|1255fcb81125",
+      "event_type": "added",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1513057",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-24T14:22:24+09:00",
+      "published_at": "2026-12-24",
+      "title": "[기획처] 국립대학육성사업 계약직원(사무원) 공개경쟁 채용공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1513057",
+      "topics": [
+        "recruitment",
+        "career"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1513057",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "1255fcb811255ce1859295b11599abeb87761a8ee00cb9743ef6baeb84b15fda",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1513057"
     }
   ],
-  "checked_at": "2026-12-24T13:52:28+09:00"
+  "checked_at": "2026-12-24T14:22:24+09:00"
 }
