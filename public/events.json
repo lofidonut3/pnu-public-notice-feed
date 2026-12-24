@@ -1,62 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-24T18:12:31+09:00",
+  "generated_at": "2026-12-24T19:42:29+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26625,
+  "total_event_count": 26626,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-24T18:12:31+09:00|updated|pnu-international-student-notices:1494841|fd3093435d0f",
-  "oldest_event_id": "2026-12-19T04:22:25+09:00|updated|pnu-academic-aerospace-scholarship-1449:1474368|1ea75103cb27",
+  "latest_event_id": "2026-12-24T19:42:29+09:00|added|pnu-main-faculty-staff-recruitment:1513065|a7739f245812",
+  "oldest_event_id": "2026-12-19T04:22:25+09:00|updated|pnu-academic-aerospace-scholarship-1449:1475300|303395ea19a7",
   "oldest_seen_at": "2026-12-19T04:22:25+09:00",
-  "latest_seen_at": "2026-12-24T18:12:31+09:00",
+  "latest_seen_at": "2026-12-24T19:42:29+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-19T04:22:25+09:00|updated|pnu-academic-aerospace-scholarship-1449:1474368|1ea75103cb27",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-aerospace-scholarship-1449:1474368",
-      "source_id": "pnu-academic-aerospace-scholarship-1449",
-      "source_name": "부산대 항공우주공학과 장학금 안내",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-19T04:22:25+09:00",
-      "published_at": "2026-11-19",
-      "title": "2027년 1학기 국가장학금 1차 신청 안내",
-      "url": "https://aerospace.pusan.ac.kr/bbs/aerospace/237/1474368/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:1a227dd78c606f94",
-      "canonical_item_id": "pnu-graduate-dent-grad-3456:1474272",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-aerospace-scholarship-1449",
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-cdfs-general-1556",
-        "pnu-academic-ee-general-5204",
-        "pnu-academic-fashion-general-8612",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-ocean-scholarship-12797",
-        "pnu-academic-pnuenv-general-5930",
-        "pnu-academic-semi-general-2869",
-        "pnu-graduate-dent-grad-3456"
-      ],
-      "content_hash": "1ea75103cb272ad24f5a099603d6a546d7d338756af2160fea3fedbfdc01b854",
-      "previous_content_hash": "091d5f3af320a3c47400966b7d6a27b7ad20a65b7a3a96a6b31ea79cb6cfefc5",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-aerospace-scholarship-1449:1474368"
-    },
     {
       "event_id": "2026-12-19T04:22:25+09:00|updated|pnu-academic-aerospace-scholarship-1449:1475300|303395ea19a7",
       "event_type": "updated",
@@ -34942,7 +34899,41 @@
       "previous_content_hash": "c497e6c6ced51604fe8709836ba8386f32949cd53c605adc6a1b69e6823b2025",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-international-student-notices:1494841"
+    },
+    {
+      "event_id": "2026-12-24T19:42:29+09:00|added|pnu-main-faculty-staff-recruitment:1513065|a7739f245812",
+      "event_type": "added",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1513065",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-24T19:42:29+09:00",
+      "published_at": "2026-12-24",
+      "title": "부산대학교 교무처 교수학습지원센터 자체계약직(전임연구원) 공개채용 서류전형 합격자 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1513065",
+      "topics": [
+        "recruitment",
+        "career",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1513065",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "a7739f245812cada30a1eddc48fb6b46791ab37380e746ff787e8ee31ebf93a6",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1513065"
     }
   ],
-  "checked_at": "2026-12-24T19:12:28+09:00"
+  "checked_at": "2026-12-24T19:42:29+09:00"
 }
