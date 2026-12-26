@@ -1,54 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-26T08:02:39+09:00",
+  "generated_at": "2026-12-26T09:32:28+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 26829,
+  "total_event_count": 26830,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-26T08:02:39+09:00|updated|pnu-international-student-notices:1494841|722f63d47150",
-  "oldest_event_id": "2026-12-20T20:12:25+09:00|updated|pnu-academic-china-scholarship-3084:1468730|ce5d61ca2be9",
+  "latest_event_id": "2026-12-26T09:32:28+09:00|updated|pnu-international-student-notices:1494589|8194e3efd8ad",
+  "oldest_event_id": "2026-12-20T20:12:25+09:00|updated|pnu-academic-china-scholarship-3084:1471569|7760378a8133",
   "oldest_seen_at": "2026-12-20T20:12:25+09:00",
-  "latest_seen_at": "2026-12-26T08:02:39+09:00",
+  "latest_seen_at": "2026-12-26T09:32:28+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-20T20:12:25+09:00|updated|pnu-academic-china-scholarship-3084:1468730|ce5d61ca2be9",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-china-scholarship-3084:1468730",
-      "source_id": "pnu-academic-china-scholarship-3084",
-      "source_name": "부산대 중어중문학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-20T20:12:25+09:00",
-      "published_at": "2026-10-29",
-      "title": "2027년도 한국지도자육성장학재단 장학생 선발 안내",
-      "url": "https://china.pusan.ac.kr/bbs/china/332/1468730/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:dbbc51608afe830f",
-      "canonical_item_id": "pnu-academic-archaeology-undergrad-3497:1468716",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-archaeology-undergrad-3497",
-        "pnu-academic-bkorea-undergrad-3346",
-        "pnu-academic-china-scholarship-3084"
-      ],
-      "content_hash": "ce5d61ca2be928ab15560f5080f20ea537f64bed3097ced9f71dd88a8bc315ba",
-      "previous_content_hash": "12d8d429fa79a9185daf8319b7f013d07d754d35be1c19c27f524c1ce909d8e1",
-      "archive_file": "./archive/2026-10.json",
-      "archive_item_id": "pnu-academic-china-scholarship-3084:1468730"
-    },
     {
       "event_id": "2026-12-20T20:12:25+09:00|updated|pnu-academic-china-scholarship-3084:1471569|7760378a8133",
       "event_type": "updated",
@@ -35086,7 +35051,38 @@
       "previous_content_hash": "231ad2c635b58d49df537db6f56ec452ef4d1c3304f76c5f0ad357c28032ca3d",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-international-student-notices:1494841"
+    },
+    {
+      "event_id": "2026-12-26T09:32:28+09:00|updated|pnu-international-student-notices:1494589|8194e3efd8ad",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1494589",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-26T09:32:28+09:00",
+      "published_at": "2026-12-21",
+      "title": "2027학년도 1학기 비자(연장 및 변경) 단체접수 안내 / Spring 2027 Group Visa App",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1494589/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1494589",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "8194e3efd8ada63bfe9c51d037be9f65c6681b4d0d94ac1588dd06dc3f77b1c0",
+      "previous_content_hash": "b79033ea5682b636250814ca1e475e2614ed9f245fa05e9c9a7614a3f3d82f9c",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1494589"
     }
   ],
-  "checked_at": "2026-12-26T09:02:26+09:00"
+  "checked_at": "2026-12-26T09:32:28+09:00"
 }
