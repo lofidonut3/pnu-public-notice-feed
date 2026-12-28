@@ -1,57 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-28T10:22:33+09:00",
+  "generated_at": "2026-12-28T11:07:29+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27042,
+  "total_event_count": 27043,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-28T10:22:33+09:00|updated|pnu-main-faculty-staff-recruitment:1512940|02bf71d56ad8",
-  "oldest_event_id": "2026-12-21T22:47:40+09:00|updated|pnu-academic-china-scholarship-3084:1467851|4535780d8703",
+  "latest_event_id": "2026-12-28T11:07:29+09:00|added|pnu-main-notice:1513083|eea6b188bb0f",
+  "oldest_event_id": "2026-12-21T22:47:40+09:00|updated|pnu-academic-china-scholarship-3084:1468730|a4eec38a6203",
   "oldest_seen_at": "2026-12-21T22:47:40+09:00",
-  "latest_seen_at": "2026-12-28T10:22:33+09:00",
+  "latest_seen_at": "2026-12-28T11:07:29+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-21T22:47:40+09:00|updated|pnu-academic-china-scholarship-3084:1467851|4535780d8703",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-china-scholarship-3084:1467851",
-      "source_id": "pnu-academic-china-scholarship-3084",
-      "source_name": "부산대 중어중문학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-21T22:47:40+09:00",
-      "published_at": "2026-10-23",
-      "title": "2026년 2학기 푸른등대 기부장학금(2차) 신규장학생 선발 안내",
-      "url": "https://china.pusan.ac.kr/bbs/china/332/1467851/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:ae850947bc29bdbb",
-      "canonical_item_id": "pnu-academic-atmos-general-4950:1467943",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-china-scholarship-3084",
-        "pnu-academic-eehome-undergrad-3028",
-        "pnu-academic-hanmun-undergrad-6062",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-stat-general-4227"
-      ],
-      "content_hash": "4535780d870355007d0dc9099c102d212c6d73009608866420ec615e6f78e5fa",
-      "previous_content_hash": "595b1b8370a68592c10a2f492b7149df813528f20af88a628714c2f30c7a5a5a",
-      "archive_file": "./archive/2026-10.json",
-      "archive_item_id": "pnu-academic-china-scholarship-3084:1467851"
-    },
     {
       "event_id": "2026-12-21T22:47:40+09:00|updated|pnu-academic-china-scholarship-3084:1468730|a4eec38a6203",
       "event_type": "updated",
@@ -35204,7 +35166,38 @@
       "previous_content_hash": "7723d04e0c9f0970229f8ff0b6eeafd682ac08eefb0e4506005ae4074d3dbcfd",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1512940"
+    },
+    {
+      "event_id": "2026-12-28T11:07:29+09:00|added|pnu-main-notice:1513083|eea6b188bb0f",
+      "event_type": "added",
+      "notice_id": "pnu-main-notice:1513083",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-28T11:07:29+09:00",
+      "published_at": "2026-12-28",
+      "title": "2027학년도 제1차 등록금심의위원회 개최 안내",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1513083",
+      "topics": [
+        "academic",
+        "tuition"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1513083",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "eea6b188bb0faec5008fbe4d6842b9f3c96bff302ff719b570773fa14aa3c162",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1513083"
     }
   ],
-  "checked_at": "2026-12-28T10:37:48+09:00"
+  "checked_at": "2026-12-28T11:07:29+09:00"
 }
