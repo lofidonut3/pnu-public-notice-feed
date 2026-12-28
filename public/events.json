@@ -1,50 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-29T06:17:31+09:00",
+  "generated_at": "2026-12-29T07:17:54+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27209,
+  "total_event_count": 27210,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-29T06:17:31+09:00|updated|pnu-academic-cse-general-14221:1495186|42f6ca085f8b",
-  "oldest_event_id": "2026-12-22T15:17:32+09:00|added|pnu-academic-pnuenv-general-5930:1494787|f651555d3246",
+  "latest_event_id": "2026-12-29T07:17:54+09:00|updated|pnu-international-student-notices:1495142|9078e3c4d7c4",
+  "oldest_event_id": "2026-12-22T15:17:32+09:00|added|pnu-dorm-busan-notices:5390|2a85199899df",
   "oldest_seen_at": "2026-12-22T15:17:32+09:00",
-  "latest_seen_at": "2026-12-29T06:17:31+09:00",
+  "latest_seen_at": "2026-12-29T07:17:54+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-22T15:17:32+09:00|added|pnu-academic-pnuenv-general-5930:1494787|f651555d3246",
-      "event_type": "added",
-      "notice_id": "pnu-academic-pnuenv-general-5930:1494787",
-      "source_id": "pnu-academic-pnuenv-general-5930",
-      "source_name": "부산대 환경공학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-22T15:17:32+09:00",
-      "published_at": "2026-12-22",
-      "title": "[학사] 2027학년도 1학기 학.석(박)사 (통합)연계과정 학생 및 전환 희망 학생 모집",
-      "url": "https://pnuenv.pusan.ac.kr/bbs/pnuenv/525/1494787/artclView.do",
-      "topics": [],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-pnuenv-general-5930:1494787",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-pnuenv-general-5930"
-      ],
-      "content_hash": "f651555d324681b67ebb55b7d60f01345a3d017a53ce2e33610a54839acfc087",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-pnuenv-general-5930:1494787"
-    },
     {
       "event_id": "2026-12-22T15:17:32+09:00|added|pnu-dorm-busan-notices:5390|2a85199899df",
       "event_type": "added",
@@ -35168,7 +35137,38 @@
       "previous_content_hash": "ca37356ea6f31e3a4ce737259eed4574c43663deb031d59342f9159f04f32fd8",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-academic-cse-general-14221:1495186"
+    },
+    {
+      "event_id": "2026-12-29T07:17:54+09:00|updated|pnu-international-student-notices:1495142|9078e3c4d7c4",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1495142",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2026-12-29T07:17:54+09:00",
+      "published_at": "2026-12-26",
+      "title": "비자 관련 서류 확인·서명 가능 시간 안내 / Visa Document Review & Signature H",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1495142/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1495142",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "9078e3c4d7c449f34ef340b312f667f32d2d2f7e2c7b268201ae37d09366acaf",
+      "previous_content_hash": "dc785a42766c61d125d3f2482cc288a2ba9a1be6c0f1ddc1be54f65f93689db6",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1495142"
     }
   ],
-  "checked_at": "2026-12-29T06:47:34+09:00"
+  "checked_at": "2026-12-29T07:17:54+09:00"
 }
