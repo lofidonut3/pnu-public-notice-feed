@@ -1,56 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-28T17:07:45+09:00",
+  "generated_at": "2026-12-28T18:07:37+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27133,
+  "total_event_count": 27134,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-28T17:07:45+09:00|added|pnu-sce-notices:2601|45983a01fefa",
-  "oldest_event_id": "2026-12-22T11:47:35+09:00|added|pnu-academic-stat-general-4227:1494623|3bee80fba22e",
+  "latest_event_id": "2026-12-28T18:07:37+09:00|added|pnu-plato-public-notices:101107|6fc3b6b680d2",
+  "oldest_event_id": "2026-12-22T11:47:35+09:00|added|pnu-academic-ste-general-9557:1494609|e49034dbdaf1",
   "oldest_seen_at": "2026-12-22T11:47:35+09:00",
-  "latest_seen_at": "2026-12-28T17:07:45+09:00",
+  "latest_seen_at": "2026-12-28T18:07:37+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-22T11:47:35+09:00|added|pnu-academic-stat-general-4227:1494623|3bee80fba22e",
-      "event_type": "added",
-      "notice_id": "pnu-academic-stat-general-4227:1494623",
-      "source_id": "pnu-academic-stat-general-4227",
-      "source_name": "부산대 통계학과 학과공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-22T11:47:35+09:00",
-      "published_at": "2026-12-22",
-      "title": "제4회 「효원 글쓰기 대회」안내",
-      "url": "https://stat.pusan.ac.kr/bbs/stat/502/1494623/artclView.do",
-      "topics": [
-        "contest"
-      ],
-      "same_notice_group_id": "same_notice:f47a603b8a8ebd75",
-      "canonical_item_id": "pnu-academic-bce-general-5008:1494651",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-cdfs-general-1556",
-        "pnu-academic-chem-general-6291",
-        "pnu-academic-stat-general-4227",
-        "pnu-academic-ste-general-9557"
-      ],
-      "content_hash": "3bee80fba22eb754e94f698bd7879c0dbbad85188541f825433c2d0f0d9e2e3f",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-stat-general-4227:1494623"
-    },
     {
       "event_id": "2026-12-22T11:47:35+09:00|added|pnu-academic-ste-general-9557:1494609|e49034dbdaf1",
       "event_type": "added",
@@ -34520,11 +34483,12 @@
         "academic",
         "contest"
       ],
-      "same_notice_group_id": null,
+      "same_notice_group_id": "same_notice:10c225e93ca69996",
       "canonical_item_id": "pnu-onestop-notices:2256",
       "is_canonical": true,
       "same_notice_source_ids": [
-        "pnu-onestop-notices"
+        "pnu-onestop-notices",
+        "pnu-plato-public-notices"
       ],
       "content_hash": "dbdc2793899b224a9eaf7798ae83100f4dde51bd7ff29dc30a5aea288a9f184d",
       "previous_content_hash": null,
@@ -35223,7 +35187,40 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-sce-notices:2601"
+    },
+    {
+      "event_id": "2026-12-28T18:07:37+09:00|added|pnu-plato-public-notices:101107|6fc3b6b680d2",
+      "event_type": "added",
+      "notice_id": "pnu-plato-public-notices:101107",
+      "source_id": "pnu-plato-public-notices",
+      "source_name": "부산대 PLATO 공개 공지사항",
+      "source_category": "learning_platform_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "plato",
+        "learning_platform"
+      ],
+      "seen_at": "2026-12-28T18:07:37+09:00",
+      "published_at": "2026-12-28",
+      "title": "[교양교육원] 제4회 효원 글쓰기 대회 개최 안내",
+      "url": "https://plato.pusan.ac.kr/mod/ubboard/article.php?bwid=101107&id=2624",
+      "topics": [
+        "learning_platform",
+        "contest"
+      ],
+      "same_notice_group_id": "same_notice:10c225e93ca69996",
+      "canonical_item_id": "pnu-onestop-notices:2256",
+      "is_canonical": false,
+      "same_notice_source_ids": [
+        "pnu-onestop-notices",
+        "pnu-plato-public-notices"
+      ],
+      "content_hash": "6fc3b6b680d28d6a94df522adae9a9b30591d77d64b88c1cee0d2a70515047d7",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-plato-public-notices:101107"
     }
   ],
-  "checked_at": "2026-12-28T17:37:26+09:00"
+  "checked_at": "2026-12-28T18:07:37+09:00"
 }
