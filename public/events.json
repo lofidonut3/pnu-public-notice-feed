@@ -1,132 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-28T15:07:29+09:00",
+  "generated_at": "2026-12-28T16:07:32+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27112,
+  "total_event_count": 27115,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-28T15:07:29+09:00|added|pnu-main-faculty-staff-recruitment:1513086|c55e97588cb6",
-  "oldest_event_id": "2026-12-22T11:47:35+09:00|added|pnu-academic-eehome-undergrad-3028:1494648|65cb5c0bc02a",
+  "latest_event_id": "2026-12-28T16:07:32+09:00|updated|pnu-main-notice:1513085|473240f3205c",
+  "oldest_event_id": "2026-12-22T11:47:35+09:00|added|pnu-academic-german-undergrad-3600:1494646|bf62fcd2bf3e",
   "oldest_seen_at": "2026-12-22T11:47:35+09:00",
-  "latest_seen_at": "2026-12-28T15:07:29+09:00",
+  "latest_seen_at": "2026-12-28T16:07:32+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-22T11:47:35+09:00|added|pnu-academic-eehome-undergrad-3028:1494648|65cb5c0bc02a",
-      "event_type": "added",
-      "notice_id": "pnu-academic-eehome-undergrad-3028:1494648",
-      "source_id": "pnu-academic-eehome-undergrad-3028",
-      "source_name": "부산대 전기공학전공 학부공지",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-22T11:47:35+09:00",
-      "published_at": "2026-12-22",
-      "title": "[대학일자리플러스센터] AI활용 커리어 치트키: 관심 공고 관리부터 웹 포트폴리오까지",
-      "url": "https://eec.pusan.ac.kr/bbs/eehome/102/1494648/artclView.do",
-      "topics": [
-        "undergraduate",
-        "career"
-      ],
-      "same_notice_group_id": "same_notice:f5e6cc7e57dba402",
-      "canonical_item_id": "pnu-academic-bce-general-5008:1494656",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-eehome-undergrad-3028"
-      ],
-      "content_hash": "65cb5c0bc02a6e691c384a575570b71a55a361f03881613b3102642a13d06825",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-eehome-undergrad-3028:1494648"
-    },
-    {
-      "event_id": "2026-12-22T11:47:35+09:00|added|pnu-academic-french-general-5580:1494650|cbe4ca11b1cf",
-      "event_type": "added",
-      "notice_id": "pnu-academic-french-general-5580:1494650",
-      "source_id": "pnu-academic-french-general-5580",
-      "source_name": "부산대 불어불문학과 공지사항",
-      "source_category": "academic_unit_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "general"
-      ],
-      "seen_at": "2026-12-22T11:47:35+09:00",
-      "published_at": "2026-12-22",
-      "title": "2026 PNU 펜토미노 교육과정 안내",
-      "url": "https://french.pusan.ac.kr/bbs/french/463/1494650/artclView.do",
-      "topics": [],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-french-general-5580:1494650",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-french-general-5580"
-      ],
-      "content_hash": "cbe4ca11b1cff5871e32862ac2ab54624d226a7b50e3e755f410a345f98251dc",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-french-general-5580:1494650"
-    },
-    {
-      "event_id": "2026-12-22T11:47:35+09:00|added|pnu-academic-german-undergrad-3600:1494643|e4f58a18a4a7",
-      "event_type": "added",
-      "notice_id": "pnu-academic-german-undergrad-3600:1494643",
-      "source_id": "pnu-academic-german-undergrad-3600",
-      "source_name": "부산대 독어독문학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-22T11:47:35+09:00",
-      "published_at": "2026-12-22",
-      "title": "2027학년도 1학기 국가근로장학금 1차 신청 방법 및 변경사항 안내",
-      "url": "https://german.pusan.ac.kr/bbs/german/413/1494643/artclView.do",
-      "topics": [
-        "undergraduate",
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:6374bdb70a7e12ec",
-      "canonical_item_id": "pnu-graduate-dent-grad-3456:1494654",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-biology-undergrad-5536",
-        "pnu-academic-bkorea-undergrad-3346",
-        "pnu-academic-chem-general-6291",
-        "pnu-academic-german-undergrad-3600",
-        "pnu-academic-hanmun-undergrad-6062",
-        "pnu-academic-hid-general-10648",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-japan-scholarship-8798",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-pharmacy-undergrad-5754",
-        "pnu-academic-sportscience-general-3107",
-        "pnu-academic-ste-scholarship-9558",
-        "pnu-graduate-dent-grad-3456"
-      ],
-      "content_hash": "e4f58a18a4a7a6e442dbff18c2597f06113eee4f8eeb074c3593ef17a814ce37",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-german-undergrad-3600:1494643"
-    },
     {
       "event_id": "2026-12-22T11:47:35+09:00|added|pnu-academic-german-undergrad-3600:1494646|bf62fcd2bf3e",
       "event_type": "added",
@@ -35242,7 +35129,102 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-faculty-staff-recruitment:1513086"
+    },
+    {
+      "event_id": "2026-12-28T16:07:32+09:00|added|pnu-onestop-notices:2256|dbdc2793899b",
+      "event_type": "added",
+      "notice_id": "pnu-onestop-notices:2256",
+      "source_id": "pnu-onestop-notices",
+      "source_name": "부산대 학지시 공지",
+      "source_category": "academic_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "onestop",
+        "academic"
+      ],
+      "seen_at": "2026-12-28T16:07:32+09:00",
+      "published_at": "2026-12-28",
+      "title": "[교양교육원] 제4회 효원 글쓰기 대회 개최 안내",
+      "url": "https://onestop.pusan.ac.kr/page?menuCD=000000000000386&mode=DETAIL&seq=2256",
+      "topics": [
+        "academic",
+        "contest"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-onestop-notices:2256",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-onestop-notices"
+      ],
+      "content_hash": "dbdc2793899b224a9eaf7798ae83100f4dde51bd7ff29dc30a5aea288a9f184d",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-onestop-notices:2256"
+    },
+    {
+      "event_id": "2026-12-28T16:07:32+09:00|updated|pnu-dorm-busan-notices:5383|32be1bc6a10c",
+      "event_type": "updated",
+      "notice_id": "pnu-dorm-busan-notices:5383",
+      "source_id": "pnu-dorm-busan-notices",
+      "source_name": "부산대 대학생활원 부산캠퍼스 공지사항",
+      "source_category": "dormitory_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "dormitory",
+        "busan_campus"
+      ],
+      "seen_at": "2026-12-28T16:07:32+09:00",
+      "published_at": "2026-12-10",
+      "title": "[공지사항]2027학년도 대학생활원 콘도형 생활원 모집안내(수정)",
+      "url": "https://dorm.pusan.ac.kr/pdorm/page?menuCD=000000000000642&mode=DETAIL&seq=5383&typeSeqNo=1&cateSeq=3",
+      "topics": [
+        "dormitory"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-dorm-busan-notices:5383",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-dorm-busan-notices"
+      ],
+      "content_hash": "32be1bc6a10c335c935924f0ce6f650a6e1895a0b91a00493c8f22df6b5ce828",
+      "previous_content_hash": "fc37df8244152ffc954c4e9e168357dbe9cf108c07b45f0dcc685ae5a6e7c923",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-dorm-busan-notices:5383"
+    },
+    {
+      "event_id": "2026-12-28T16:07:32+09:00|updated|pnu-main-notice:1513085|473240f3205c",
+      "event_type": "updated",
+      "notice_id": "pnu-main-notice:1513085",
+      "source_id": "pnu-main-notice",
+      "source_name": "부산대 대학공지",
+      "source_category": "university_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "main_notice"
+      ],
+      "seen_at": "2026-12-28T16:07:32+09:00",
+      "published_at": "2026-12-28",
+      "title": "부산대학교 홍보실 국립대학육성사업 계약직원(해외홍보) 공개채용 서류전형 합격자 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/PopupBoard.do?mgr_seq=3&mode=view&mgr_seq=3&board_seq=1513085",
+      "topics": [
+        "academic",
+        "recruitment",
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-notice:1513085",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-notice"
+      ],
+      "content_hash": "473240f3205cb7c6a216786585020e94964611984120bd6ea27d78155806c323",
+      "previous_content_hash": "40719f45b7f6229d6533318d80acefe6205377c93685cebe0608c0f85e42ab76",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-notice:1513085"
     }
   ],
-  "checked_at": "2026-12-28T15:37:23+09:00"
+  "checked_at": "2026-12-28T16:07:32+09:00"
 }
