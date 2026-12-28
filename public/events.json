@@ -1,55 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-28T23:42:31+09:00",
+  "generated_at": "2026-12-29T00:42:37+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27151,
+  "total_event_count": 27152,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-28T23:42:31+09:00|updated|pnu-academic-biz-scholarship-8961:1495002|2fa571fcac24",
-  "oldest_event_id": "2026-12-22T11:47:35+09:00|updated|pnu-academic-chemeng-scholarship-6433:1490433|e89dae705470",
+  "latest_event_id": "2026-12-29T00:42:37+09:00|added|pnu-job-recruit-general:118781|623e5b917586",
+  "oldest_event_id": "2026-12-22T11:47:35+09:00|updated|pnu-academic-chemeng-scholarship-6440:1433590|9fece7b5ac96",
   "oldest_seen_at": "2026-12-22T11:47:35+09:00",
-  "latest_seen_at": "2026-12-28T23:42:31+09:00",
+  "latest_seen_at": "2026-12-29T00:42:37+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-22T11:47:35+09:00|updated|pnu-academic-chemeng-scholarship-6433:1490433|e89dae705470",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-chemeng-scholarship-6433:1490433",
-      "source_id": "pnu-academic-chemeng-scholarship-6433",
-      "source_name": "부산대 화공생명공학과 취업 및 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-22T11:47:35+09:00",
-      "published_at": "2026-12-02",
-      "title": "[취업] 송원산업㈜ 정규직 신입사원 추천채용",
-      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/778/1490433/artclView.do",
-      "topics": [
-        "scholarship",
-        "recruitment",
-        "career",
-        "dormitory"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-chemeng-scholarship-6433:1490433",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-chemeng-scholarship-6433"
-      ],
-      "content_hash": "e89dae705470609a0130755e22738b6af6d43400ead9a1be52576f37d1e93751",
-      "previous_content_hash": "214759242a02524f078c2c75ec9b1573f61467d9df37d52612d8c0dcf480c434",
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-chemeng-scholarship-6433:1490433"
-    },
     {
       "event_id": "2026-12-22T11:47:35+09:00|updated|pnu-academic-chemeng-scholarship-6440:1433590|9fece7b5ac96",
       "event_type": "updated",
@@ -35156,7 +35120,41 @@
       "previous_content_hash": "58e44fcaedc17cdec4b7a32c3d98f70a3d001fbcd6c46a48068a07dfca0fe9bc",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-academic-biz-scholarship-8961:1495002"
+    },
+    {
+      "event_id": "2026-12-29T00:42:37+09:00|added|pnu-job-recruit-general:118781|623e5b917586",
+      "event_type": "added",
+      "notice_id": "pnu-job-recruit-general:118781",
+      "source_id": "pnu-job-recruit-general",
+      "source_name": "부산대 취업전략과 일반채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "career",
+        "recruitment",
+        "general_recruitment"
+      ],
+      "seen_at": "2026-12-29T00:42:37+09:00",
+      "published_at": null,
+      "title": "[일본 나고야 미즈노철공소][전장 제어/제조DX 직무] 27년 상반기 신입사원 채용공고",
+      "url": "https://job.pusan.ac.kr/ko/recruit/board/view/118781",
+      "topics": [
+        "recruitment",
+        "career",
+        "dormitory"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-job-recruit-general:118781",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-job-recruit-general"
+      ],
+      "content_hash": "623e5b917586a39cbc17c72974e604a03a203b32ca1c72a37bdb3f3b6f54699d",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-job-recruit-general:118781"
     }
   ],
-  "checked_at": "2026-12-29T00:12:29+09:00"
+  "checked_at": "2026-12-29T00:42:37+09:00"
 }
