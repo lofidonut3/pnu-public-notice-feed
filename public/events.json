@@ -1,100 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-29T03:42:27+09:00",
+  "generated_at": "2026-12-29T06:17:31+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27207,
+  "total_event_count": 27209,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-29T03:42:27+09:00|added|pnu-library-notices:29h8gc8iac7vtew3|478bfa011980",
-  "oldest_event_id": "2026-12-22T15:17:32+09:00|added|pnu-academic-pharmacy-undergrad-5754:1494674|ab32aae956aa",
+  "latest_event_id": "2026-12-29T06:17:31+09:00|updated|pnu-academic-cse-general-14221:1495186|42f6ca085f8b",
+  "oldest_event_id": "2026-12-22T15:17:32+09:00|added|pnu-academic-pnuenv-general-5930:1494787|f651555d3246",
   "oldest_seen_at": "2026-12-22T15:17:32+09:00",
-  "latest_seen_at": "2026-12-29T03:42:27+09:00",
+  "latest_seen_at": "2026-12-29T06:17:31+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-22T15:17:32+09:00|added|pnu-academic-pharmacy-undergrad-5754:1494674|ab32aae956aa",
-      "event_type": "added",
-      "notice_id": "pnu-academic-pharmacy-undergrad-5754:1494674",
-      "source_id": "pnu-academic-pharmacy-undergrad-5754",
-      "source_name": "부산대 약학대학 학부공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "college_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-22T15:17:32+09:00",
-      "published_at": "2026-12-22",
-      "title": "2027학년도 1학기 국가근로장학금 1차 신청 방법 및 변경사항 안내",
-      "url": "https://pharmacy.pusan.ac.kr/bbs/pharmacy/1019/1494674/artclView.do",
-      "topics": [
-        "undergraduate",
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:6374bdb70a7e12ec",
-      "canonical_item_id": "pnu-graduate-dent-grad-3456:1494654",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-bce-general-5008",
-        "pnu-academic-biology-undergrad-5536",
-        "pnu-academic-bkorea-undergrad-3346",
-        "pnu-academic-chem-general-6291",
-        "pnu-academic-german-undergrad-3600",
-        "pnu-academic-hanmun-undergrad-6062",
-        "pnu-academic-hid-general-10648",
-        "pnu-academic-history-general-6500",
-        "pnu-academic-japan-scholarship-8798",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-pharmacy-undergrad-5754",
-        "pnu-academic-sportscience-general-3107",
-        "pnu-academic-ste-scholarship-9558",
-        "pnu-graduate-dent-grad-3456"
-      ],
-      "content_hash": "ab32aae956aa603313b4dfb1952a61b16293d8f8c79f9232aed3eac14710657a",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-pharmacy-undergrad-5754:1494674"
-    },
-    {
-      "event_id": "2026-12-22T15:17:32+09:00|added|pnu-academic-philosophy-undergrad-11291:1494659|bfa5a7e90ce9",
-      "event_type": "added",
-      "notice_id": "pnu-academic-philosophy-undergrad-11291:1494659",
-      "source_id": "pnu-academic-philosophy-undergrad-11291",
-      "source_name": "부산대 철학과 학부 공지사항",
-      "source_category": "academic_unit_undergraduate_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "undergrad"
-      ],
-      "seen_at": "2026-12-22T15:17:32+09:00",
-      "published_at": "2026-12-22",
-      "title": "2027학년도 1학기 국가근로장학금 1차 신청 방법 및 변경사항 안내(~'27.1",
-      "url": "https://philosophy.pusan.ac.kr/bbs/philosophy/1450/1494659/artclView.do",
-      "topics": [
-        "undergraduate",
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-philosophy-undergrad-11291:1494659",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-philosophy-undergrad-11291"
-      ],
-      "content_hash": "bfa5a7e90ce9bb569597fda82c2b2968e1f3124b7c5599f160c765c0dfc241ec",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-philosophy-undergrad-11291:1494659"
-    },
     {
       "event_id": "2026-12-22T15:17:32+09:00|added|pnu-academic-pnuenv-general-5930:1494787|f651555d3246",
       "event_type": "added",
@@ -35181,7 +35100,75 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-09.json",
       "archive_item_id": "pnu-library-notices:29h8gc8iac7vtew3"
+    },
+    {
+      "event_id": "2026-12-29T06:17:31+09:00|updated|pnu-academic-biz-scholarship-8960:1495194|75ddbc74d03f",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-biz-scholarship-8960:1495194",
+      "source_id": "pnu-academic-biz-scholarship-8960",
+      "source_name": "부산대 경영대학/경영학과 취업/장학",
+      "source_category": "academic_unit_scholarship_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "scholarship"
+      ],
+      "seen_at": "2026-12-29T06:17:31+09:00",
+      "published_at": "2026-12-28",
+      "title": "[학생성공개발원] ㈜이카운트 추천채용 안내(~12/29)",
+      "url": "https://biz.pusan.ac.kr/bbs/biz/1093/1495194/artclView.do",
+      "topics": [
+        "scholarship",
+        "recruitment"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-biz-scholarship-8960:1495194",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-biz-scholarship-8960"
+      ],
+      "content_hash": "75ddbc74d03f5873c3dd648e472a5712a9534cfb865cc218fe256b4370c01637",
+      "previous_content_hash": "643ecd261c389d28694f73de1fd0301a67ef94052fc9d06cdf5e499e116b0159",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-biz-scholarship-8960:1495194"
+    },
+    {
+      "event_id": "2026-12-29T06:17:31+09:00|updated|pnu-academic-cse-general-14221:1495186|42f6ca085f8b",
+      "event_type": "updated",
+      "notice_id": "pnu-academic-cse-general-14221:1495186",
+      "source_id": "pnu-academic-cse-general-14221",
+      "source_name": "부산대 정보컴퓨터공학부 공지사항",
+      "source_category": "academic_unit_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "academic_unit",
+        "college_department",
+        "department_notice",
+        "general"
+      ],
+      "seen_at": "2026-12-29T06:17:31+09:00",
+      "published_at": "2026-12-28",
+      "title": "[AI융합교육원]부트캠프 참여학생 AI 아이디어 공모전 참가자 모집 안내",
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2055/1495186/artclView.do",
+      "topics": [
+        "contest",
+        "event"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-academic-cse-general-14221:1495186",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-academic-cse-general-14221"
+      ],
+      "content_hash": "42f6ca085f8bd253cbdc4ed978955563f4a73e491672e0f6a8fe0ea1fb45c9d0",
+      "previous_content_hash": "ca37356ea6f31e3a4ce737259eed4574c43663deb031d59342f9159f04f32fd8",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-academic-cse-general-14221:1495186"
     }
   ],
-  "checked_at": "2026-12-29T05:44:48+09:00"
+  "checked_at": "2026-12-29T06:17:31+09:00"
 }
