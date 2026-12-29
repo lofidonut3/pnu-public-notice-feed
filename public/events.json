@@ -1,57 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-29T14:07:27+09:00",
+  "generated_at": "2026-12-29T14:37:29+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27270,
+  "total_event_count": 27271,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-29T14:07:27+09:00|added|pnu-main-notice:1513142|bdda5aff30d9",
-  "oldest_event_id": "2026-12-23T00:47:31+09:00|updated|pnu-academic-china-scholarship-3084:1467851|8df9953fb334",
+  "latest_event_id": "2026-12-29T14:37:29+09:00|added|pnu-dorm-miryang-notices:2478|3445f0028b9d",
+  "oldest_event_id": "2026-12-23T00:47:31+09:00|updated|pnu-academic-china-scholarship-3084:1468730|594251833687",
   "oldest_seen_at": "2026-12-23T00:47:31+09:00",
-  "latest_seen_at": "2026-12-29T14:07:27+09:00",
+  "latest_seen_at": "2026-12-29T14:37:29+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-23T00:47:31+09:00|updated|pnu-academic-china-scholarship-3084:1467851|8df9953fb334",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-china-scholarship-3084:1467851",
-      "source_id": "pnu-academic-china-scholarship-3084",
-      "source_name": "부산대 중어중문학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-23T00:47:31+09:00",
-      "published_at": "2026-10-23",
-      "title": "2026년 2학기 푸른등대 기부장학금(2차) 신규장학생 선발 안내",
-      "url": "https://china.pusan.ac.kr/bbs/china/332/1467851/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:ae850947bc29bdbb",
-      "canonical_item_id": "pnu-academic-atmos-general-4950:1467943",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-atmos-general-4950",
-        "pnu-academic-china-scholarship-3084",
-        "pnu-academic-eehome-undergrad-3028",
-        "pnu-academic-hanmun-undergrad-6062",
-        "pnu-academic-linguistics-general-8764",
-        "pnu-academic-stat-general-4227"
-      ],
-      "content_hash": "8df9953fb334fc736a09f4912906f0a178fd6297183e18ef74ad3ecf156d4b8f",
-      "previous_content_hash": "3c9cc4dc7940a94d11d490515c395ae5009867a367018cee7f24524d706b4384",
-      "archive_file": "./archive/2026-10.json",
-      "archive_item_id": "pnu-academic-china-scholarship-3084:1467851"
-    },
     {
       "event_id": "2026-12-23T00:47:31+09:00|updated|pnu-academic-china-scholarship-3084:1468730|594251833687",
       "event_type": "updated",
@@ -35157,7 +35119,39 @@
       "previous_content_hash": null,
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-main-notice:1513142"
+    },
+    {
+      "event_id": "2026-12-29T14:37:29+09:00|added|pnu-dorm-miryang-notices:2478|3445f0028b9d",
+      "event_type": "added",
+      "notice_id": "pnu-dorm-miryang-notices:2478",
+      "source_id": "pnu-dorm-miryang-notices",
+      "source_name": "부산대 대학생활원 밀양캠퍼스 공지사항",
+      "source_category": "dormitory_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "dormitory",
+        "miryang_campus"
+      ],
+      "seen_at": "2026-12-29T14:37:29+09:00",
+      "published_at": "2026-12-29",
+      "title": "2027학년도 대학생활원 밀양캠퍼스분원 모집요강 공고",
+      "url": "https://dorm.pusan.ac.kr/mdorm/page?menuCD=000000000000634&mode=DETAIL&seq=2478&typeSeqNo=5&cateSeq=1",
+      "topics": [
+        "dormitory",
+        "admissions"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-dorm-miryang-notices:2478",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-dorm-miryang-notices"
+      ],
+      "content_hash": "3445f0028b9def4bfa9efa9a979d3569c30ccdae2917442dee461b453a14ce78",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-dorm-miryang-notices:2478"
     }
   ],
-  "checked_at": "2026-12-29T14:07:27+09:00"
+  "checked_at": "2026-12-29T14:37:29+09:00"
 }
