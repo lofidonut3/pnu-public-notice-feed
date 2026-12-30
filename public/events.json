@@ -1,150 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-30T12:46:11+09:00",
+  "generated_at": "2026-12-30T14:57:28+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27540,
+  "total_event_count": 27544,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-30T12:46:11+09:00|updated|pnu-graduate-biomedical-grad-4901:1069413|5f7b4d0409f1",
-  "oldest_event_id": "2026-12-24T12:52:29+09:00|added|pnu-job-notices:204709|7accf1133b91",
-  "oldest_seen_at": "2026-12-24T12:52:29+09:00",
-  "latest_seen_at": "2026-12-30T12:46:11+09:00",
+  "latest_event_id": "2026-12-30T14:57:28+09:00|updated|pnu-dorm-busan-notices:5392|61d5e3e24e82",
+  "oldest_event_id": "2026-12-24T13:52:28+09:00|added|pnu-academic-biz-scholarship-8960:1495103|c80a2b99a0cd",
+  "oldest_seen_at": "2026-12-24T13:52:28+09:00",
+  "latest_seen_at": "2026-12-30T14:57:28+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-24T12:52:29+09:00|added|pnu-job-notices:204709|7accf1133b91",
-      "event_type": "added",
-      "notice_id": "pnu-job-notices:204709",
-      "source_id": "pnu-job-notices",
-      "source_name": "부산대 취업전략과 공지사항",
-      "source_category": "career_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "career",
-        "job_notice"
-      ],
-      "seen_at": "2026-12-24T12:52:29+09:00",
-      "published_at": "2026-12-24",
-      "title": "'자기소개서 특강' 참가자 모집",
-      "url": "https://job.pusan.ac.kr/ko/notice/notice/view/204709?p=1",
-      "topics": [
-        "career",
-        "event"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-job-notices:204709",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-job-notices"
-      ],
-      "content_hash": "7accf1133b915f89fb8c021f546558cfd3c368412174f4cce8bb9f1a0b4860cf",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-job-notices:204709"
-    },
-    {
-      "event_id": "2026-12-24T12:52:29+09:00|added|pnu-library-notices:e8sw7b6kk4uew31g|3f4cf3607b24",
-      "event_type": "added",
-      "notice_id": "pnu-library-notices:e8sw7b6kk4uew31g",
-      "source_id": "pnu-library-notices",
-      "source_name": "부산대 도서관 공지사항",
-      "source_category": "library_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "library"
-      ],
-      "seen_at": "2026-12-24T12:52:29+09:00",
-      "published_at": "2026-12-18",
-      "title": "[법학도서관]2027년 제16회 변호사시험 시행 지원 법학도서관 연장 개관 초단시간 근로자 채용 발표",
-      "url": "https://lib.pusan.ac.kr/guide/notice/e8sw7b6kk4uew31g",
-      "topics": [
-        "library",
-        "recruitment",
-        "course"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-library-notices:e8sw7b6kk4uew31g",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-library-notices"
-      ],
-      "content_hash": "3f4cf3607b24007d8e93bfb4dd48409e9e184d17fff512f433f97a76ff3e061c",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-library-notices:e8sw7b6kk4uew31g"
-    },
-    {
-      "event_id": "2026-12-24T12:52:29+09:00|added|pnu-main-faculty-staff-recruitment:1513053|d288aaa255cd",
-      "event_type": "added",
-      "notice_id": "pnu-main-faculty-staff-recruitment:1513053",
-      "source_id": "pnu-main-faculty-staff-recruitment",
-      "source_name": "부산대 교수초빙/직원채용",
-      "source_category": "recruitment_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "recruitment",
-        "faculty",
-        "staff"
-      ],
-      "seen_at": "2026-12-24T12:52:29+09:00",
-      "published_at": "2026-12-24",
-      "title": "[국제처] 부산대학교 국제처 국제협력실 자체계약직원 공개채용 최종 합격자 공고",
-      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1513053",
-      "topics": [
-        "recruitment",
-        "career",
-        "international"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1513053",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-main-faculty-staff-recruitment"
-      ],
-      "content_hash": "d288aaa255cd1926b7540a32be32f140d207c2fe129802842271a1dd7d53c6c3",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-main-faculty-staff-recruitment:1513053"
-    },
-    {
-      "event_id": "2026-12-24T12:52:29+09:00|added|pnu-main-faculty-staff-recruitment:1513054|18a601969469",
-      "event_type": "added",
-      "notice_id": "pnu-main-faculty-staff-recruitment:1513054",
-      "source_id": "pnu-main-faculty-staff-recruitment",
-      "source_name": "부산대 교수초빙/직원채용",
-      "source_category": "recruitment_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "recruitment",
-        "faculty",
-        "staff"
-      ],
-      "seen_at": "2026-12-24T12:52:29+09:00",
-      "published_at": "2026-12-24",
-      "title": "2027학년도 1학기(제1차) 부산대학교 강사 신규채용 공고",
-      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1513054",
-      "topics": [
-        "recruitment",
-        "career"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1513054",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-main-faculty-staff-recruitment"
-      ],
-      "content_hash": "18a601969469e5fa45f12260ecdae5417ae600a2f16dc503d2f593b8facbac02",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-main-faculty-staff-recruitment:1513054"
-    },
     {
       "event_id": "2026-12-24T13:52:28+09:00|added|pnu-academic-biz-scholarship-8960:1495103|c80a2b99a0cd",
       "event_type": "added",
@@ -35029,7 +34898,134 @@
       "previous_content_hash": "544bd16e89ac1be84e18a6f8c8b1952616167b1c612dfdf0e2ee83a263394a1d",
       "archive_file": "./archive/2025-05.json",
       "archive_item_id": "pnu-graduate-biomedical-grad-4901:1069413"
+    },
+    {
+      "event_id": "2026-12-30T14:57:28+09:00|added|pnu-library-notices:6zw58bwjm1w19lbw|d1ae954e10f8",
+      "event_type": "added",
+      "notice_id": "pnu-library-notices:6zw58bwjm1w19lbw",
+      "source_id": "pnu-library-notices",
+      "source_name": "부산대 도서관 공지사항",
+      "source_category": "library_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "library"
+      ],
+      "seen_at": "2026-12-30T14:57:28+09:00",
+      "published_at": "2026-12-30",
+      "title": "[책읽는대학] 2026학년도 독서 에세이 공모전 '읽고 쓰다' 수상작 발표",
+      "url": "https://lib.pusan.ac.kr/guide/notice/6zw58bwjm1w19lbw",
+      "topics": [
+        "library",
+        "contest"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-library-notices:6zw58bwjm1w19lbw",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-library-notices"
+      ],
+      "content_hash": "d1ae954e10f8c672010bf9dba2944d5987c824fc79c36584a21197aca8ebee40",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-library-notices:6zw58bwjm1w19lbw"
+    },
+    {
+      "event_id": "2026-12-30T14:57:28+09:00|added|pnu-main-faculty-staff-recruitment:1513169|8232218fc631",
+      "event_type": "added",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1513169",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-30T14:57:28+09:00",
+      "published_at": "2026-12-30",
+      "title": "[경남 앵커] 지역성장 인재양성체계(앵커) 사업 추진을 위한 계약직원 공개경쟁 최종합격자 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1513169",
+      "topics": [
+        "recruitment",
+        "career"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1513169",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "8232218fc63111d6c24bbed3b62ea7d1efe1899b13c4983c49eec46bc13bb9c5",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1513169"
+    },
+    {
+      "event_id": "2026-12-30T14:57:28+09:00|updated|pnu-counsel-notices:1494011|e4016d884821",
+      "event_type": "updated",
+      "notice_id": "pnu-counsel-notices:1494011",
+      "source_id": "pnu-counsel-notices",
+      "source_name": "부산대 효원상담원 공지사항",
+      "source_category": "student_support_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "counseling",
+        "student_support"
+      ],
+      "seen_at": "2026-12-30T14:57:28+09:00",
+      "published_at": "2026-12-10",
+      "title": "[효원상담원] 27년도를 준비하며, 주제별 집단상담 안내드립니다. [1월 중 재개설 예정입니다]",
+      "url": "https://pnucounsel.pusan.ac.kr/bbs/pnucounsel/1174/1494011/artclView.do",
+      "topics": [
+        "student_support"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-counsel-notices:1494011",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-counsel-notices"
+      ],
+      "content_hash": "e4016d8848217fc25ccfbc1c627a41f1ac81a8c7a7c292b4609f8a1269edc76e",
+      "previous_content_hash": "a014f20c49b45b41a1551b10d7cb1ee07ba45f3729a3ef1da1c331fe8acacfbc",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-counsel-notices:1494011"
+    },
+    {
+      "event_id": "2026-12-30T14:57:28+09:00|updated|pnu-dorm-busan-notices:5392|61d5e3e24e82",
+      "event_type": "updated",
+      "notice_id": "pnu-dorm-busan-notices:5392",
+      "source_id": "pnu-dorm-busan-notices",
+      "source_name": "부산대 대학생활원 부산캠퍼스 공지사항",
+      "source_category": "dormitory_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "dormitory",
+        "busan_campus"
+      ],
+      "seen_at": "2026-12-30T14:57:28+09:00",
+      "published_at": "2026-12-29",
+      "title": "2027학년도 대학생활원 부산캠퍼스 모집요강 공고",
+      "url": "https://dorm.pusan.ac.kr/pdorm/page?menuCD=000000000000642&mode=DETAIL&seq=5392&typeSeqNo=1&cateSeq=1",
+      "topics": [
+        "dormitory",
+        "admissions"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-dorm-busan-notices:5392",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-dorm-busan-notices"
+      ],
+      "content_hash": "61d5e3e24e82636fe607da9fe0ff6ccc0104ca5c85da65a3d68a044ce8c14f47",
+      "previous_content_hash": "dcb393856ea516eca291ff2bd9c4a73aa7286f286504748570689042a6776694",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-dorm-busan-notices:5392"
     }
   ],
-  "checked_at": "2026-12-30T12:52:29+09:00"
+  "checked_at": "2026-12-30T14:57:28+09:00"
 }
