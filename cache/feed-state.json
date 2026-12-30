@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "feed_version": "2026-06-04",
-  "generated_at": "2026-12-31T02:22:47+09:00",
+  "generated_at": "2026-12-31T02:52:28+09:00",
   "sources": {
     "pnu-main-notice": {
       "source": {
@@ -26,8 +26,8 @@
       "next_check_at": "2026-12-31T02:52:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -2629,8 +2629,8 @@
       "next_check_at": "2026-12-31T02:52:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -5364,8 +5364,8 @@
       "next_check_at": "2026-12-31T02:52:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -24710,14 +24710,14 @@
         ]
       },
       "baseline_completed_at": "2026-06-06T10:31:15+09:00",
-      "last_checked_at": "2026-12-31T01:28:44+09:00",
-      "last_success_at": "2026-12-31T01:28:44+09:00",
+      "last_checked_at": "2026-12-31T02:52:28+09:00",
+      "last_success_at": "2026-12-31T02:52:28+09:00",
       "last_error_at": null,
-      "next_check_at": "2026-12-31T02:28:44+09:00",
+      "next_check_at": "2026-12-31T03:52:28+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "skipped",
-      "skipped_reason": "poll_interval",
+      "status": "ok",
+      "skipped_reason": null,
       "error": null,
       "items": [
         {
@@ -24727,7 +24727,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-30",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "d1ae954e10f8c672010bf9dba2944d5987c824fc79c36584a21197aca8ebee40",
@@ -24746,7 +24746,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-30",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "4bac3d8d4a971e1e3076e594235178ba60808c37136042923abf209253fff439",
@@ -24765,7 +24765,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-30",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "2e930caa1f9e10c6c048df1ba9870b641debc659f804d1c48395930e0c21e623",
@@ -24784,7 +24784,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-29",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "a5fc72af02e407b6f30cece6c5b7ae629373afc3fad477a5ef55a1977e668f5e",
@@ -24803,7 +24803,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-28",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "24f89235bb8a564bb757a19762f0f4e5f149bf803d1cad30b4fed13a2525ce0c",
@@ -24822,7 +24822,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-28",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "2f9de7d6e5cba67a5020ad1d9692e75912b04e65fc8d00b3fd7144f302a15814",
@@ -24841,7 +24841,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-28",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "ccb165bb055f1c07f2d9026e1991dd95750aad60a16366f17aecd4de8e56dcb2",
@@ -24860,7 +24860,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-21",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [
               {
@@ -24896,7 +24896,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-18",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "3f4cf3607b24007d8e93bfb4dd48409e9e184d17fff512f433f97a76ff3e061c",
@@ -24915,7 +24915,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-18",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "abd8b2f4f429e955f9249b6c6a7edd2671431e4f06eb10c75010fb129ce7d6f1",
@@ -24934,7 +24934,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-17",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "bb580a15e2f2dd5dc19770217d5d0d1390d632c039536d606a8b0ec4777852b6",
@@ -24972,7 +24972,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-16",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "493b4288a5e87ff9fbf4463b83c364e1550e97726486580274db1516826e6d31",
@@ -24991,7 +24991,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-16",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "5fbf2d6a3a537dc7e138ebf128aa7114fadd24742d2519232d5faeae8623e048",
@@ -25010,7 +25010,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-15",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "82857bb4079e45dcc4a6a2cb443e70f164b459f14eb6e71b492138a2130804c4",
@@ -25029,7 +25029,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-11",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "bc9216d12dc2f8aa19a97b2c0343f62ebdb21505ec60ff4d631647f707b130c0",
@@ -25048,7 +25048,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-11",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "421ee1e945599467b78875bc60f11833cbffc23c526bc41e5034e6c1a7616354",
@@ -25067,7 +25067,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-11",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "4e0305d7be608e8a1f27c00ca6b00fb6da0dc3a2a912e7ecbe44abaf9512b942",
@@ -25086,7 +25086,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-10",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "9907420b78d9cdc264a50806ae6697b306b436f8de8fbbcb185a00e5b852029e",
@@ -25105,7 +25105,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-10",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [
               {
@@ -25133,7 +25133,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-09",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "07fd77037f7dd9910256aaceb0612ca5064daa6bb9f61f235bdbba2c1e5ef6ec",
@@ -25152,7 +25152,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-08",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "10198f1a78ff4f899b934c55e583449d9e57875efa8919c251fba5cba11b65a4",
@@ -25171,7 +25171,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-08",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "fd83df73be282f27387c2cde2d56f1536a3948dbfb7cefd097283d4b1d47f145",
@@ -25190,7 +25190,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-08",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "f4eb74c1b671fe9822370fdd1bf435cc0b09b06fc5ed0e014a60d2ee7c15c69c",
@@ -25209,7 +25209,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-07",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "745a148f749872a89eb58e5bdb78c6f34f7f284312b026d025399d0c31a08f53",
@@ -25228,7 +25228,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-03",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "6ddbe6048a4f52c35f52624890917cf370d972e792644099f41ebf8501e1bdc6",
@@ -25247,7 +25247,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-03",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "893d3a11c718bb0702eef06f816920d5177944c7ca2930723df2dc00a4b78b0f",
@@ -25266,7 +25266,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-03",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "0770bd917055013b21196a1b217751b2765ddfc543be637f83b619f80c39f7c0",
@@ -25285,7 +25285,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-02",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "c004a13537c99e819c0a88a12dc2c49be4f7a3e2cb87832912ba412b19350169",
@@ -25304,7 +25304,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-12-01",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "adc9edd8df558ee91f70662f99643b7aad19cc562657f13d26022bf8785b611f",
@@ -25323,7 +25323,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-30",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "7f60af1eea69ac146846a94aee70b7780a5fc571768f6110ffb1f05121bbf42f",
@@ -25343,7 +25343,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-27",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "599d45ba8397eca8868271ea5440ae21dda54cda8432fa5c2b91e40d1b8e5fb2",
@@ -25362,7 +25362,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-26",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [
               {
@@ -25390,7 +25390,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-26",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [
               {
@@ -25426,7 +25426,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-26",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [
               {
@@ -25454,7 +25454,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-25",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "aa0577486217e32669a193a6381c9c3a08e559599dd246ae00778688a8e0be33",
@@ -25473,7 +25473,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-25",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "5149c855f0b31bb222abd91d9db699dba1e167dbead2c95d86c858d83cabf1e3",
@@ -25492,7 +25492,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-25",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "71833e8f3794cb38d361f4d9ffc2a490a95ace825ae14056bf1b99c31bafe218",
@@ -25511,7 +25511,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-25",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "fe2f1fbb0fdd6913bde7290253306c749f4dbf097614dc4c2c2a4a5a159b78ee",
@@ -25530,7 +25530,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-25",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "47e5897488520c27f7d82b0ec0b7a5bb5052a7a3504cfb4f2b76452268858c4f",
@@ -25549,7 +25549,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-25",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [
               {
@@ -25604,7 +25604,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-21",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "de41b6cc64ee79d863cec2da97b47de1cabebff6f8c40b4ca94975fea90270a8",
@@ -25623,7 +25623,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-20",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "ba3cc454b6b9610b99e93f73609322b8c958cfac03e16c7953ed92e586365074",
@@ -25642,7 +25642,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-19",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "df3079d1ecc361f13bcfda3d0fde0a830ef0df753a95ee96e313a450b4fb96a5",
@@ -25661,7 +25661,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-18",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "1162862d30ebf981554925eb39a347dc4deb755674665f7f1de4e17ba7f16385",
@@ -25680,7 +25680,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-18",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "22fc8aba6d758fb1d5c3ec8630a6dd7c405d34bc9fea599ea0761dfcec447738",
@@ -25699,7 +25699,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-17",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [
               {
@@ -25765,7 +25765,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-13",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "14dbbaea712bbd59acf01e39d61dd46e70317177b866b6cd004144336545c291",
@@ -25784,7 +25784,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-12",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [
               {
@@ -25812,7 +25812,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-10",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "7b4fddde7a9e376767b92f30a64693c81b1d728d6553e1b7a5066b42375b268e",
@@ -25850,7 +25850,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-10",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "c2dc97dcadcc4701bbafd0c2b23fa33ec052a4eda0b61586ea76e5a83fa90706",
@@ -25869,7 +25869,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-10",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [
               {
@@ -25963,7 +25963,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-06",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "22c59de9c713659e408760ffddc8a601965ba6ba6dce0633f5df554645765c91",
@@ -26003,7 +26003,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-06",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "51d89f661430ed98f4aa074088f5c113da3ff65f21564f00b423b1493da1edc9",
@@ -26023,7 +26023,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-05",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "e162d4f6ff752eeb60810d84921ea06b62a5d57208ddd2d456449d48188ae81d",
@@ -26043,7 +26043,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-03",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "b111b618949b6a4e40ffb21292ed1e437b25f577df384f7488ead8e22f238666",
@@ -26063,7 +26063,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-11-02",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "f6a739470eb150cedf82c960ddb4ce877c274b47bb80942324d5d144c67e2b9a",
@@ -26083,7 +26083,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-30",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "e5ebd2524cd0617848c4247a8d083973c1da9c9ff3a9a4d437e39ade01db0c97",
@@ -26103,7 +26103,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-29",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "4468f559d99f228144d7b41ffcccc82595a64a1f8b05de05ba862a695b6d67be",
@@ -26172,7 +26172,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-28",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "19b5146c4816ea1ee5f2ec0580c97130ccffad1b215dc6bc80d0e6dccef7fef6",
@@ -26192,7 +26192,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-28",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [
               {
@@ -26289,7 +26289,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-27",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "e5b8cb13da24cd6e99abf76fce52b468f955f8d03a3cbf861221d3170799d748",
@@ -26309,7 +26309,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-23",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "79b4f4d1c622f12284ac46d4a34e7997dfe53a9ce5259110c420b97223ca1857",
@@ -26354,7 +26354,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-22",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "664aa0437b4f5ed30f5615c20006157f3f1e2efb81182cc9e3d874e54e9f648e",
@@ -26399,7 +26399,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-20",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "1402a5e8ac78f998e71d75b32c9cbcc6ee77c75004ca36ccc0dc617570cec32a",
@@ -26419,7 +26419,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-19",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "d67fa0590eb56fa2e61cc1088c2e142ce6ded086d4aa8adb49d1f8ca951f49f9",
@@ -26439,7 +26439,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-19",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "28a115b3c463e3402816629df12933ce1358cad7dd1c51c3787ec8a76549e105",
@@ -26479,7 +26479,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-14",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "8e4f8d0fd61954b2ad8afdfbe8587d12e7025e625173cd1f7f5d8f30be8829c8",
@@ -26499,7 +26499,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-14",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "808b63dd698e430994938eb9c54acd74e246407d59510ef82ffaf77467ef9650",
@@ -26519,7 +26519,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-14",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "1cbe9f1b7bd7f9a2b85ab48fb2c9cfd997df5e4296729b5265da68a382800b14",
@@ -26539,7 +26539,7 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-08",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "71e776c01177bee918c53f1c034b18ac7652f39c529d54f70694b4dac8e2be1b",
@@ -26559,13 +26559,60 @@
           "_pnu": {
             "source_id": "pnu-library-notices",
             "published_at": "2026-10-07",
-            "fetched_at": "2026-12-31T01:28:44+09:00",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
             "snippet": null,
             "attachments": [],
             "content_hash": "f4d02f0f11dc02ebae79e16b42ca0708180b1158a567aaedcf0cba6811e12beb",
             "upstream_notice_id": "pnu-library-notices:ztcmzmwdlo99xi6d",
             "same_notice_group_id": null,
             "canonical_item_id": "pnu-library-notices:57977",
+            "is_canonical": true,
+            "same_notice_source_ids": [
+              "pnu-library-notices"
+            ]
+          }
+        },
+        {
+          "id": "pnu-library-notices:5043xlghsb1yhsr0",
+          "url": "https://lib.pusan.ac.kr/guide/notice/5043xlghsb1yhsr0",
+          "title": "CAS BioFinder 시범서비스 안내(~12/31)",
+          "_pnu": {
+            "source_id": "pnu-library-notices",
+            "published_at": "2026-10-02",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
+            "snippet": null,
+            "attachments": [],
+            "content_hash": "ae7ad5ef738945e4819d4038cfdeb5984c9d04f93d861a612830b44668d3a089",
+            "same_notice_group_id": null,
+            "canonical_item_id": "pnu-library-notices:5043xlghsb1yhsr0",
+            "is_canonical": true,
+            "same_notice_source_ids": [
+              "pnu-library-notices"
+            ]
+          }
+        },
+        {
+          "id": "pnu-library-notices:metewkbhpubnhx7b",
+          "url": "https://lib.pusan.ac.kr/guide/notice/metewkbhpubnhx7b",
+          "title": "[ProQuest 특강] 논문 준비를 위한 AI 기능 활용 해외학술자료 검색",
+          "_pnu": {
+            "source_id": "pnu-library-notices",
+            "published_at": "2026-09-30",
+            "fetched_at": "2026-12-31T02:52:28+09:00",
+            "snippet": null,
+            "attachments": [
+              {
+                "name": "261028_부산대학교 교육 홍보 포스터.png",
+                "url": "https://lib.pusan.ac.kr/pyxis-api/attachments/BULLETIN/3fe5ca23-5a8d-4696-81e5-cff8c3d225a7",
+                "download_url": "https://lib.pusan.ac.kr/pyxis-api/attachments/BULLETIN/3fe5ca23-5a8d-4696-81e5-cff8c3d225a7",
+                "type": "png",
+                "media_type": null,
+                "file_extension": "png"
+              }
+            ],
+            "content_hash": "601c11dee489bac0da1daaffa2df166ea7012273b264e49b84272b9a5a6bca49",
+            "same_notice_group_id": null,
+            "canonical_item_id": "pnu-library-notices:metewkbhpubnhx7b",
             "is_canonical": true,
             "same_notice_source_ids": [
               "pnu-library-notices"
@@ -31615,8 +31662,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -36418,8 +36465,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -38879,8 +38926,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -40437,8 +40484,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -43055,8 +43102,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -43274,8 +43321,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -44257,8 +44304,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -44629,8 +44676,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -44773,8 +44820,8 @@
       "next_check_at": "2026-12-31T02:52:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -46499,8 +46546,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -46841,8 +46888,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -47597,8 +47644,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -49419,8 +49466,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -50372,8 +50419,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -52094,8 +52141,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -52624,8 +52671,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -53140,8 +53187,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -55038,8 +55085,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -55128,8 +55175,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -55579,8 +55626,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -56029,8 +56076,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -58399,8 +58446,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -60344,8 +60391,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -61652,8 +61699,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -63035,8 +63082,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -64730,8 +64777,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -66510,8 +66557,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -66982,8 +67029,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -69250,8 +69297,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -71016,8 +71063,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -71605,8 +71652,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -72003,8 +72050,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -73732,8 +73779,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -74130,8 +74177,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -74764,8 +74811,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -76417,8 +76464,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -77568,8 +77615,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -78597,8 +78644,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -79108,8 +79155,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -79449,8 +79496,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -79747,8 +79794,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -79969,8 +80016,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -80191,8 +80238,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -80510,8 +80557,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -80732,8 +80779,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -80960,8 +81007,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -81811,8 +81858,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -82067,8 +82114,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -82460,8 +82507,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -82754,8 +82801,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -83048,8 +83095,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -83783,8 +83830,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -84737,8 +84784,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -85149,8 +85196,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -85808,8 +85855,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -87621,8 +87668,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -88409,8 +88456,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -90150,8 +90197,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -91596,8 +91643,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -93174,8 +93221,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -93762,8 +93809,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -94329,8 +94376,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -96149,8 +96196,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -97499,8 +97546,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -99460,8 +99507,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -99779,8 +99826,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -101068,8 +101115,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -102749,8 +102796,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -104808,8 +104855,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -106377,8 +106424,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -106940,8 +106987,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -108540,8 +108587,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -110331,8 +110378,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -111005,8 +111052,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -113097,10 +113144,10 @@
         ]
       },
       "baseline_completed_at": "2026-06-06T11:34:53+09:00",
-      "last_checked_at": "2026-12-31T02:22:47+09:00",
-      "last_success_at": "2026-12-31T02:22:47+09:00",
+      "last_checked_at": "2026-12-31T02:52:28+09:00",
+      "last_success_at": "2026-12-31T02:52:28+09:00",
       "last_error_at": null,
-      "next_check_at": "2026-12-31T05:22:47+09:00",
+      "next_check_at": "2026-12-31T05:52:28+09:00",
       "backoff_until": null,
       "error_count": 0,
       "status": "ok",
@@ -113134,8 +113181,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -113452,8 +113499,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -113750,8 +113797,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -114227,8 +114274,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -114588,8 +114635,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -116104,8 +116151,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -116518,8 +116565,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -116873,8 +116920,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -118124,8 +118171,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -119944,8 +119991,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -121091,8 +121138,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -122572,8 +122619,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -122796,8 +122843,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -123233,8 +123280,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -123726,8 +123773,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -124644,8 +124691,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -126238,8 +126285,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -127035,8 +127082,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -128836,8 +128883,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -130181,8 +130228,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -131900,8 +131947,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -132148,8 +132195,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -132693,8 +132740,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -133095,8 +133142,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -134245,8 +134292,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -135332,8 +135379,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -136636,8 +136683,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -136903,8 +136950,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -137037,8 +137084,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -139018,8 +139065,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -140690,8 +140737,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -140950,8 +140997,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -142711,8 +142758,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -142990,8 +143037,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -143486,8 +143533,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -143746,8 +143793,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -143968,8 +144015,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -144209,8 +144256,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -144492,8 +144539,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -145913,8 +145960,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -147034,8 +147081,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -147745,8 +147792,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -148523,8 +148570,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -150374,8 +150421,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -152127,8 +152174,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -154125,8 +154172,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -154661,8 +154708,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -156148,8 +156195,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -156371,8 +156418,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -158255,8 +158302,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -158610,8 +158657,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -159044,8 +159091,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -159539,8 +159586,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -161337,8 +161384,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -162640,8 +162687,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -164862,8 +164909,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -166683,8 +166730,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -168292,8 +168339,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -168894,8 +168941,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -169135,8 +169182,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -169376,8 +169423,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -169598,8 +169645,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -169821,8 +169868,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -170138,8 +170185,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -170580,8 +170627,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -170998,8 +171045,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -171355,8 +171402,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -173154,8 +173201,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -173435,8 +173482,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -175161,8 +175208,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -175385,8 +175432,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -176444,8 +176491,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -176726,8 +176773,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -177319,8 +177366,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -177830,8 +177877,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -178369,8 +178416,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -179937,8 +179984,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -180436,8 +180483,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -180678,8 +180725,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -181078,8 +181125,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -181300,8 +181347,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -181734,8 +181781,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -182016,8 +182063,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -182238,8 +182285,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -183866,8 +183913,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -184167,8 +184214,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -184436,8 +184483,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -184914,8 +184961,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -186744,8 +186791,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -188459,8 +188506,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -189140,8 +189187,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -189936,8 +189983,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -191849,8 +191896,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -193560,8 +193607,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -193630,8 +193677,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -194173,8 +194220,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -194511,8 +194558,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -195041,8 +195088,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -196642,8 +196689,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -198511,8 +198558,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -199807,8 +199854,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -200315,8 +200362,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -200537,8 +200584,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -201582,8 +201629,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -201804,8 +201851,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -202568,8 +202615,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -202790,8 +202837,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -202959,8 +203006,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -204520,8 +204567,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -205473,8 +205520,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -206763,8 +206810,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -207128,8 +207175,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -208355,8 +208402,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -208653,8 +208700,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -210325,8 +210372,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -211509,8 +211556,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -212491,8 +212538,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -212885,8 +212932,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -213259,8 +213306,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -213523,8 +213570,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -213811,10 +213858,10 @@
         ]
       },
       "baseline_completed_at": "2026-06-06T13:51:13+09:00",
-      "last_checked_at": "2026-12-31T02:22:47+09:00",
-      "last_success_at": "2026-12-31T02:22:47+09:00",
+      "last_checked_at": "2026-12-31T02:52:28+09:00",
+      "last_success_at": "2026-12-31T02:52:28+09:00",
       "last_error_at": null,
-      "next_check_at": "2026-12-31T05:22:47+09:00",
+      "next_check_at": "2026-12-31T05:52:28+09:00",
       "backoff_until": null,
       "error_count": 0,
       "status": "ok",
@@ -213848,8 +213895,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -214244,8 +214291,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -214675,8 +214722,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -215073,8 +215120,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -215675,8 +215722,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -215897,8 +215944,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -216261,8 +216308,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -216483,8 +216530,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -216705,8 +216752,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -216987,8 +217034,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -217230,8 +217277,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -217483,8 +217530,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -218297,8 +218344,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -218614,8 +218661,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -220116,8 +220163,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -220984,8 +221031,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -221206,8 +221253,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -222821,8 +222868,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -223043,8 +223090,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -224291,8 +224338,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -225914,8 +225961,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -227079,8 +227126,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -228028,8 +228075,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -228079,8 +228126,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -228459,10 +228506,10 @@
         ]
       },
       "baseline_completed_at": "2026-06-06T13:51:13+09:00",
-      "last_checked_at": "2026-12-31T02:22:47+09:00",
-      "last_success_at": "2026-12-31T02:22:47+09:00",
+      "last_checked_at": "2026-12-31T02:52:28+09:00",
+      "last_success_at": "2026-12-31T02:52:28+09:00",
       "last_error_at": null,
-      "next_check_at": "2026-12-31T05:22:47+09:00",
+      "next_check_at": "2026-12-31T05:52:28+09:00",
       "backoff_until": null,
       "error_count": 0,
       "status": "ok",
@@ -228496,8 +228543,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -230133,8 +230180,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -230355,8 +230402,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -231179,8 +231226,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -232849,8 +232896,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -233417,8 +233464,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -235027,8 +235074,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -236632,8 +236679,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -238292,8 +238339,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -238343,8 +238390,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -239986,8 +240033,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -241654,8 +241701,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -243413,8 +243460,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -244526,8 +244573,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -244773,8 +244820,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -245265,8 +245312,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -246080,8 +246127,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -246881,8 +246928,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -248079,8 +248126,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -248307,8 +248354,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -248539,8 +248586,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -249082,8 +249129,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -249416,8 +249463,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -249755,8 +249802,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -249978,10 +250025,10 @@
         ]
       },
       "baseline_completed_at": "2026-06-06T13:51:13+09:00",
-      "last_checked_at": "2026-12-31T02:22:47+09:00",
-      "last_success_at": "2026-12-31T02:22:47+09:00",
+      "last_checked_at": "2026-12-31T02:52:28+09:00",
+      "last_success_at": "2026-12-31T02:52:28+09:00",
       "last_error_at": null,
-      "next_check_at": "2026-12-31T05:22:47+09:00",
+      "next_check_at": "2026-12-31T05:52:28+09:00",
       "backoff_until": null,
       "error_count": 0,
       "status": "ok",
@@ -250015,8 +250062,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -250243,8 +250290,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -250604,8 +250651,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -251341,8 +251388,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -251848,8 +251895,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -252594,8 +252641,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -252888,8 +252935,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -253131,8 +253178,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -253277,8 +253324,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -253618,8 +253665,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -255218,8 +255265,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -255440,8 +255487,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -257071,8 +257118,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -258698,8 +258745,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -258749,8 +258796,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -260756,8 +260803,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -261263,8 +261310,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -261487,8 +261534,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -261731,8 +261778,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -262029,8 +262076,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -262365,8 +262412,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -263030,8 +263077,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -263556,8 +263603,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -263628,8 +263675,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -263850,8 +263897,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -264167,8 +264214,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -264389,8 +264436,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -264641,8 +264688,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -266273,8 +266320,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -267905,8 +267952,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -268759,8 +268806,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -269133,8 +269180,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -269450,8 +269497,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -269691,8 +269738,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -270058,8 +270105,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -270430,8 +270477,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -270709,8 +270756,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -271351,8 +271398,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -271762,8 +271809,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -273506,8 +273553,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -274095,8 +274142,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -274455,8 +274502,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -275136,8 +275183,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -275377,8 +275424,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -275713,8 +275760,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -277368,8 +277415,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -278331,8 +278378,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -279979,8 +280026,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -280751,8 +280798,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -280973,8 +281020,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -281645,8 +281692,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -281846,8 +281893,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -282670,8 +282717,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -282911,8 +282958,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -283198,8 +283245,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -283502,8 +283549,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -284229,8 +284276,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -284449,8 +284496,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -284499,8 +284546,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -286002,8 +286049,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -286490,10 +286537,10 @@
         ]
       },
       "baseline_completed_at": "2026-06-06T13:51:13+09:00",
-      "last_checked_at": "2026-12-31T02:22:47+09:00",
-      "last_success_at": "2026-12-31T02:22:47+09:00",
+      "last_checked_at": "2026-12-31T02:52:28+09:00",
+      "last_success_at": "2026-12-31T02:52:28+09:00",
       "last_error_at": null,
-      "next_check_at": "2026-12-31T05:22:47+09:00",
+      "next_check_at": "2026-12-31T05:52:28+09:00",
       "backoff_until": null,
       "error_count": 0,
       "status": "ok",
@@ -286525,8 +286572,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -286574,8 +286621,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -286623,8 +286670,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -287111,8 +287158,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -288867,8 +288914,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {
@@ -289499,8 +289546,8 @@
       "next_check_at": "2026-12-31T05:22:47+09:00",
       "backoff_until": null,
       "error_count": 0,
-      "status": "ok",
-      "skipped_reason": null,
+      "status": "skipped",
+      "skipped_reason": "poll_interval",
       "error": null,
       "items": [
         {

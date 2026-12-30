@@ -1,53 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-31T02:22:47+09:00",
+  "generated_at": "2026-12-31T02:52:28+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27660,
+  "total_event_count": 27661,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-31T02:22:47+09:00|updated|pnu-academic-cse-general-14227:1495395|bb8cffe11fb8",
-  "oldest_event_id": "2026-12-25T06:22:28+09:00|updated|pnu-academic-china-scholarship-3084:1471569|888ab8aaa068",
+  "latest_event_id": "2026-12-31T02:52:28+09:00|added|pnu-library-notices:5043xlghsb1yhsr0|ae7ad5ef7389",
+  "oldest_event_id": "2026-12-25T06:22:28+09:00|updated|pnu-academic-comm-scholarship-12534:1126326|ad23b3412b57",
   "oldest_seen_at": "2026-12-25T06:22:28+09:00",
-  "latest_seen_at": "2026-12-31T02:22:47+09:00",
+  "latest_seen_at": "2026-12-31T02:52:28+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-25T06:22:28+09:00|updated|pnu-academic-china-scholarship-3084:1471569|888ab8aaa068",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-china-scholarship-3084:1471569",
-      "source_id": "pnu-academic-china-scholarship-3084",
-      "source_name": "부산대 중어중문학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-25T06:22:28+09:00",
-      "published_at": "2026-11-05",
-      "title": "2027년도 관정재단 장학생 선발 안내",
-      "url": "https://china.pusan.ac.kr/bbs/china/332/1471569/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:3603f0acaac7113b",
-      "canonical_item_id": "pnu-academic-china-scholarship-3084:1471569",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-china-scholarship-3084",
-        "pnu-academic-japan-scholarship-8798"
-      ],
-      "content_hash": "888ab8aaa0684bbfecc7c2cecf542537b9bf0595373c81cd0f5e22465bed4e58",
-      "previous_content_hash": "685ef875a61712299aabf9daf0468e48583c216502fd1817793caa8daa1215aa",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-china-scholarship-3084:1471569"
-    },
     {
       "event_id": "2026-12-25T06:22:28+09:00|updated|pnu-academic-comm-scholarship-12534:1126326|ad23b3412b57",
       "event_type": "updated",
@@ -34911,7 +34877,38 @@
       "previous_content_hash": "a6969677b051dceafd17cff56367950873194cab063e507060975d2129ceb7ee",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-academic-cse-general-14227:1495395"
+    },
+    {
+      "event_id": "2026-12-31T02:52:28+09:00|added|pnu-library-notices:5043xlghsb1yhsr0|ae7ad5ef7389",
+      "event_type": "added",
+      "notice_id": "pnu-library-notices:5043xlghsb1yhsr0",
+      "source_id": "pnu-library-notices",
+      "source_name": "부산대 도서관 공지사항",
+      "source_category": "library_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "library"
+      ],
+      "seen_at": "2026-12-31T02:52:28+09:00",
+      "published_at": "2026-10-02",
+      "title": "CAS BioFinder 시범서비스 안내(~12/31)",
+      "url": "https://lib.pusan.ac.kr/guide/notice/5043xlghsb1yhsr0",
+      "topics": [
+        "library",
+        "campus_service"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-library-notices:5043xlghsb1yhsr0",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-library-notices"
+      ],
+      "content_hash": "ae7ad5ef738945e4819d4038cfdeb5984c9d04f93d861a612830b44668d3a089",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-10.json",
+      "archive_item_id": "pnu-library-notices:5043xlghsb1yhsr0"
     }
   ],
-  "checked_at": "2026-12-31T02:22:47+09:00"
+  "checked_at": "2026-12-31T02:52:28+09:00"
 }
