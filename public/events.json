@@ -1,88 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-30T16:57:31+09:00",
+  "generated_at": "2026-12-30T17:27:44+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27577,
+  "total_event_count": 27579,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-30T16:57:31+09:00|updated|pnu-onestop-notices:2257|8a3af5959eb3",
-  "oldest_event_id": "2026-12-24T16:52:30+09:00|updated|pnu-academic-chemeng-scholarship-6433:1490433|8bf9efcce956",
+  "latest_event_id": "2026-12-30T17:27:44+09:00|added|pnu-sedu-support-notices:1766759|e300640698f4",
+  "oldest_event_id": "2026-12-24T16:52:30+09:00|updated|pnu-academic-chemeng-scholarship-6440:1433591|acc0cf356683",
   "oldest_seen_at": "2026-12-24T16:52:30+09:00",
-  "latest_seen_at": "2026-12-30T16:57:31+09:00",
+  "latest_seen_at": "2026-12-30T17:27:44+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-24T16:52:30+09:00|updated|pnu-academic-chemeng-scholarship-6433:1490433|8bf9efcce956",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-chemeng-scholarship-6433:1490433",
-      "source_id": "pnu-academic-chemeng-scholarship-6433",
-      "source_name": "부산대 화공생명공학과 취업 및 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-24T16:52:30+09:00",
-      "published_at": "2026-12-02",
-      "title": "[취업] 송원산업㈜ 정규직 신입사원 추천채용",
-      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/778/1490433/artclView.do",
-      "topics": [
-        "scholarship",
-        "recruitment",
-        "career",
-        "dormitory"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-chemeng-scholarship-6433:1490433",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-chemeng-scholarship-6433"
-      ],
-      "content_hash": "8bf9efcce9567557e18ad0ffd2d286e20bdecfa36c7e0e72903d1d68f10c3244",
-      "previous_content_hash": "51db2c80a1ccf1ba6e8028ed62ddf11e8c2cdd8e300091e321d549334de6f13a",
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-chemeng-scholarship-6433:1490433"
-    },
-    {
-      "event_id": "2026-12-24T16:52:30+09:00|updated|pnu-academic-chemeng-scholarship-6440:1433590|98c54053680b",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-chemeng-scholarship-6440:1433590",
-      "source_id": "pnu-academic-chemeng-scholarship-6440",
-      "source_name": "부산대 화공생명공학과 장학회 게시판",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-24T16:52:30+09:00",
-      "published_at": "2026-04-06",
-      "title": "2025문창화공장학회 공익법인 결산서류 공시",
-      "url": "https://chemeng.pusan.ac.kr/bbs/chemeng/1312/1433590/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-chemeng-scholarship-6440:1433590",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-chemeng-scholarship-6440"
-      ],
-      "content_hash": "98c54053680b96969ac5e971247a50d3dc7960e34f24f42ed31d8aff92332d44",
-      "previous_content_hash": "dc1820142d6c185abd9911ebbd0a8a109f924f4276268f7b8ae0fbaaa272f54c",
-      "archive_file": "./archive/2026-04.json",
-      "archive_item_id": "pnu-academic-chemeng-scholarship-6440:1433590"
-    },
     {
       "event_id": "2026-12-24T16:52:30+09:00|updated|pnu-academic-chemeng-scholarship-6440:1433591|acc0cf356683",
       "event_type": "updated",
@@ -34973,7 +34904,72 @@
       "previous_content_hash": "36caaefa349fafa49e25a76438b060dd2aa259cd464d65a3698ee53adbe9f4e2",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-onestop-notices:2257"
+    },
+    {
+      "event_id": "2026-12-30T17:27:44+09:00|added|pnu-main-faculty-staff-recruitment:1513173|3aed5cf10485",
+      "event_type": "added",
+      "notice_id": "pnu-main-faculty-staff-recruitment:1513173",
+      "source_id": "pnu-main-faculty-staff-recruitment",
+      "source_name": "부산대 교수초빙/직원채용",
+      "source_category": "recruitment_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "recruitment",
+        "faculty",
+        "staff"
+      ],
+      "seen_at": "2026-12-30T17:27:44+09:00",
+      "published_at": "2026-12-30",
+      "title": "부산대학교 장영실AI연구원 계약직원 공개채용 서류전형 결과 공고",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN103&mode=view&mgr_seq=10&board_seq=1513173",
+      "topics": [
+        "recruitment",
+        "career",
+        "research"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-main-faculty-staff-recruitment:1513173",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-main-faculty-staff-recruitment"
+      ],
+      "content_hash": "3aed5cf1048578a80393a686373664041a7196b767ace763df1bc74c1a51cbbd",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-main-faculty-staff-recruitment:1513173"
+    },
+    {
+      "event_id": "2026-12-30T17:27:44+09:00|added|pnu-sedu-support-notices:1766759|e300640698f4",
+      "event_type": "added",
+      "notice_id": "pnu-sedu-support-notices:1766759",
+      "source_id": "pnu-sedu-support-notices",
+      "source_name": "부산대 장애학생지원센터 공지사항",
+      "source_category": "student_support_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "disabled_students",
+        "student_support"
+      ],
+      "seen_at": "2026-12-30T17:27:44+09:00",
+      "published_at": "2026-12-30",
+      "title": "[ 일반공지 ] 장애학생지원센터 이용 안내서",
+      "url": "https://sedu-support.pusan.ac.kr/bbs/sedu-support/8226/1766759/artclView.do",
+      "topics": [
+        "student_support"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-sedu-support-notices:1766759",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-sedu-support-notices"
+      ],
+      "content_hash": "e300640698f4d6c7fdc915774b70b91263c9e8ede22bcab08b30809809f29b00",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-sedu-support-notices:1766759"
     }
   ],
-  "checked_at": "2026-12-30T16:57:31+09:00"
+  "checked_at": "2026-12-30T17:27:44+09:00"
 }
