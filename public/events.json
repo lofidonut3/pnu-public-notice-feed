@@ -1,52 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2026-12-31T08:57:28+09:00",
+  "generated_at": "2026-12-31T09:27:33+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27715,
+  "total_event_count": 27716,
   "event_limit": 1000,
-  "latest_event_id": "2026-12-31T08:57:28+09:00|updated|pnu-academic-uni-scholarship-8190:1468693|fa670a1748eb",
-  "oldest_event_id": "2026-12-25T19:22:23+09:00|updated|pnu-academic-biz-scholarship-8961:1475147|f8ce938b5731",
+  "latest_event_id": "2026-12-31T09:27:33+09:00|added|pnu-plato-public-notices:101788|e151b5e1ae4e",
+  "oldest_event_id": "2026-12-25T19:22:23+09:00|updated|pnu-academic-biz-scholarship-8961:1475665|85d51e0dc750",
   "oldest_seen_at": "2026-12-25T19:22:23+09:00",
-  "latest_seen_at": "2026-12-31T08:57:28+09:00",
+  "latest_seen_at": "2026-12-31T09:27:33+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-25T19:22:23+09:00|updated|pnu-academic-biz-scholarship-8961:1475147|f8ce938b5731",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-biz-scholarship-8961:1475147",
-      "source_id": "pnu-academic-biz-scholarship-8961",
-      "source_name": "부산대 경영대학/경영학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-25T19:22:23+09:00",
-      "published_at": "2026-11-26",
-      "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내(~1/7)",
-      "url": "https://biz.pusan.ac.kr/bbs/biz/1092/1475147/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-biz-scholarship-8961:1475147",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-biz-scholarship-8961"
-      ],
-      "content_hash": "f8ce938b573154a001c2500556701da6db2fcd809ccf6942fe34933fd0f40461",
-      "previous_content_hash": "49069430f1c578c0d1cf99a1261e1dd1ad89e33c2cf0be84289db1f0c2d93baa",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-biz-scholarship-8961:1475147"
-    },
     {
       "event_id": "2026-12-25T19:22:23+09:00|updated|pnu-academic-biz-scholarship-8961:1475665|85d51e0dc750",
       "event_type": "updated",
@@ -34912,7 +34879,39 @@
       "previous_content_hash": "7de4ea266ae07ebe54a32917c055d44a251e0a0401305f3c1d69590ceb8e7da7",
       "archive_file": "./archive/2026-10.json",
       "archive_item_id": "pnu-academic-uni-scholarship-8190:1468693"
+    },
+    {
+      "event_id": "2026-12-31T09:27:33+09:00|added|pnu-plato-public-notices:101788|e151b5e1ae4e",
+      "event_type": "added",
+      "notice_id": "pnu-plato-public-notices:101788",
+      "source_id": "pnu-plato-public-notices",
+      "source_name": "부산대 PLATO 공개 공지사항",
+      "source_category": "learning_platform_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "plato",
+        "learning_platform"
+      ],
+      "seen_at": "2026-12-31T09:27:33+09:00",
+      "published_at": "2026-12-31",
+      "title": "[AI융합교육원] 인공지능(AI)분야 첨단산업 인재양성 부트캠프 '초급형 트랙 이수 신청 및 교육과정 만족도조사' 안내",
+      "url": "https://plato.pusan.ac.kr/mod/ubboard/article.php?bwid=101788&id=2624",
+      "topics": [
+        "learning_platform",
+        "event"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-plato-public-notices:101788",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-plato-public-notices"
+      ],
+      "content_hash": "e151b5e1ae4e2fa990538914fcdfc3b483508ad9f6848314cb3e685b0c2042ad",
+      "previous_content_hash": null,
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-plato-public-notices:101788"
     }
   ],
-  "checked_at": "2026-12-31T08:57:28+09:00"
+  "checked_at": "2026-12-31T09:27:33+09:00"
 }
