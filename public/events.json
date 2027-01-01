@@ -1,53 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2027-01-02T00:22:16+09:00",
+  "generated_at": "2027-01-02T00:37:45+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 28012,
+  "total_event_count": 28013,
   "event_limit": 1000,
-  "latest_event_id": "2027-01-01T23:07:21+09:00|updated|pnu-academic-uni-scholarship-8190:1468693|8251caab66ae",
-  "oldest_event_id": "2026-12-28T00:42:29+09:00|updated|pnu-academic-polymer-scholarship-5488:1471699|a9b485ad2f61",
+  "latest_event_id": "2027-01-02T00:37:45+09:00|updated|pnu-international-student-notices:1495142|eb2772de82bf",
+  "oldest_event_id": "2026-12-28T00:42:29+09:00|updated|pnu-academic-polymer-scholarship-5488:1494506|2d9db722fa5a",
   "oldest_seen_at": "2026-12-28T00:42:29+09:00",
-  "latest_seen_at": "2027-01-01T23:07:21+09:00",
+  "latest_seen_at": "2027-01-02T00:37:45+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-28T00:42:29+09:00|updated|pnu-academic-polymer-scholarship-5488:1471699|a9b485ad2f61",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-polymer-scholarship-5488:1471699",
-      "source_id": "pnu-academic-polymer-scholarship-5488",
-      "source_name": "부산대 고분자공학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-28T00:42:29+09:00",
-      "published_at": "2026-11-06",
-      "title": "2027년도 관정재단 장학생 신청 안내",
-      "url": "https://polymer.pusan.ac.kr/bbs/polymer/647/1471699/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": "same_notice:23ad1b635cc6059b",
-      "canonical_item_id": "pnu-academic-fashion-general-8612:1471715",
-      "is_canonical": false,
-      "same_notice_source_ids": [
-        "pnu-academic-fashion-general-8612",
-        "pnu-academic-polymer-scholarship-5488"
-      ],
-      "content_hash": "a9b485ad2f619e97e4dd5cf0af9e5dd802c8b4ff386ac304b9d8b9d5cf5a37c9",
-      "previous_content_hash": "ac25a0451f00a178dcebcd9c1390db611266356546867410c33f816354b95352",
-      "archive_file": "./archive/2026-11.json",
-      "archive_item_id": "pnu-academic-polymer-scholarship-5488:1471699"
-    },
     {
       "event_id": "2026-12-28T00:42:29+09:00|updated|pnu-academic-polymer-scholarship-5488:1494506|2d9db722fa5a",
       "event_type": "updated",
@@ -34722,7 +34688,38 @@
       "previous_content_hash": "dff645b5a65fbef08b91e4d153cd06b66918e0747a10de4c44e4ec525973f669",
       "archive_file": "./archive/2026-10.json",
       "archive_item_id": "pnu-academic-uni-scholarship-8190:1468693"
+    },
+    {
+      "event_id": "2027-01-02T00:37:45+09:00|updated|pnu-international-student-notices:1495142|eb2772de82bf",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1495142",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2027-01-02T00:37:45+09:00",
+      "published_at": "2026-12-26",
+      "title": "비자 관련 서류 확인·서명 가능 시간 안내 / Visa Document Review & Signature H",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1495142/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1495142",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "eb2772de82bf9f5fac9d84be523fce2497749f15a472e096d8cb6eb117d07bd0",
+      "previous_content_hash": "82e3c211f8ecd6c44ae498cd9f696a6a35bb1c09ed5acd77ca026ab4682b3df8",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1495142"
     }
   ],
-  "checked_at": "2027-01-02T00:22:16+09:00"
+  "checked_at": "2027-01-02T00:37:45+09:00"
 }
