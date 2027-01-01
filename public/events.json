@@ -1,87 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2027-01-01T20:07:20+09:00",
+  "generated_at": "2027-01-01T20:37:23+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 27962,
+  "total_event_count": 27964,
   "event_limit": 1000,
-  "latest_event_id": "2027-01-01T20:07:20+09:00|updated|pnu-academic-cse-general-14221:1495441|c28ba5e88ab0",
-  "oldest_event_id": "2026-12-27T20:07:34+09:00|updated|pnu-academic-biz-scholarship-8960:1495103|16f16d9436c5",
-  "oldest_seen_at": "2026-12-27T20:07:34+09:00",
-  "latest_seen_at": "2027-01-01T20:07:20+09:00",
+  "latest_event_id": "2027-01-01T20:37:23+09:00|updated|pnu-international-student-notices:1495476|a4fdd43e6398",
+  "oldest_event_id": "2026-12-27T21:07:48+09:00|updated|pnu-international-student-notices:1494788|e3b4fbd442a8",
+  "oldest_seen_at": "2026-12-27T21:07:48+09:00",
+  "latest_seen_at": "2027-01-01T20:37:23+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-27T20:07:34+09:00|updated|pnu-academic-biz-scholarship-8960:1495103|16f16d9436c5",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-biz-scholarship-8960:1495103",
-      "source_id": "pnu-academic-biz-scholarship-8960",
-      "source_name": "부산대 경영대학/경영학과 취업/장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-27T20:07:34+09:00",
-      "published_at": "2026-12-24",
-      "title": "[주택도시보증공사] 2027년 상반기 체험형 청년인턴 채용공고(~12/31)",
-      "url": "https://biz.pusan.ac.kr/bbs/biz/1093/1495103/artclView.do",
-      "topics": [
-        "scholarship",
-        "recruitment",
-        "career"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-biz-scholarship-8960:1495103",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-biz-scholarship-8960"
-      ],
-      "content_hash": "16f16d9436c5c1c7512533905ea630fd4a01219160b2852eca69b7df77dcd000",
-      "previous_content_hash": "9fe911a354aff425600f71206fdd19be238965144f46d846f1c386530074935f",
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-biz-scholarship-8960:1495103"
-    },
-    {
-      "event_id": "2026-12-27T20:07:34+09:00|updated|pnu-academic-biz-scholarship-8961:1495002|5f9dbcd696a6",
-      "event_type": "updated",
-      "notice_id": "pnu-academic-biz-scholarship-8961:1495002",
-      "source_id": "pnu-academic-biz-scholarship-8961",
-      "source_name": "부산대 경영대학/경영학과 장학",
-      "source_category": "academic_unit_scholarship_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "academic_unit",
-        "college_department",
-        "department_notice",
-        "scholarship"
-      ],
-      "seen_at": "2026-12-27T20:07:34+09:00",
-      "published_at": "2026-12-23",
-      "title": "2027학년도 1학기 국가근로장학금 1차 신청 방법 및 변경사항 안내(~1/7)",
-      "url": "https://biz.pusan.ac.kr/bbs/biz/1092/1495002/artclView.do",
-      "topics": [
-        "scholarship"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-academic-biz-scholarship-8961:1495002",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-academic-biz-scholarship-8961"
-      ],
-      "content_hash": "5f9dbcd696a6870e652638f4f5dbb728424c8847affab6b053dca10dcc05a621",
-      "previous_content_hash": "1a9717f4e428f5b067440e1ecdc2f7f06d890a9a645959576abc817d39672765",
-      "archive_file": "./archive/2026-12.json",
-      "archive_item_id": "pnu-academic-biz-scholarship-8961:1495002"
-    },
     {
       "event_id": "2026-12-27T21:07:48+09:00|updated|pnu-international-student-notices:1494788|e3b4fbd442a8",
       "event_type": "updated",
@@ -34704,7 +34636,70 @@
       "previous_content_hash": "d0856d3679c2eaec84e427138c220628562f792c6e8a38727e2924ff298c2be8",
       "archive_file": "./archive/2026-12.json",
       "archive_item_id": "pnu-academic-cse-general-14221:1495441"
+    },
+    {
+      "event_id": "2027-01-01T20:37:23+09:00|updated|pnu-international-student-notices:1495472|60f30216c595",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1495472",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2027-01-01T20:37:23+09:00",
+      "published_at": "2026-12-30",
+      "title": "[학사] '27-1 전과 안내 Change of Major Application for Spring 2027",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1495472/artclView.do",
+      "topics": [
+        "international",
+        "academic_records"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1495472",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "60f30216c5952512994cf28cb27194ed0f0ceee333c7b7dbb8e81cd6ac33faad",
+      "previous_content_hash": "d3f7a6e04f75c80256057c567409385c7fa171faaee551a2115fb7aa3e9956f4",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1495472"
+    },
+    {
+      "event_id": "2027-01-01T20:37:23+09:00|updated|pnu-international-student-notices:1495476|a4fdd43e6398",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1495476",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2027-01-01T20:37:23+09:00",
+      "published_at": "2026-12-30",
+      "title": "[학사] '27-1 부전공,복수전공 안내 Minor, Double Major Application for S",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1495476/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1495476",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "a4fdd43e63987a6d80dd99cf57c3e6c3f106d7f68031d1984389df689151e044",
+      "previous_content_hash": "f7804616d8d4e078bbe7648e48673eeb80f1d02d64ebd289013026c4dbc8edd0",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1495476"
     }
   ],
-  "checked_at": "2027-01-01T20:07:20+09:00"
+  "checked_at": "2027-01-01T20:37:23+09:00"
 }
