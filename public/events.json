@@ -1,49 +1,19 @@
 {
   "schema_version": "0.1",
   "event_stream_version": "0.4",
-  "generated_at": "2027-01-03T00:47:42+09:00",
+  "generated_at": "2027-01-03T02:02:59+09:00",
   "timezone": "Asia/Seoul",
   "event_count": 1000,
-  "total_event_count": 28138,
+  "total_event_count": 28139,
   "event_limit": 1000,
-  "latest_event_id": "2027-01-03T00:47:42+09:00|updated|pnu-academic-uni-scholarship-8190:1468693|07b5b649fcda",
-  "oldest_event_id": "2026-12-28T19:42:27+09:00|added|pnu-library-notices:hwi2f9qzzwysny9u|da6c46a18df4",
-  "oldest_seen_at": "2026-12-28T19:42:27+09:00",
-  "latest_seen_at": "2027-01-03T00:47:42+09:00",
+  "latest_event_id": "2027-01-03T02:02:59+09:00|updated|pnu-international-student-notices:1495142|ed862273fcb7",
+  "oldest_event_id": "2026-12-28T20:12:34+09:00|added|pnu-academic-history-grad-6510:1495201|442da0db2c7f",
+  "oldest_seen_at": "2026-12-28T20:12:34+09:00",
+  "latest_seen_at": "2027-01-03T02:02:59+09:00",
   "is_truncated": true,
   "index_url": "./index.json",
   "archive_url_pattern": "./archive/{YYYY-MM}.json",
   "events": [
-    {
-      "event_id": "2026-12-28T19:42:27+09:00|added|pnu-library-notices:hwi2f9qzzwysny9u|da6c46a18df4",
-      "event_type": "added",
-      "notice_id": "pnu-library-notices:hwi2f9qzzwysny9u",
-      "source_id": "pnu-library-notices",
-      "source_name": "부산대 도서관 공지사항",
-      "source_category": "library_notice",
-      "source_tags": [
-        "pnu",
-        "official",
-        "library"
-      ],
-      "seen_at": "2026-12-28T19:42:27+09:00",
-      "published_at": "2026-09-30",
-      "title": "[밀양캠퍼스] 2026학년도 2학기  중간고사 기간 나노생명과학도서관 개관시간 변경 공고",
-      "url": "https://lib.pusan.ac.kr/guide/notice/hwi2f9qzzwysny9u",
-      "topics": [
-        "library"
-      ],
-      "same_notice_group_id": null,
-      "canonical_item_id": "pnu-library-notices:hwi2f9qzzwysny9u",
-      "is_canonical": true,
-      "same_notice_source_ids": [
-        "pnu-library-notices"
-      ],
-      "content_hash": "da6c46a18df4b7c89b8c2fb4b1e0f9dc10a7c8d0eccf3600939e010cb9eb605b",
-      "previous_content_hash": null,
-      "archive_file": "./archive/2026-09.json",
-      "archive_item_id": "pnu-library-notices:hwi2f9qzzwysny9u"
-    },
     {
       "event_id": "2026-12-28T20:12:34+09:00|added|pnu-academic-history-grad-6510:1495201|442da0db2c7f",
       "event_type": "added",
@@ -34806,7 +34776,38 @@
       "previous_content_hash": "1669de75d5512bcec2d95cae8dd248a2279a9754ba2b40a4cff1c3a380a63936",
       "archive_file": "./archive/2026-10.json",
       "archive_item_id": "pnu-academic-uni-scholarship-8190:1468693"
+    },
+    {
+      "event_id": "2027-01-03T02:02:59+09:00|updated|pnu-international-student-notices:1495142|ed862273fcb7",
+      "event_type": "updated",
+      "notice_id": "pnu-international-student-notices:1495142",
+      "source_id": "pnu-international-student-notices",
+      "source_name": "부산대 국제처 외국인학생 공지사항",
+      "source_category": "international_notice",
+      "source_tags": [
+        "pnu",
+        "official",
+        "international",
+        "international_students"
+      ],
+      "seen_at": "2027-01-03T02:02:59+09:00",
+      "published_at": "2026-12-26",
+      "title": "비자 관련 서류 확인·서명 가능 시간 안내 / Visa Document Review & Signature H",
+      "url": "https://international.pusan.ac.kr/bbs/international/2081/1495142/artclView.do",
+      "topics": [
+        "international"
+      ],
+      "same_notice_group_id": null,
+      "canonical_item_id": "pnu-international-student-notices:1495142",
+      "is_canonical": true,
+      "same_notice_source_ids": [
+        "pnu-international-student-notices"
+      ],
+      "content_hash": "ed862273fcb7de13eaabf1dfb97ba22ce9c321a432201f140318b37aeac18c7f",
+      "previous_content_hash": "4dee88acec321eb05d9aef4bbb49985d928b13ae79bfb70659c0f98b5e355297",
+      "archive_file": "./archive/2026-12.json",
+      "archive_item_id": "pnu-international-student-notices:1495142"
     }
   ],
-  "checked_at": "2027-01-03T00:47:42+09:00"
+  "checked_at": "2027-01-03T02:02:59+09:00"
 }
